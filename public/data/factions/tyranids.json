@@ -6,6 +6,30 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Broodlord** (1 model): 80 → 85 pts.",
+     "**Exocrine** (1 model (1st-2nd unit)): 140 → 145 pts.",
+     "**Exocrine** (1 model (3rd+ unit)): 150 → 155 pts.",
+     "**Genestealers** (5 models (1st-2nd unit)): 75 → 80 pts.",
+     "**Genestealers** (10 models (1st-2nd unit)): 140 → 150 pts.",
+     "**Genestealers** (5 models (3rd+ unit)): 85 → 90 pts.",
+     "**Genestealers** (10 models (3rd+ unit)): 150 → 160 pts.",
+     "**Harpy** (1 model): 185 → 175 pts.",
+     "**Norn Assimilator** (1 model (2nd+ unit)): 270 → 290 pts.",
+     "**Norn Emissary** (1 model (2nd+ unit)): 270 → 280 pts.",
+     "**Old One Eye** (1 model): 130 → 140 pts.",
+     "**Tyrannocyte**: struttura punteggio riorganizzata (1 model = 90pts → 1 model (1st-3rd unit) = 80pts, 1 model (4th+ unit) = 90pts).",
+     "**Venomthropes** (3 models): 55 → 85 pts.",
+     "**Venomthropes** (6 models): 110 → 140 pts.",
+     "**Carnifexes**, opzione **Heavy Venom Cannon**: nuovo prezzo, 5 pts.",
+     "**Hive Tyrant**, opzione **Heavy Venom Cannon**: nuovo prezzo, 10 pts.",
+     "**Synaptoprescience (Upgrade)** (enhancement, Talons Of The Norn Queen): 25 → 30 pts.",
+     "**Hunting Grounds** (enhancement, Vanguard Onslaught): 20 → 30 pts.",
+     "**Unending Swarm**: Force Disposition Take And Hold → Take And Hold (DP: 2DP → 1DP)."
+    ]
+   },
+   {
     "date": "2026-10-14",
     "items": [
      "FAQ: quando un'unità Biovores usa l'abilità Seed Spore Mines, la propria unità NON perde Hidden."
@@ -517,7 +541,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "80",
+     "cost": "85",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -804,7 +828,7 @@
     },
     {
      "text": "Heavy venom cannon (instead of carnifex extra scything talons)",
-     "cost": 0,
+     "cost": 5,
      "type": "wargear",
      "limit": {
       "kind": "all"
@@ -1239,7 +1263,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "140",
+     "cost": "145",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -1247,7 +1271,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "150",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -1472,7 +1496,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "75",
+     "cost": "80",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -1480,7 +1504,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "140",
+     "cost": "150",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -1488,7 +1512,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "85",
+     "cost": "90",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -1496,7 +1520,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "150",
+     "cost": "160",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -1638,7 +1662,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "185",
+     "cost": "175",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -2616,7 +2640,7 @@
    "weapon_options": [
     {
      "text": "Heavy venom cannon (instead of monstrous bonesword and lash whip)",
-     "cost": 0,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -2661,7 +2685,7 @@
     },
     {
      "text": "Heavy venom cannon* (instead of monstrous scything talons)",
-     "cost": 0,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -4138,7 +4162,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "270",
+     "cost": "290",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -4306,7 +4330,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "270",
+     "cost": "280",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -4435,7 +4459,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "130",
+     "cost": "140",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -7292,10 +7316,18 @@
    "options": [],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "80",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "90",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -7321,7 +7353,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -7740,7 +7772,7 @@
    "points": [
     {
      "description": "3 models",
-     "cost": "55",
+     "cost": "85",
      "variant": "3 models",
      "tier_min": null,
      "tier_max": null,
@@ -7748,7 +7780,7 @@
     },
     {
      "description": "6 models",
-     "cost": "110",
+     "cost": "140",
      "variant": "6 models",
      "tier_min": null,
      "tier_max": null,
@@ -8900,7 +8932,7 @@
     },
     {
      "name": "Synaptoprescience (Upgrade)",
-     "cost": "25",
+     "cost": "30",
      "description": "NORN ASSIMILATOR unit only. This unit has a 4+ invulnerable save.",
      "is_upgrade": true
     }
@@ -9007,7 +9039,7 @@
      "description": "<b>WHEN:</b> Any phase, just before an Endless Multitude unit from your army that is within Synapse Range of your army makes a Surge move.<br><br><b>TARGET:</b> That <span class=\"kwb\">ENDLESS</span> <span class=\"kwb\">MULTITUDE</span> unit.<br><br><b>EFFECT:</b> When making that Surge move, you can re-roll the D6 to determine how far your unit moves, and your unit can end that move as close as possible to the closest objective marker (instead of as close as possible to the closest enemy unit]. All other rules for making Surge moves still apply."
     }
    ],
-   "dp_cost": 2,
+   "dp_cost": 1,
    "force_disposition": "TAKE AND HOLD",
    "exclusive_tag": "",
    "restriction": "",
@@ -9028,7 +9060,7 @@
    "enhancements": [
     {
      "name": "Hunting Grounds",
-     "cost": "20",
+     "cost": "30",
      "description": "<span class=\"kwb\">TYRANIDS</span> model only. While the bearer is on the battlefield, each time your opponent sets up a Reserves unit on the battlefield, roll one D6: on a 2+, that unit must take a Battle-shock test.",
      "is_upgrade": false
     },

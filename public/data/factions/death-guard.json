@@ -10,6 +10,35 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Blightlord Terminators** (10 models (1st-2nd unit)): 370 → 390 pts.",
+     "**Blightlord Terminators** (10 models (3rd+ unit)): 400 → 420 pts.",
+     "**Chaos Predator Annihilator** (1 model (1st-2nd unit)): 135 → 130 pts.",
+     "**Chaos Predator Annihilator** (1 model (3rd+ unit)): 145 → 140 pts.",
+     "**Chaos Rhino**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 85pts, 1 model (4th+ unit) = 95pts).",
+     "**Daemon Prince Of Nurgle** (1 model): 185 → 170 pts.",
+     "**Malignant Plaguecaster**: struttura punteggio riorganizzata (1 model = 60pts → 1 model (1st-2nd unit) = 75pts, 1 model (3rd+ unit) = 85pts).",
+     "**Mortarion** (1 model): 375 → 390 pts.",
+     "**Myphitic Blight-haulers**: struttura punteggio riorganizzata (1 model = 95pts, 2 models = 190pts → 1 model (1st-2nd unit) = 105pts, 2 models (1st-2nd unit) = 190pts, 1 model (3rd+ unit) = 115pts, 2 models (3rd+ unit) = 200pts).",
+     "**Plague Marines** (5 models): 90 → 100 pts.",
+     "**Plague Marines** (10 models): 175 → 190 pts.",
+     "**Poxwalkers** (20 models): 130 → 140 pts.",
+     "**Typhus** (1 model): 90 → 105 pts.",
+     "**Great Unclean One** (1 model (1st-2nd unit)): 265 → 255 pts.",
+     "**Great Unclean One** (1 model (3rd+ unit)): 280 → 270 pts.",
+     "**Nurglings** (3 models): 45 → 40 pts.",
+     "**Plaguebearers** (10 models): 115 → 105 pts.",
+     "**Plague Drones** (3 models): 110 → 100 pts.",
+     "**Plague Drones** (6 models): 220 → 200 pts.",
+     "**Rotigus** (1 model): 280 → 270 pts.",
+     "**Defiler**, opzione **Hades Lascannon**: 15 → 10 pts.",
+     "**Cornucophagus** (enhancement, Champions Of Contagion): 35 → 20 pts.",
+     "**Host of the Hybridised Pox** (enhancement, Paragons Of Putrescence): 40 → 25 pts.",
+     "**Rejuvenating Swarm** (enhancement, Paragons Of Putrescence): 20 → 30 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Blightlord Terminators**: struttura punteggio riorganizzata (3 models = 115pts, 5 models = 180pts, 10 models = 360pts → 3 models (1st-2nd unit) = 115pts, 5 models (1st-2nd unit) = 185pts, 10 models (1st-2nd unit) = 370pts, 3 models (3rd+ unit) = 145pts, 5 models (3rd+ unit) = 215pts, 10 models (3rd+ unit) = 400pts).",
@@ -501,7 +530,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "370",
+     "cost": "390",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -525,7 +554,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "400",
+     "cost": "420",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -1665,7 +1694,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "135",
+     "cost": "130",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -1673,7 +1702,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "145",
+     "cost": "140",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -2149,10 +2178,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "95",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -2178,7 +2215,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -2654,7 +2691,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "185",
+     "cost": "170",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4533,7 +4570,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy baleflamer)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -4578,7 +4615,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy missile launcher)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -6658,7 +6695,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "265",
+     "cost": "255",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -6666,7 +6703,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "280",
+     "cost": "270",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -9735,10 +9772,18 @@
    "options": [],
    "points": [
     {
-     "description": "1 model",
-     "cost": "60",
+     "description": "1 model (1st-2nd unit)",
+     "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "1 model (3rd+ unit)",
+     "cost": "85",
+     "variant": "1 model",
+     "tier_min": 3,
      "tier_max": null,
      "models": 1
     }
@@ -9775,7 +9820,7 @@
    ],
    "attach_type": "leader",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -10351,7 +10396,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "375",
+     "cost": "390",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -10621,18 +10666,34 @@
    "options": [],
    "points": [
     {
-     "description": "1 model",
-     "cost": "95",
+     "description": "1 model (1st-2nd unit)",
+     "cost": "105",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "2 models (1st-2nd unit)",
+     "cost": "190",
+     "variant": "2 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 2
+    },
+    {
+     "description": "1 model (3rd+ unit)",
+     "cost": "115",
+     "variant": "1 model",
+     "tier_min": 3,
      "tier_max": null,
      "models": 1
     },
     {
-     "description": "2 models",
-     "cost": "190",
+     "description": "2 models (3rd+ unit)",
+     "cost": "200",
      "variant": "2 models",
-     "tier_min": null,
+     "tier_min": 3,
      "tier_max": null,
      "models": 2
     }
@@ -10657,7 +10718,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 2,
    "countable": true,
@@ -10887,7 +10948,7 @@
    "points": [
     {
      "description": "3 models",
-     "cost": "45",
+     "cost": "40",
      "variant": "3 models",
      "tier_min": null,
      "tier_max": null,
@@ -11036,7 +11097,7 @@
    "points": [
     {
      "description": "3 models",
-     "cost": "110",
+     "cost": "100",
      "variant": "3 models",
      "tier_min": null,
      "tier_max": null,
@@ -11044,7 +11105,7 @@
     },
     {
      "description": "6 models",
-     "cost": "220",
+     "cost": "200",
      "variant": "6 models",
      "tier_min": null,
      "tier_max": null,
@@ -11328,7 +11389,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "90",
+     "cost": "100",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -11344,7 +11405,7 @@
     },
     {
      "description": "10 models",
-     "cost": "175",
+     "cost": "190",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -11784,7 +11845,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "115",
+     "cost": "105",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -12127,7 +12188,7 @@
     },
     {
      "description": "20 models",
-     "cost": "130",
+     "cost": "140",
      "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
@@ -13038,7 +13099,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "280",
+     "cost": "270",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -15674,7 +15735,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "90",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -16125,7 +16186,7 @@
     },
     {
      "name": "Cornucophagus",
-     "cost": "35",
+     "cost": "20",
      "description": "Lord of Poxes only. In the Declare Battle Formations step select one Plague. Until the end of the battle, while an enemy unit is within Contagion Range of the bearer, that enemy unit has the effect of that Plague in addition to any other.",
      "is_upgrade": false
     }
@@ -16497,13 +16558,13 @@
    "enhancements": [
     {
      "name": "Rejuvenating Swarm",
-     "cost": "20",
+     "cost": "30",
      "description": "DEATH GUARD INFANTRY model only (excluding TERMINATOR models). Attacks that target this unit with a S greater than this unit's T have -1 to Wound rolls.",
      "is_upgrade": false
     },
     {
      "name": "Host of the Hybridised Pox",
-     "cost": "40",
+     "cost": "25",
      "description": "DEATH GUARD INFANTRY model only. (Once per battle, per army) In your Command phase, you can use this ability. Select one of the Plagues listed in Nurgle's Gift. Enemy units within Contagion Range of this unit also have the effect of that Plague, in addition to your army's chosen Plague, until the end of the battle.",
      "is_upgrade": false
     }

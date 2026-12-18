@@ -8,6 +8,46 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Asurmen** (1 model): 135 → 125 pts.",
+     "**Corsair Skyreavers** (5 models): 75 → 70 pts.",
+     "**Corsair Voidscarred** (10 models): 140 → 125 pts.",
+     "**Crimson Hunter** (1 model): 160 → 145 pts.",
+     "**Eldrad Ulthran** (1 model): 120 → 110 pts.",
+     "**Fire Prism**: struttura punteggio riorganizzata (1 model = 150pts → 1 model (1st-2nd unit) = 140pts, 1 model (3rd+ unit) = 150pts).",
+     "**Hemlock Wraithfighter** (1 model): 155 → 140 pts.",
+     "**Maugan Ra** (1 model): 100 → 90 pts.",
+     "**Night Spinner** (1 model (1st-2nd unit)): 165 → 155 pts.",
+     "**Night Spinner** (1 model (3rd+ unit)): 195 → 185 pts.",
+     "**Phantom Titan** (1 model): 2100 → 100 pts.",
+     "**Revenant Titan** (1 model): 1100 → 100 pts.",
+     "**Shroud Runners** (3 models): 90 → 85 pts.",
+     "**Striking Scorpions** (5 models): 75 → 70 pts.",
+     "**Striking Scorpions** (10 models): 145 → 130 pts.",
+     "**Swooping Hawks** (5 models (1st-2nd unit)): 95 → 90 pts.",
+     "**Swooping Hawks** (5 models (3rd+ unit)): 110 → 105 pts.",
+     "**Vyper** (2 models): 150 → 140 pts.",
+     "**Warp Spiders** (5 models (1st-2nd unit)): 105 → 100 pts.",
+     "**Warp Spiders** (10 models (1st-2nd unit)): 200 → 190 pts.",
+     "**Warp Spiders** (5 models (3rd+ unit)): 125 → 120 pts.",
+     "**Warp Spiders** (10 models (3rd+ unit)): 220 → 210 pts.",
+     "**Wave Serpent**: struttura punteggio riorganizzata (1 model = 125pts → 1 model (1st-3rd unit) = 115pts, 1 model (4th+ unit) = 125pts).",
+     "**Death Jester** (1 model): 65 → 60 pts.",
+     "**Skyweavers** (2 models): 90 → 80 pts.",
+     "**Skyweavers** (4 models): 180 → 160 pts.",
+     "**Solitaire** (1 model): 105 → 95 pts.",
+     "**Starweaver**: struttura punteggio riorganizzata (1 model = 80pts → 1 model (1st-3rd unit) = 70pts, 1 model (4th+ unit) = 80pts).",
+     "**Troupe** (5 models): 85 → 75 pts.",
+     "**Troupe** (6 models): 100 → 90 pts.",
+     "**Troupe** (11 models): 190 → 175 pts.",
+     "**Troupe** (12 models): 205 → 180 pts.",
+     "**Voidweaver** (1 model): 115 → 105 pts.",
+     "**Ynnari Raider**: struttura punteggio riorganizzata (1 model = 80pts → 1 model (1st-3rd unit) = 70pts, 1 model (4th+ unit) = 80pts).",
+     "**Ynnari Venom**: struttura punteggio riorganizzata (1 model = 70pts → 1 model (1st-3rd unit) = 65pts, 1 model (4th+ unit) = 75pts)."
+    ]
+   },
+   {
     "date": "2026-10-14",
     "items": [
      "**The Visarch**, **Warlock Conclave**, **Warlock Skyrunners**: sezione Core Abilities, da Leader a Support — queste tre unità non possono più essere allegate come leader a un'unità di scorta. Applicato: cambiato l'ability_id Core da Leader a Support per tutte e tre; rimosse le 7 righe di `Datasheets_leader.csv` che legavano The Visarch alle sue unità di scorta (Warlock, Warlock Conclave non avevano righe in quella tabella, quindi nessun'altra pulizia necessaria lì).",
@@ -365,7 +405,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "135",
+     "cost": "125",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -3536,7 +3576,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "75",
+     "cost": "70",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -4270,7 +4310,7 @@
     },
     {
      "description": "10 models",
-     "cost": "140",
+     "cost": "125",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -4592,7 +4632,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "160",
+     "cost": "145",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5132,7 +5172,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "65",
+     "cost": "60",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5692,7 +5732,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "120",
+     "cost": "110",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -6795,10 +6835,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-2nd unit)",
+     "cost": "140",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "1 model (3rd+ unit)",
      "cost": "150",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 3,
      "tier_max": null,
      "models": 1
     }
@@ -6821,7 +6869,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -7467,7 +7515,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "155",
+     "cost": "140",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -9404,7 +9452,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "100",
+     "cost": "90",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -9550,7 +9598,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "165",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -9558,7 +9606,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "195",
+     "cost": "185",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -9909,7 +9957,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "2100",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -10839,7 +10887,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "1100",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -12004,7 +12052,7 @@
    "points": [
     {
      "description": "3 models",
-     "cost": "90",
+     "cost": "85",
      "variant": "3 models",
      "tier_min": null,
      "tier_max": null,
@@ -12448,7 +12496,7 @@
    "points": [
     {
      "description": "2 models",
-     "cost": "90",
+     "cost": "80",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -12456,7 +12504,7 @@
     },
     {
      "description": "4 models",
-     "cost": "180",
+     "cost": "160",
      "variant": "4 models",
      "tier_min": null,
      "tier_max": null,
@@ -12623,7 +12671,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "105",
+     "cost": "95",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -13029,10 +13077,18 @@
    "options": [],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "70",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "80",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -13058,7 +13114,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -13596,7 +13652,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "75",
+     "cost": "70",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -13604,7 +13660,7 @@
     },
     {
      "description": "10 models",
-     "cost": "145",
+     "cost": "130",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -13839,7 +13895,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "95",
+     "cost": "90",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -13855,7 +13911,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "110",
+     "cost": "105",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -14393,7 +14449,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "85",
+     "cost": "75",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -14401,7 +14457,7 @@
     },
     {
      "description": "6 models",
-     "cost": "100",
+     "cost": "90",
      "variant": "6 models",
      "tier_min": null,
      "tier_max": null,
@@ -14409,7 +14465,7 @@
     },
     {
      "description": "11 models",
-     "cost": "190",
+     "cost": "175",
      "variant": "11 models",
      "tier_min": null,
      "tier_max": null,
@@ -14417,7 +14473,7 @@
     },
     {
      "description": "12 models",
-     "cost": "205",
+     "cost": "180",
      "variant": "12 models",
      "tier_min": null,
      "tier_max": null,
@@ -15293,7 +15349,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "115",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -15489,7 +15545,7 @@
     },
     {
      "description": "2 models",
-     "cost": "150",
+     "cost": "140",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -16679,7 +16735,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "105",
+     "cost": "100",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -16687,7 +16743,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "200",
+     "cost": "190",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -16695,7 +16751,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "125",
+     "cost": "120",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -16703,7 +16759,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "220",
+     "cost": "210",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -17255,10 +17311,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "115",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "125",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -17283,7 +17347,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -19812,10 +19876,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "70",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "80",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -19840,7 +19912,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -20408,10 +20480,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "70",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "65",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -20436,7 +20516,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,

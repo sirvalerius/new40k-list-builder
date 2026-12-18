@@ -10,6 +10,42 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Ahriman** (1 model): 105 → 95 pts.",
+     "**Chaos Predator Destructor** (1 model (3rd+ unit)): 140 → 150 pts.",
+     "**Chaos Rhino**: struttura punteggio riorganizzata (1 model = 90pts → 1 model (1st-3rd unit) = 80pts, 1 model (4th+ unit) = 90pts).",
+     "**Chaos Vindicator** (1 model (1st-2nd unit)): 185 → 175 pts.",
+     "**Chaos Vindicator** (1 model (3rd+ unit)): 195 → 185 pts.",
+     "**Daemon Prince Of Tzeentch** (1 model): 170 → 185 pts.",
+     "**Daemon Prince Of Tzeentch With Wings**: struttura punteggio riorganizzata (1 model (1st unit) = 170pts, 1 model (2nd+ unit) = 180pts → 1 model (1st-2nd unit) = 160pts, 1 model (3rd+ unit) = 180pts).",
+     "**Exalted Sorcerer On Disc Of Tzeentch** (1 model): 95 → 85 pts.",
+     "**Helbrute** (1 model): 110 → 100 pts.",
+     "**Heldrake** (1 model): 175 → 160 pts.",
+     "**Infernal Master** (1 model): 105 → 100 pts.",
+     "**Magnus The Red** (1 model): 455 → 440 pts.",
+     "**Rubric Marines**: struttura punteggio riorganizzata (5 models = 110pts, 10 models = 200pts → 5 models (1st-3rd unit) = 105pts, 10 models (1st-3rd unit) = 190pts, 5 models (4th+ unit) = 115pts, 10 models (4th+ unit) = 200pts).",
+     "**Scarab Occult Terminators** (5 models (1st-2nd unit)): 200 → 190 pts.",
+     "**Scarab Occult Terminators** (5 models (3rd+ unit)): 240 → 230 pts.",
+     "**Sorcerer** (1 model (1st-2nd unit)): 100 → 95 pts.",
+     "**Sorcerer** (1 model (3rd+ unit)): 110 → 105 pts.",
+     "**Kairos Fateweaver** (1 model): 305 → 285 pts.",
+     "**Lord Of Change** (1 model (1st-2nd unit)): 320 → 310 pts.",
+     "**Lord Of Change** (1 model (3rd+ unit)): 340 → 330 pts.",
+     "**Pink Horrors** (10 models): 115 → 105 pts.",
+     "**Defiler**, opzione **Hades Lascannon**: 15 → 10 pts.",
+     "**Forgefiend**, opzione **Ectoplasma Cannon**: nuovo prezzo, 5 pts.",
+     "**Diabolic Savant** (enhancement, Changehost Of Deceit): 20 → 15 pts.",
+     "**Lord of Forbidden Lore** (enhancement, Grand Coven): 20 → 15 pts.",
+     "**Umbralefic Crystal** (enhancement, Grand Coven): 20 → 30 pts.",
+     "**Curse of Life** (enhancement, Ritual Of Regeneration): 20 → 30 pts.",
+     "**Grand Coven**: Force Disposition Disruption → Priority Assets (DP: 3DP → 3DP).",
+     "**Hexwarp Thrallband**: Force Disposition Take And Hold → Take And Hold (DP: 3DP → 2DP).",
+     "**Ritual Of Regeneration**: Force Disposition Take And Hold → Priority Assets (DP: 1DP → 1DP).",
+     "**Rubricae Phalanx**: Force Disposition Take And Hold → Take And Hold (DP: 3DP → 2DP)."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Ahriman** (1 model): 100 → 105 pts.",
@@ -166,7 +202,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "105",
+     "cost": "95",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -1632,7 +1668,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "140",
+     "cost": "150",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -1845,10 +1881,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "80",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "90",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -1874,7 +1918,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -2334,7 +2378,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "185",
+     "cost": "175",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -2342,7 +2386,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "195",
+     "cost": "185",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -2535,7 +2579,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "170",
+     "cost": "185",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -2684,18 +2728,18 @@
    "options": [],
    "points": [
     {
-     "description": "1 model (1st unit)",
-     "cost": "170",
+     "description": "1 model (1st-2nd unit)",
+     "cost": "160",
      "variant": "1 model",
      "tier_min": 1,
-     "tier_max": 1,
+     "tier_max": 2,
      "models": 1
     },
     {
-     "description": "1 model (2nd+ unit)",
+     "description": "1 model (3rd+ unit)",
      "cost": "180",
      "variant": "1 model",
-     "tier_min": 2,
+     "tier_min": 3,
      "tier_max": null,
      "models": 1
     }
@@ -3010,7 +3054,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy baleflamer)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -3055,7 +3099,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy missile launcher)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -3710,7 +3754,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "95",
+     "cost": "85",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5257,7 +5301,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "110",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5537,7 +5581,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "175",
+     "cost": "160",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -6030,7 +6074,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "105",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -6178,7 +6222,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "305",
+     "cost": "285",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -7765,7 +7809,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "320",
+     "cost": "310",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -7773,7 +7817,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "340",
+     "cost": "330",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -7981,7 +8025,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "455",
+     "cost": "440",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -8785,7 +8829,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "115",
+     "cost": "105",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -9774,34 +9818,34 @@
    ],
    "points": [
     {
-     "description": "5 models",
-     "cost": "100",
+     "description": "5 models (1st-3rd unit)",
+     "cost": "105",
      "variant": "5 models",
-     "tier_min": null,
-     "tier_max": null,
+     "tier_min": 1,
+     "tier_max": 3,
      "models": 5
     },
     {
-     "description": "10 models",
+     "description": "10 models (1st-3rd unit)",
      "cost": "190",
      "variant": "10 models",
-     "tier_min": null,
-     "tier_max": null,
+     "tier_min": 1,
+     "tier_max": 3,
      "models": 10
     },
     {
-     "description": "5 models",
-     "cost": "110",
+     "description": "5 models (4th+ unit)",
+     "cost": "115",
      "variant": "5 models",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 5
     },
     {
-     "description": "10 models",
+     "description": "10 models (4th+ unit)",
      "cost": "200",
      "variant": "10 models",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 10
     }
@@ -9827,7 +9871,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 5,
    "model_max": 10,
    "countable": true,
@@ -10044,7 +10088,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "200",
+     "cost": "190",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -10060,7 +10104,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "240",
+     "cost": "230",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -11510,7 +11554,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "100",
+     "cost": "95",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -11518,7 +11562,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "110",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -13767,7 +13811,7 @@
     },
     {
      "name": "Diabolic Savant",
-     "cost": "20",
+     "cost": "15",
      "description": "Thousand Sons Infantry model only. While the bearer is within 6\" of one or more friendly Scintillating Legions units, each time the bearer Channels the Warp, add 1 to the Psychic test result.",
      "is_upgrade": false
     },
@@ -13843,7 +13887,7 @@
    "enhancements": [
     {
      "name": "Lord of Forbidden Lore",
-     "cost": "20",
+     "cost": "15",
      "description": "<span class=\"kwb\">THOUSAND</span> <span class=\"kwb\">SONS</span> model only. Each time the bearer manifests a Ritual, while resolving that Ritual, add 6\" to its range.",
      "is_upgrade": false
     },
@@ -13855,7 +13899,7 @@
     },
     {
      "name": "Umbralefic Crystal",
-     "cost": "20",
+     "cost": "30",
      "description": "<span class=\"kwb\">THOUSAND</span> <span class=\"kwb\">SONS</span> model only. Once per battle, in your Command phase, if the bearer’s unit is not within Engagement Range of one or more enemy units, you can remove that unit from the battlefield and place it into Strategic Reserves. In the Reinforcements step of your next Movement phase, set that unit back up anywhere on the battlefield that is more than 9\" horizontally away from all enemy units.",
      "is_upgrade": false
     },
@@ -13905,7 +13949,7 @@
     }
    ],
    "dp_cost": 3,
-   "force_disposition": "DISRUPTION",
+   "force_disposition": "PRIORITY ASSETS",
    "exclusive_tag": "",
    "restriction": "",
    "keyword_grants": [],
@@ -13986,7 +14030,7 @@
      "description": "<b>WHEN:</b> Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One <span class=\"kwb\">THOUSAND</span> <span class=\"kwb\">SONS</span> unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, roll one D6, adding 1 to the result if your unit is wholly within your army’s Flow of Magic: on a 4+, do not remove it from play. That destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
     }
    ],
-   "dp_cost": 3,
+   "dp_cost": 2,
    "force_disposition": "TAKE AND HOLD",
    "exclusive_tag": "",
    "restriction": "",
@@ -14013,7 +14057,7 @@
     },
     {
      "name": "Curse of Life",
-     "cost": "20",
+     "cost": "30",
      "description": "INFANTRY/MOUNTED THOUSAND SONS PSYKER model only. When this model heals as a result of the Sorcerous Invigoration detachment rule, you can add 3 to the number of wounds healed.",
      "is_upgrade": false
     }
@@ -14039,7 +14083,7 @@
     }
    ],
    "dp_cost": 1,
-   "force_disposition": "TAKE AND HOLD",
+   "force_disposition": "PRIORITY ASSETS",
    "exclusive_tag": "",
    "restriction": "",
    "keyword_grants": [],
@@ -14120,7 +14164,7 @@
      "description": "<b>WHEN:</b> Your Shooting phase.<br><br><b>TARGET:</b> One Thousand Sons Psyker unit from your army that has not been selected to shoot this phase.<br><br><b>EFFECT:</b> Until the end of the phase, all inferno bolt pistols, inferno boltguns, inferno combi-bolters and inferno combi-weapons equipped by models in your unit have the [PSYCHIC] ability and a Strength characteristic of 5."
     }
    ],
-   "dp_cost": 3,
+   "dp_cost": 2,
    "force_disposition": "TAKE AND HOLD",
    "exclusive_tag": "",
    "restriction": "",

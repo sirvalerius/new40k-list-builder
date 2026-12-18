@@ -8,6 +8,29 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Brotherhood Terminator Squad**: struttura punteggio riorganizzata (4 models = 140pts, 5 models = 175pts, 8 models = 300pts, 10 models = 360pts → 4 models = 150pts, 5 models = 185pts, 8 models = 315pts, 10 models = 380pts).",
+     "**Brotherhood Chaplain** (1 model): 70 → 60 pts.",
+     "**Brotherhood Librarian** (1 model (1st unit)): 95 → 85 pts.",
+     "**Brotherhood Librarian** (1 model (2nd+ unit)): 100 → 95 pts.",
+     "**Brotherhood Terminator Squad** (4 models): 140 → 150 pts.",
+     "**Brotherhood Terminator Squad** (5 models): 175 → 185 pts.",
+     "**Brotherhood Terminator Squad** (8 models): 300 → 315 pts.",
+     "**Brotherhood Terminator Squad** (10 models): 360 → 380 pts.",
+     "**Grand Master Voldus** (1 model): 130 → 120 pts.",
+     "**Nemesis Dreadknight** (1 model (1st-2nd unit)): 205 → 195 pts.",
+     "**Nemesis Dreadknight** (1 model (3rd+ unit)): 220 → 210 pts.",
+     "**Paladin Squad** (8 models (1st-2nd unit)): 385 → 370 pts.",
+     "**Paladin Squad** (10 models (1st-2nd unit)): 490 → 460 pts.",
+     "**Paladin Squad** (8 models (3rd+ unit)): 425 → 410 pts.",
+     "**Paladin Squad** (10 models (3rd+ unit)): 530 → 500 pts.",
+     "**Razorback**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 80pts, 1 model (4th+ unit) = 90pts).",
+     "**Rhino**: struttura punteggio riorganizzata (1 model = 80pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Stormraven Gunship**, opzione **Hurricane Bolter**: nuovo prezzo, 10 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Brotherhood Terminator Squad** (4 models): 140 → 150 pts.",
@@ -693,7 +716,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "70",
+     "cost": "60",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -856,7 +879,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "95",
+     "cost": "85",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -864,7 +887,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "100",
+     "cost": "95",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -1272,38 +1295,6 @@
     {
      "description": "10 models",
      "cost": "380",
-     "variant": "10 models",
-     "tier_min": null,
-     "tier_max": null,
-     "models": 10
-    },
-    {
-     "description": "4 models",
-     "cost": "140",
-     "variant": "4 models",
-     "tier_min": null,
-     "tier_max": null,
-     "models": 4
-    },
-    {
-     "description": "5 models",
-     "cost": "175",
-     "variant": "5 models",
-     "tier_min": null,
-     "tier_max": null,
-     "models": 5
-    },
-    {
-     "description": "8 models",
-     "cost": "300",
-     "variant": "8 models",
-     "tier_min": null,
-     "tier_max": null,
-     "models": 8
-    },
-    {
-     "description": "10 models",
-     "cost": "360",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -2296,7 +2287,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "130",
+     "cost": "120",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4389,7 +4380,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "205",
+     "cost": "195",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -4397,7 +4388,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "220",
+     "cost": "210",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -4654,7 +4645,7 @@
     },
     {
      "description": "8 models (1st-2nd unit)",
-     "cost": "385",
+     "cost": "370",
      "variant": "8 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -4662,7 +4653,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "490",
+     "cost": "460",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -4686,7 +4677,7 @@
     },
     {
      "description": "8 models (3rd+ unit)",
-     "cost": "425",
+     "cost": "410",
      "variant": "8 models",
      "tier_min": 3,
      "tier_max": null,
@@ -4694,7 +4685,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "530",
+     "cost": "500",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -5458,10 +5449,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "85",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "80",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "90",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -5486,7 +5485,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -5636,10 +5635,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "80",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "85",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -5664,7 +5671,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -6372,7 +6379,7 @@
    "weapon_options": [
     {
      "text": "This model can be equipped with 2 hurricane bolters.",
-     "cost": 0,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",

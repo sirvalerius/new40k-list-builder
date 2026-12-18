@@ -9,6 +9,25 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Callidus Assassin** (1 model): 100 → 90 pts.",
+     "**Culexus Assassin** (1 model): 85 → 75 pts.",
+     "**Eversor Assassin** (1 model): 100 → 90 pts.",
+     "**Exaction Squad** (11 models): 90 → 80 pts.",
+     "**Imperial Navy Breachers** (10 models): 90 → 80 pts.",
+     "**Imperial Rhino**: struttura punteggio riorganizzata (1 model = 75pts → 1 model (1st-3rd unit) = 65pts, 1 model (4th+ unit) = 75pts).",
+     "**Inquisitorial Chimera**: struttura punteggio riorganizzata (1 model = 70pts → 1 model (1st-3rd unit) = 60pts, 1 model (4th+ unit) = 70pts).",
+     "**Sisters Of Battle Immolator**: struttura punteggio riorganizzata (1 model = 100pts → 1 model (1st-3rd unit) = 100pts, 1 model (4th+ unit) = 110pts).",
+     "**Sisters Of Battle Squad** (10 models): 110 → 90 pts.",
+     "**Vigilant Squad** (11 models): 85 → 75 pts.",
+     "**Vindicare Assassin** (1 model): 110 → 100 pts.",
+     "**Decoy Targets** (enhancement, Veiled Blade Elimination Force): 40 → 15 pts.",
+     "**Esoteric Explosives** (enhancement, Veiled Blade Elimination Force): 40 → 10 pts.",
+     "**Micromelta Rounds** (enhancement, Veiled Blade Elimination Force): 45 → 20 pts."
+    ]
+   },
+   {
     "date": "2026-10-14",
     "items": [
      "**Aquila Kill Team**: datasheet rimossa dal faction pack. Applicato: rimossa la datasheet (id `000004174`) e tutte le righe collegate da `Datasheets.csv`, `Datasheets_abilities.csv`, `Datasheets_wargear.csv`, `Datasheets_keywords.csv`, `Datasheets_models_cost.csv`, `Datasheets_unit_composition.csv`, `Datasheets_options.csv` (le tabelle ponte `Datasheets_detachment_abilities.csv`/`Datasheets_stratagems.csv` non sono state toccate: non sono lette dalla pipeline, vedi `CLAUDE.md`).",
@@ -153,7 +172,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "100",
+     "cost": "90",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -565,7 +584,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "85",
+     "cost": "75",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -1825,7 +1844,7 @@
     },
     {
      "text": "Plasma cannon (instead of storm bolter)",
-     "cost": 0,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -1871,7 +1890,7 @@
     },
     {
      "text": "Storm bolter and 1 chainfist (instead of power fist and storm bolter)",
-     "cost": 0,
+     "cost": 5,
      "type": "wargear",
      "limit": {
       "kind": "all"
@@ -1913,7 +1932,7 @@
     },
     {
      "text": "Equip Storm Shield",
-     "cost": 5,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "all"
@@ -2026,7 +2045,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "100",
+     "cost": "90",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -2251,7 +2270,7 @@
    "points": [
     {
      "description": "11 models",
-     "cost": "90",
+     "cost": "80",
      "variant": "11 models",
      "tier_min": null,
      "tier_max": null,
@@ -3339,7 +3358,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "90",
+     "cost": "80",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -3590,10 +3609,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "65",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -3618,7 +3645,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -6651,10 +6678,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "60",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "70",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -6679,7 +6714,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -9356,10 +9391,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
      "cost": "100",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "110",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -9385,7 +9428,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -9698,7 +9741,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "110",
+     "cost": "90",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -11123,7 +11166,7 @@
    "points": [
     {
      "description": "11 models",
-     "cost": "85",
+     "cost": "75",
      "variant": "11 models",
      "tier_min": null,
      "tier_max": null,
@@ -11350,7 +11393,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "110",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -12225,13 +12268,13 @@
    "enhancements": [
     {
      "name": "Decoy Targets",
-     "cost": "40",
+     "cost": "15",
      "description": "Callidus Assassin models only. Twice per battle, in your Movement phase, you can select one other friendly Infantry model that is on the battlefield and not within Engagement Range of one or more enemy units. The selected model is destroyed (ignoring any rules that are triggered when a model is destroyed) and this model is removed from the battlefield and set up again as close as possible to where that destroyed model was and not within Engagement Range of one or more enemy units. This ability cannot be used more than once in the same battle round.",
      "is_upgrade": false
     },
     {
      "name": "Esoteric Explosives",
-     "cost": "40",
+     "cost": "10",
      "description": "Culexus Assassin models only. Each time this model is targeted with the Grenades Stratagem, 1 mortal wound is inflicted for each D6 roll of 3+ instead of for each 4+.",
      "is_upgrade": false
     },
@@ -12243,7 +12286,7 @@
     },
     {
      "name": "Micromelta Rounds",
-     "cost": "45",
+     "cost": "20",
      "description": "Vindicare Assassin models only. This model’s exitus rifle has the [ANTI-MONSTER 4+] and [ANTI-VEHICLE 4+] abilities.",
      "is_upgrade": false
     }

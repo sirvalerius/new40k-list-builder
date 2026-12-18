@@ -9,6 +9,29 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Angron** (1 model): 330 → 350 pts.",
+     "**Chaos Rhino**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 80pts, 1 model (4th+ unit) = 90pts).",
+     "**Daemon Prince Of Khorne** (1 model): 200 → 180 pts.",
+     "**Exalted Eightbound** (3 models (1st-2nd unit)): 130 → 135 pts.",
+     "**Exalted Eightbound** (6 models (1st-2nd unit)): 260 → 270 pts.",
+     "**Exalted Eightbound** (3 models (3rd+ unit)): 145 → 150 pts.",
+     "**Exalted Eightbound** (6 models (3rd+ unit)): 275 → 285 pts.",
+     "**Forgefiend** (1 model (1st-2nd unit)): 140 → 150 pts.",
+     "**Forgefiend** (1 model (3rd+ unit)): 155 → 165 pts.",
+     "**Heldrake** (1 model): 175 → 155 pts.",
+     "**Khorne Berzerkers** (10 models): 170 → 180 pts.",
+     "**Khorne Berzerkers** (20 models): 330 → 340 pts.",
+     "**Lord On Juggernaut** (1 model): 95 → 105 pts.",
+     "**Bloodthirster** (1 model (1st-2nd unit)): 320 → 310 pts.",
+     "**Bloodthirster** (1 model (3rd+ unit)): 335 → 325 pts.",
+     "**Defiler**, opzione **Hades Lascannon**: 15 → 10 pts.",
+     "**Gore-stained Veterans (Upgrade)** (enhancement, Butchers Of Khorne): 25 → 20 pts.",
+     "**Archslaughterer** (enhancement, Vessels Of Wrath): 40 → 30 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Chaos Land Raider** (1 model (1st-2nd unit)): 220 → 200 pts.",
@@ -198,7 +221,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "330",
+     "cost": "350",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -859,7 +882,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "320",
+     "cost": "310",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -867,7 +890,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "335",
+     "cost": "325",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -2059,10 +2082,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "85",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "80",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "90",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -2088,7 +2119,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -2856,7 +2887,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "200",
+     "cost": "180",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -3312,7 +3343,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy baleflamer)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -3357,7 +3388,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy missile launcher)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -3937,7 +3968,7 @@
    "points": [
     {
      "description": "3 models (1st-2nd unit)",
-     "cost": "130",
+     "cost": "135",
      "variant": "3 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -3945,7 +3976,7 @@
     },
     {
      "description": "6 models (1st-2nd unit)",
-     "cost": "260",
+     "cost": "270",
      "variant": "6 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -3953,7 +3984,7 @@
     },
     {
      "description": "3 models (3rd+ unit)",
-     "cost": "145",
+     "cost": "150",
      "variant": "3 models",
      "tier_min": 3,
      "tier_max": null,
@@ -3961,7 +3992,7 @@
     },
     {
      "description": "6 models (3rd+ unit)",
-     "cost": "275",
+     "cost": "285",
      "variant": "6 models",
      "tier_min": 3,
      "tier_max": null,
@@ -5236,7 +5267,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "140",
+     "cost": "150",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -5244,7 +5275,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "155",
+     "cost": "165",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -6148,7 +6179,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "175",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -6866,7 +6897,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "170",
+     "cost": "180",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -6874,7 +6905,7 @@
     },
     {
      "description": "20 models",
-     "cost": "330",
+     "cost": "340",
      "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
@@ -9210,7 +9241,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "95",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -13443,7 +13474,7 @@
     },
     {
      "name": "Gore-stained Veterans (Upgrade)",
-     "cost": "25",
+     "cost": "20",
      "description": "TERMINATOR SQUAD unit only. This unit's melee attacks have +1 WS.",
      "is_upgrade": true
     }
@@ -13817,7 +13848,7 @@
    "enhancements": [
     {
      "name": "Archslaughterer",
-     "cost": "40",
+     "cost": "30",
      "description": "<span class=\"kwb\">WORLD</span> <span class=\"kwb\">EATERS</span> model only. Improve the Armour Penetration characteristic of melee weapons equipped by the bearer by 1. While the bearer is a <span class=\"kwb\">VESSEL</span> <span class=\"kwb\">OF</span> <span class=\"kwb\">WRATH</span> , improve the Damage characteristic of those weapons by 1 as well.",
      "is_upgrade": false
     },

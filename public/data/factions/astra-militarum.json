@@ -8,6 +8,38 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Baneblade** (1 model (1st unit)): 450 → 415 pts.",
+     "**Baneblade** (1 model (2nd+ unit)): 470 → 450 pts.",
+     "**Cadian Shock Troops** (10 models): 70 → 65 pts.",
+     "**Cadian Shock Troops** (20 models): 145 → 130 pts.",
+     "**Catachan Jungle Fighters** (10 models): 70 → 65 pts.",
+     "**Catachan Jungle Fighters** (20 models): 135 → 120 pts.",
+     "**Centaur Rsv**: struttura punteggio riorganizzata (1 model = 75pts → 1 model (1st-3rd unit) = 65pts, 1 model (4th+ unit) = 75pts).",
+     "**Chimera**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Commissar Yarrick** (1 model): 110 → 130 pts.",
+     "**Death Korps Of Krieg** (10 models): 70 → 65 pts.",
+     "**Death Korps Of Krieg** (20 models): 135 → 130 pts.",
+     "**Hellhound** (1 model (1st-2nd unit)): 115 → 105 pts.",
+     "**Hellhound** (1 model (3rd+ unit)): 125 → 115 pts.",
+     "**Hippogriff Afv** (2 models): 140 → 130 pts.",
+     "**Leman Russ Commander** (1 model (1st-2nd unit)): 195 → 180 pts.",
+     "**Leman Russ Commander** (1 model (3rd+ unit)): 210 → 195 pts.",
+     "**Militarum Tempestus Command Squad** (5 models (1st-2nd unit)): 85 → 90 pts.",
+     "**Militarum Tempestus Command Squad** (5 models (3rd+ unit)): 95 → 110 pts.",
+     "**Rogal Dorn Battle Tank** (1 model (1st unit)): 260 → 245 pts.",
+     "**Rogal Dorn Battle Tank** (1 model (2nd+ unit)): 275 → 260 pts.",
+     "**Rogal Dorn Commander** (1 model (1st unit)): 290 → 275 pts.",
+     "**Rogal Dorn Commander** (1 model (2nd+ unit)): 305 → 290 pts.",
+     "**Taurox**: struttura punteggio riorganizzata (1 model = 75pts → 1 model (1st-3rd unit) = 65pts, 1 model (4th+ unit) = 75pts).",
+     "**Taurox Prime**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Tempestus Scions**: struttura punteggio riorganizzata (5 models (1st-2nd unit) = 75pts, 10 models (1st-2nd unit) = 150pts, 5 models (3rd+ unit) = 85pts, 10 models (3rd+ unit) = 160pts → 5 models = 70pts, 10 models = 150pts).",
+     "**Ursula Creed** (1 model): 85 → 70 pts.",
+     "**Grizzled Company**: Force Disposition Priority Assets → Take And Hold (DP: 3DP → 3DP)."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Basilisk**: struttura punteggio riorganizzata (1 model (1st unit) = 115pts, 1 model (2nd+ unit) = 135pts → 1 model (1st-2nd unit) = 115pts, 1 model (3rd+ unit) = 145pts).",
@@ -2288,7 +2320,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "450",
+     "cost": "415",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -2296,7 +2328,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "470",
+     "cost": "450",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -4766,7 +4798,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "70",
+     "cost": "65",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -4774,7 +4806,7 @@
     },
     {
      "description": "20 models",
-     "cost": "145",
+     "cost": "130",
      "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
@@ -6237,7 +6269,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "70",
+     "cost": "65",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -6245,7 +6277,7 @@
     },
     {
      "description": "20 models",
-     "cost": "135",
+     "cost": "120",
      "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
@@ -6533,10 +6565,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "65",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -6562,7 +6602,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -6739,10 +6779,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -6768,7 +6816,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -7804,7 +7852,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "110",
+     "cost": "130",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -8770,7 +8818,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "70",
+     "cost": "65",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -8778,7 +8826,7 @@
     },
     {
      "description": "20 models",
-     "cost": "135",
+     "cost": "130",
      "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
@@ -12184,7 +12232,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "115",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -12192,7 +12240,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "125",
+     "cost": "115",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -12677,7 +12725,7 @@
     },
     {
      "description": "2 models",
-     "cost": "140",
+     "cost": "130",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -15227,7 +15275,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "195",
+     "cost": "180",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -15235,7 +15283,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "210",
+     "cost": "195",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -21270,7 +21318,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "85",
+     "cost": "90",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -21278,7 +21326,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "95",
+     "cost": "110",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -24298,7 +24346,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "260",
+     "cost": "245",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -24306,7 +24354,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "275",
+     "cost": "260",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -24606,7 +24654,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "290",
+     "cost": "275",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -24614,7 +24662,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "305",
+     "cost": "290",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -28050,10 +28098,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "65",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -28078,7 +28134,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -28244,10 +28300,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -28272,7 +28336,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -29191,34 +29255,18 @@
    ],
    "points": [
     {
-     "description": "5 models (1st-2nd unit)",
-     "cost": "75",
+     "description": "5 models",
+     "cost": "70",
      "variant": "5 models",
-     "tier_min": 1,
-     "tier_max": 2,
-     "models": 5
-    },
-    {
-     "description": "10 models (1st-2nd unit)",
-     "cost": "150",
-     "variant": "10 models",
-     "tier_min": 1,
-     "tier_max": 2,
-     "models": 10
-    },
-    {
-     "description": "5 models (3rd+ unit)",
-     "cost": "85",
-     "variant": "5 models",
-     "tier_min": 3,
+     "tier_min": null,
      "tier_max": null,
      "models": 5
     },
     {
-     "description": "10 models (3rd+ unit)",
-     "cost": "160",
+     "description": "10 models",
+     "cost": "150",
      "variant": "10 models",
-     "tier_min": 3,
+     "tier_min": null,
      "tier_max": null,
      "models": 10
     }
@@ -29243,7 +29291,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": true,
+   "has_order_tiers": false,
    "model_min": 5,
    "model_max": 10,
    "countable": true,
@@ -29682,7 +29730,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "85",
+     "cost": "70",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -31668,7 +31716,7 @@
     }
    ],
    "dp_cost": 3,
-   "force_disposition": "PRIORITY ASSETS",
+   "force_disposition": "TAKE AND HOLD",
    "exclusive_tag": "",
    "restriction": "",
    "keyword_grants": [],

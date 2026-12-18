@@ -6,6 +6,19 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Kâhl** (1 model): 65 → 75 pts.",
+     "**Kapricus Carrier**: struttura punteggio riorganizzata (1 model = 75pts → 1 model (1st-3rd unit) = 70pts, 1 model (4th+ unit) = 80pts).",
+     "**Sagitaur**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 85pts, 1 model (4th+ unit) = 95pts).",
+     "**Ûthar The Destined** (1 model): 100 → 80 pts.",
+     "**Saturation Rounds (Upgrade)** (enhancement, Armoured Trailblazers): 10 → 15 pts.",
+     "**Graviton Vault** (enhancement, Hearthfyre Arsenal): 5 → 10 pts.",
+     "**Mantle of Elders** (enhancement, Hearthfyre Arsenal): 10 → 15 pts.",
+     "**Writ of Acquisition** (enhancement, Persecution Prospect): 10 → 20 pts."
+    ]
+   },
+   {
     "date": "2026-10-14",
     "items": [
      "FAQ: l'abilità Science Guild Support di un Arkanyst Evaluator NON concede Lone Operative a quel modello se l'unica altra unità entro 3\" è un altro Arkanyst Evaluator."
@@ -3509,10 +3522,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "75",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "70",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "80",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -3538,7 +3559,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -3885,7 +3906,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "65",
+     "cost": "75",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4236,10 +4257,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "95",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -4262,7 +4291,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -4396,7 +4425,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "100",
+     "cost": "80",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4461,7 +4490,7 @@
    "enhancements": [
     {
      "name": "Saturation Rounds (Upgrade)",
-     "cost": "10",
+     "cost": "15",
      "description": "SAGITAUR unit only. This unit's ranged attacks have [IGNORES COVER].",
      "is_upgrade": true
     },
@@ -4823,13 +4852,13 @@
     },
     {
      "name": "Mantle of Elders",
-     "cost": "10",
+     "cost": "15",
      "description": "Memnyr Strategist model only. Each time the bearer’s unit is selected to shoot, if you spend YP using the Optimal Application Detachment rule when doing so, you can roll one D6: on a 2+, you gain 1YP.",
      "is_upgrade": false
     },
     {
      "name": "Graviton Vault",
-     "cost": "5",
+     "cost": "10",
      "description": "Iron-master model only. In your Shooting phase, after the bearer has shot, and in the Fight phase, after the bearer has fought, select one enemy <span class=\"kwb\">MONSTER</span> or <span class=\"kwb\">VEHICLE</span> unit hit by one or more of those attacks. Until the start of your next turn, that enemy unit is suppressed. While a unit is suppressed, each time a model in that unit makes an attack, subtract 1 from the Hit roll.",
      "is_upgrade": false
     }
@@ -5115,7 +5144,7 @@
     },
     {
      "name": "Writ of Acquisition",
-     "cost": "10",
+     "cost": "20",
      "description": "<span class=\"kwb\">LEAGUES</span> <span class=\"kwb2\">OF</span> <span class=\"kwb\">VOTANN</span> model only. In your Shooting phase, after the bearer’s unit has shot, you gain 1YP for each assailed enemy unit hit by one or more of those attacks (to a maximum of 3YP).",
      "is_upgrade": false
     },

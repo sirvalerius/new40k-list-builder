@@ -8,6 +8,16 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Knight Castellan** (1 model (1st unit)): 425 → 435 pts.",
+     "**Knight Castellan** (1 model (2nd+ unit)): 450 → 460 pts.",
+     "**Knight Valiant** (1 model (1st-2nd unit)): 390 → 400 pts.",
+     "**Knight Valiant** (1 model (3rd+ unit)): 405 → 415 pts.",
+     "**Questoris Companions**: Force Disposition Take And Hold → Take And Hold (DP: 3DP → 2DP)."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Cerastus Knight Atrapos** (1 model (1st unit)): 405 → 420 pts.",
@@ -2080,7 +2090,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "425",
+     "cost": "435",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -2088,7 +2098,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "450",
+     "cost": "460",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -4306,7 +4316,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "390",
+     "cost": "400",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -4314,7 +4324,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "405",
+     "cost": "415",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -6617,7 +6627,7 @@
      "description": "<b>WHEN:</b> Your Shooting phase or the Fight phase.<br><br><b>TARGET:</b> One Imperial Knights Titanic model from your army that has not been selected to shoot or fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time your model makes an attack that targets a <span class=\"kwb\">MONSTER</span>, <span class=\"kwb\">TITANIC</span> or <span class=\"kwb\">WALKER</span> unit, add 1 to the Hit roll and add 1 to the Wound roll."
     }
    ],
-   "dp_cost": 3,
+   "dp_cost": 2,
    "force_disposition": "TAKE AND HOLD",
    "exclusive_tag": "",
    "restriction": "",

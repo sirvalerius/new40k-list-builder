@@ -8,6 +8,24 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Aberrants** (5 models (1st-2nd unit)): 140 → 150 pts.",
+     "**Aberrants** (10 models (1st-2nd unit)): 280 → 300 pts.",
+     "**Aberrants** (5 models (3rd+ unit)): 150 → 160 pts.",
+     "**Aberrants** (10 models (3rd+ unit)): 290 → 310 pts.",
+     "**Abominant** (1 model (1st-2nd unit)): 85 → 95 pts.",
+     "**Abominant** (1 model (3rd+ unit)): 95 → 105 pts.",
+     "**Goliath Truck**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Patriarch** (1 model): 80 → 85 pts.",
+     "**Primus** (1 model): 60 → 75 pts.",
+     "**Purestrain Genestealers** (5 models (1st-2nd unit)): 75 → 80 pts.",
+     "**Purestrain Genestealers** (10 models (1st-2nd unit)): 140 → 150 pts.",
+     "**Purestrain Genestealers** (5 models (3rd+ unit)): 85 → 90 pts.",
+     "**Purestrain Genestealers** (10 models (3rd+ unit)): 150 → 160 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Acolyte Hybrids With Autopistols** (5 models): 70 → 65 pts.",
@@ -119,7 +137,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "140",
+     "cost": "150",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -127,7 +145,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "280",
+     "cost": "300",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -135,7 +153,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "150",
+     "cost": "160",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -143,7 +161,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "290",
+     "cost": "310",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -255,7 +273,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "85",
+     "cost": "95",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -263,7 +281,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "95",
+     "cost": "105",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -11379,10 +11397,18 @@
    "options": [],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -11406,7 +11432,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -23605,7 +23631,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "80",
+     "cost": "85",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -24096,7 +24122,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "60",
+     "cost": "75",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -24227,7 +24253,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "75",
+     "cost": "80",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -24235,7 +24261,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "140",
+     "cost": "150",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -24243,7 +24269,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "85",
+     "cost": "90",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -24251,7 +24277,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "150",
+     "cost": "160",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,

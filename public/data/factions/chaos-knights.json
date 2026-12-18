@@ -9,6 +9,17 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Knight Tyrant** (1 model (1st unit)): 390 → 400 pts.",
+     "**Knight Tyrant** (1 model (2nd+ unit)): 410 → 420 pts.",
+     "**Blasphemous Engine** (enhancement, Infernal Lance): 35 → 25 pts.",
+     "**Blade of Celerity** (enhancement, Lords Of Dread): 35 → 25 pts.",
+     "**Blessing of the Dark Master** (enhancement, Lords Of Dread): 20 → 30 pts.",
+     "**Malevolent Heraldry** (enhancement, Traitoris Lance): 30 → 20 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Knight Abominant** (1 model (1st-2nd unit)): 355 → 350 pts.",
@@ -4164,7 +4175,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "390",
+     "cost": "400",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -4172,7 +4183,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "410",
+     "cost": "420",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -7665,7 +7676,7 @@
     },
     {
      "name": "Blasphemous Engine",
-     "cost": "35",
+     "cost": "25",
      "description": "<span class=\"kwb\">CHAOS</span> <span class=\"kwb\">KNIGHTS</span> model only. Add 2 to the bearer’s Wounds characteristic. Each time the bearer’s unit makes a Malefic Surge, you can re-roll the Leadership test taken to see if it suffers any mortal wounds.",
      "is_upgrade": false
     },
@@ -7747,7 +7758,7 @@
     },
     {
      "name": "Blade of Celerity",
-     "cost": "35",
+     "cost": "25",
      "description": "<span class=\"kwb\">CHAOS</span> <span class=\"kwb\">KNIGHTS</span> model only. The bearer’s ranged weapons have the [ASSAULT] ability. In addition, once per battle, in the Fight phase, the bearer can use this Enhancement. If it does, until the end of the phase, models in the bearer’s unit have the Fights First ability.",
      "is_upgrade": false
     },
@@ -7771,7 +7782,7 @@
     },
     {
      "name": "Blessing of the Dark Master",
-     "cost": "20",
+     "cost": "30",
      "description": "<span class=\"kwb\">CHAOS</span> <span class=\"kwb\">KNIGHTS</span> model only. The bearer has the Stealth ability. In addition, once per battle, after you make a saving throw for the bearer, you can change the Damage characteristic of that attack to 0.",
      "is_upgrade": false
     }
@@ -7847,7 +7858,7 @@
     },
     {
      "name": "Malevolent Heraldry",
-     "cost": "30",
+     "cost": "20",
      "description": "<span class=\"kwb\">CHAOS</span> <span class=\"kwb\">KNIGHTS</span> model only. Each time you roll dice to randomly select which Dread abilities are active for your army, if the bearer is on the battlefield, you can re-roll one or both results rolled.",
      "is_upgrade": false
     },

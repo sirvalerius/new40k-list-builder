@@ -8,6 +8,36 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Castigator** (1 model (1st-2nd unit)): 165 → 175 pts.",
+     "**Castigator** (1 model (3rd+ unit)): 185 → 195 pts.",
+     "**Celestian Insidiants**: struttura punteggio riorganizzata (10 models = 115pts → 10 models (1st-2nd unit) = 115pts, 10 models (3rd+ unit) = 125pts).",
+     "**Dialogus** (1 model): 40 → 30 pts.",
+     "**Dogmata** (1 model): 45 → 35 pts.",
+     "**Dominion Squad** (10 models (1st-2nd unit)): 90 → 100 pts.",
+     "**Dominion Squad** (10 models (3rd+ unit)): 100 → 110 pts.",
+     "**Exorcist** (1 model (1st-2nd unit)): 175 → 180 pts.",
+     "**Exorcist** (1 model (3rd+ unit)): 215 → 220 pts.",
+     "**Imagifier** (1 model): 55 → 45 pts.",
+     "**Immolator**: struttura punteggio riorganizzata (1 model = 120pts → 1 model (1st-3rd unit) = 110pts, 1 model (4th+ unit) = 125pts).",
+     "**Intranzia Fraye** (1 model): 135 → 155 pts.",
+     "**Mortifiers** (2 models): 130 → 140 pts.",
+     "**Morvenn Vahl** (1 model): 215 → 245 pts.",
+     "**Paragon Warsuits** (3 models (1st-2nd unit)): 165 → 185 pts.",
+     "**Paragon Warsuits** (3 models (3rd+ unit)): 175 → 195 pts.",
+     "**Repentia Squad**: struttura punteggio riorganizzata (5 models = 70pts, 10 models = 140pts → 5 models (1st-2nd unit) = 70pts, 10 models (1st-2nd unit) = 150pts, 5 models (3rd+ unit) = 80pts, 10 models (3rd+ unit) = 160pts).",
+     "**Saint Celestine** (3 models): 135 → 125 pts.",
+     "**Sororitas Rhino**: struttura punteggio riorganizzata (1 model = 75pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Triumph Of Saint Katherine** (1 model): 245 → 260 pts.",
+     "**Paragon Warsuits**, opzione **Multi-melta**: 10 → 5 pts.",
+     "**Symphonic Payload (Upgrade)** (enhancement, Chorus Of Condemnation): 10 → 15 pts.",
+     "**Catechism of Divine Penitence** (enhancement, Penitent Host): 20 → 15 pts.",
+     "**Psalm of Righteous Judgement** (enhancement, Penitent Host): 30 → 20 pts.",
+     "**Refrain of Enduring Faith** (enhancement, Penitent Host): 25 → 15 pts."
+    ]
+   },
+   {
     "date": "2026-10-14",
     "items": [
      "**Exorcist** (1 model (1st-2nd unit)): 180 → 175 pts.",
@@ -1739,7 +1769,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "165",
+     "cost": "175",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -1747,7 +1777,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "185",
+     "cost": "195",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -1973,10 +2003,18 @@
    ],
    "points": [
     {
-     "description": "10 models",
+     "description": "10 models (1st-2nd unit)",
      "cost": "115",
      "variant": "10 models",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 10
+    },
+    {
+     "description": "10 models (3rd+ unit)",
+     "cost": "125",
+     "variant": "10 models",
+     "tier_min": 3,
      "tier_max": null,
      "models": 10
     }
@@ -1999,7 +2037,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 10,
    "model_max": 10,
    "countable": false,
@@ -3005,7 +3043,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "40",
+     "cost": "30",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -3161,7 +3199,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "45",
+     "cost": "35",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -3463,7 +3501,7 @@
    "points": [
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "90",
+     "cost": "100",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -3471,7 +3509,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "100",
+     "cost": "110",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -3806,7 +3844,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "175",
+     "cost": "180",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -3814,7 +3852,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "215",
+     "cost": "220",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -4138,7 +4176,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "55",
+     "cost": "45",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4337,18 +4375,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
      "cost": "110",
      "variant": "1 model",
-     "tier_min": null,
-     "tier_max": null,
+     "tier_min": 1,
+     "tier_max": 3,
      "models": 1
     },
     {
-     "description": "1 model",
-     "cost": "120",
+     "description": "1 model (4th+ unit)",
+     "cost": "125",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -4373,7 +4411,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -4555,7 +4593,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "135",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5120,7 +5158,7 @@
     },
     {
      "description": "2 models",
-     "cost": "130",
+     "cost": "140",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -5356,7 +5394,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "215",
+     "cost": "245",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5743,7 +5781,7 @@
    "points": [
     {
      "description": "3 models (1st-2nd unit)",
-     "cost": "165",
+     "cost": "185",
      "variant": "3 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -5751,7 +5789,7 @@
     },
     {
      "description": "3 models (3rd+ unit)",
-     "cost": "175",
+     "cost": "195",
      "variant": "3 models",
      "tier_min": 3,
      "tier_max": null,
@@ -5830,7 +5868,7 @@
     },
     {
      "text": "Multi-melta (instead of heavy bolter)",
-     "cost": 10,
+     "cost": 5,
      "type": "wargear",
      "limit": {
       "kind": "all"
@@ -6139,18 +6177,34 @@
    "options": [],
    "points": [
     {
-     "description": "5 models",
+     "description": "5 models (1st-2nd unit)",
      "cost": "70",
      "variant": "5 models",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 5
+    },
+    {
+     "description": "10 models (1st-2nd unit)",
+     "cost": "150",
+     "variant": "10 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 10
+    },
+    {
+     "description": "5 models (3rd+ unit)",
+     "cost": "80",
+     "variant": "5 models",
+     "tier_min": 3,
      "tier_max": null,
      "models": 5
     },
     {
-     "description": "10 models",
-     "cost": "140",
+     "description": "10 models (3rd+ unit)",
+     "cost": "160",
      "variant": "10 models",
-     "tier_min": null,
+     "tier_min": 3,
      "tier_max": null,
      "models": 10
     }
@@ -6174,7 +6228,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 5,
    "model_max": 10,
    "countable": true,
@@ -6936,7 +6990,7 @@
    "points": [
     {
      "description": "3 models",
-     "cost": "135",
+     "cost": "125",
      "variant": "3 models",
      "tier_min": null,
      "tier_max": null,
@@ -8038,10 +8092,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
      "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "85",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -8066,7 +8128,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -8211,7 +8273,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "245",
+     "cost": "260",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -8728,7 +8790,7 @@
     },
     {
      "name": "Symphonic Payload (Upgrade)",
-     "cost": "10",
+     "cost": "15",
      "description": "EXORCIST unit only. This unit can re-roll rolls to determine the Attacks characteristic of a weapon.",
      "is_upgrade": true
     }
@@ -8856,7 +8918,7 @@
    "enhancements": [
     {
      "name": "Psalm of Righteous Judgement",
-     "cost": "30",
+     "cost": "20",
      "description": "<span class=\"kwb\">ADEPTA</span> <span class=\"kwb\">SORORITAS</span> model only. While the bearer is on the battlefield, each time an enemy unit is destroyed by a penitent unit from you army, you can discard 1 Miracle dice then gain 1 Miracle dice showing a value of 6.",
      "is_upgrade": false
     },
@@ -8868,13 +8930,13 @@
     },
     {
      "name": "Refrain of Enduring Faith",
-     "cost": "25",
+     "cost": "15",
      "description": "PENITENT model only. While the bearer is leading a unit, models in that unit have a 5+ invulnerable save.",
      "is_upgrade": false
     },
     {
      "name": "Catechism of Divine Penitence",
-     "cost": "20",
+     "cost": "15",
      "description": "CANONESS, PALATINE or MINISTORUM PRIEST model only. The bearer gains the PENITENT keyword and, during the Declare Battle Formations step, can be attached to a REPENTIA SOUAD unit.",
      "is_upgrade": false
     }

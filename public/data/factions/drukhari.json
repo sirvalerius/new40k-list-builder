@@ -8,6 +8,25 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Drazhar** (1 model): 85 → 80 pts.",
+     "**Hand Of The Archon** (10 models): 115 → 110 pts.",
+     "**Kabalite Warriors** (10 models): 110 → 100 pts.",
+     "**Mandrakes** (5 models (1st-2nd unit)): 80 → 75 pts.",
+     "**Mandrakes** (10 models (1st-2nd unit)): 160 → 150 pts.",
+     "**Mandrakes** (5 models (3rd+ unit)): 90 → 85 pts.",
+     "**Mandrakes** (10 models (3rd+ unit)): 170 → 160 pts.",
+     "**Raider**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Razorwing Jetfighter** (1 model): 170 → 155 pts.",
+     "**Scourges With Shardcarbines** (5 models (1st-2nd unit)): 75 → 70 pts.",
+     "**Scourges With Shardcarbines** (5 models (3rd+ unit)): 85 → 80 pts.",
+     "**Venom**: struttura punteggio riorganizzata (1 model = 70pts → 1 model (1st-3rd unit) = 65pts, 1 model (4th+ unit) = 75pts).",
+     "**Voidraven Bomber** (1 model): 245 → 225 pts.",
+     "**Reaper’s Wager**: Force Disposition Priority Assets → Priority Assets (DP: 3DP → 2DP)."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Talos** (1 model (1st-2nd unit)): 75 → 70 pts.",
@@ -3529,7 +3548,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "85",
+     "cost": "80",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -4115,7 +4134,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "115",
+     "cost": "110",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -4969,7 +4988,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "110",
+     "cost": "100",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -5664,7 +5683,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "80",
+     "cost": "75",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -5672,7 +5691,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "160",
+     "cost": "150",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -5680,7 +5699,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "90",
+     "cost": "85",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -5688,7 +5707,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "170",
+     "cost": "160",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -6021,10 +6040,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -6049,7 +6076,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -6545,7 +6572,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "170",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -7505,7 +7532,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "75",
+     "cost": "70",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -7513,7 +7540,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "85",
+     "cost": "80",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -9765,10 +9792,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "70",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "65",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -9793,7 +9828,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -9945,7 +9980,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "245",
+     "cost": "225",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -11048,7 +11083,7 @@
      "description": "<b>WHEN:</b> Your Movement phase or your Charge phase, just after a Drukhari or Harlequins unit from your army is selected to make a Normal, Advance or Fall Back move, is set up on the battlefield, or declares a charge.<br><br><b>TARGET:</b> That unit.<br><br><b>EFFECT:</b> Until the end of the turn, enemy units cannot use the Fire Overwatch Stratagem to shoot at your unit."
     }
    ],
-   "dp_cost": 3,
+   "dp_cost": 2,
    "force_disposition": "PRIORITY ASSETS",
    "exclusive_tag": "",
    "restriction": "",

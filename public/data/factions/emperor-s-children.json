@@ -10,6 +10,26 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Chaos Rhino**: struttura punteggio riorganizzata (1 model = 80pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Daemon Prince Of Slaanesh** (1 model (1st unit)): 170 → 165 pts.",
+     "**Daemon Prince Of Slaanesh** (1 model (2nd+ unit)): 185 → 180 pts.",
+     "**Daemon Prince Of Slaanesh With Wings** (1 model (1st unit)): 205 → 190 pts.",
+     "**Daemon Prince Of Slaanesh With Wings** (1 model (2nd+ unit)): 225 → 210 pts.",
+     "**Fulgrim** (1 model): 340 → 315 pts.",
+     "**Heldrake** (1 model): 175 → 155 pts.",
+     "**Infractors** (5 models): 95 → 90 pts.",
+     "**Noise Marines** (6 models (1st-2nd unit)): 160 → 150 pts.",
+     "**Noise Marines** (6 models (3rd+ unit)): 175 → 165 pts.",
+     "**Daemonettes** (10 models): 100 → 90 pts.",
+     "**Fiends** (6 models): 190 → 180 pts.",
+     "**Defiler**, opzione **Hades Lascannon**: 15 → 10 pts.",
+     "**Possessed Blade** (enhancement, Carnival Of Excess): 25 → 35 pts.",
+     "**Warp Walker** (enhancement, Carnival Of Excess): 30 → 35 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Chaos Land Raider** (1 model (1st-2nd unit)): 220 → 210 pts.",
@@ -398,10 +418,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "80",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "85",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -428,7 +456,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -959,7 +987,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "170",
+     "cost": "165",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -967,7 +995,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "185",
+     "cost": "180",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -1106,7 +1134,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "205",
+     "cost": "190",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -1114,7 +1142,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "225",
+     "cost": "210",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -1242,7 +1270,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "100",
+     "cost": "90",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -1582,7 +1610,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy baleflamer)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -1627,7 +1655,7 @@
     },
     {
      "text": "Hades lascannon (instead of heavy missile launcher)",
-     "cost": 15,
+     "cost": 10,
      "type": "wargear",
      "limit": {
       "kind": "fixed",
@@ -1748,7 +1776,7 @@
     },
     {
      "description": "6 models",
-     "cost": "190",
+     "cost": "180",
      "variant": "6 models",
      "tier_min": null,
      "tier_max": null,
@@ -2042,7 +2070,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "340",
+     "cost": "315",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -2181,7 +2209,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "175",
+     "cost": "155",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -2366,7 +2394,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "95",
+     "cost": "90",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -3553,7 +3581,7 @@
    "points": [
     {
      "description": "6 models (1st-2nd unit)",
-     "cost": "160",
+     "cost": "150",
      "variant": "6 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -3561,7 +3589,7 @@
     },
     {
      "description": "6 models (3rd+ unit)",
-     "cost": "175",
+     "cost": "165",
      "variant": "6 models",
      "tier_min": 3,
      "tier_max": null,
@@ -4453,13 +4481,13 @@
     },
     {
      "name": "Possessed Blade",
-     "cost": "25",
+     "cost": "35",
      "description": "Emperor’s Children model only. At the start of the battle, select one melee weapon equipped by the bearer; add 1 to the Attacks characteristic of that weapon. In addition, each time the bearer is selected to fight, it can use this Enhancement. If it does, while resolving those attacks, add 1 to the Damage characteristic of that weapon and that weapon has the [devastating wounds] and [hazardous] abilities.",
      "is_upgrade": false
     },
     {
      "name": "Warp Walker",
-     "cost": "30",
+     "cost": "35",
      "description": "Emperor’s Children or Keeper of Secrets model only. Each time the bearer’s unit Advances, do not make an Advance roll. Instead, until the end of the phase, add 6\" to the Move characteristic of models in that unit. Each time a model in the bearer’s unit makes a Normal, Advance or Fall Back move, it can move through enemy models. When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed.",
      "is_upgrade": false
     }

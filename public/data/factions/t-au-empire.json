@@ -6,6 +6,22 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Cadre Fireblade** (1 model): 50 → 40 pts.",
+     "**Devilfish**: struttura punteggio riorganizzata (1 model = 85pts → 1 model (1st-3rd unit) = 75pts, 1 model (4th+ unit) = 85pts).",
+     "**Ethereal** (1 model): 50 → 40 pts.",
+     "**Manta** (1 model): 2100 → 100 pts.",
+     "**Riptide Battlesuit** (1 model (1st-2nd unit)): 190 → 180 pts.",
+     "**Riptide Battlesuit** (1 model (3rd+ unit)): 220 → 210 pts.",
+     "**Stormsurge** (1 model (1st unit)): 375 → 360 pts.",
+     "**Stormsurge** (1 model (2nd+ unit)): 400 → 385 pts.",
+     "**Strike Team** (10 models): 70 → 65 pts.",
+     "**The Twin Lance** (2 models): 240 → 250 pts.",
+     "**Strike Swiftly** (enhancement, Mont’ka): 35 → 45 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Breacher Team** (10 models): 90 → 80 pts.",
@@ -1448,7 +1464,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "50",
+     "cost": "40",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -5030,10 +5046,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
      "cost": "85",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -5057,7 +5081,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -5360,7 +5384,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "50",
+     "cost": "40",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -8553,7 +8577,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "2100",
+     "cost": "100",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -9921,7 +9945,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "190",
+     "cost": "180",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -9929,7 +9953,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "220",
+     "cost": "210",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -10929,7 +10953,7 @@
    "points": [
     {
      "description": "1 model (1st unit)",
-     "cost": "375",
+     "cost": "360",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 1,
@@ -10937,7 +10961,7 @@
     },
     {
      "description": "1 model (2nd+ unit)",
-     "cost": "400",
+     "cost": "385",
      "variant": "1 model",
      "tier_min": 2,
      "tier_max": null,
@@ -11138,7 +11162,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "70",
+     "cost": "65",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -12164,7 +12188,7 @@
    "points": [
     {
      "description": "2 models",
-     "cost": "240",
+     "cost": "250",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -14183,7 +14207,7 @@
     },
     {
      "name": "Strike Swiftly",
-     "cost": "35",
+     "cost": "45",
      "description": "<span class=\"kwb\">T’AU</span> <span class=\"kwb\">EMPIRE</span> model only. At the start of the battle, before any moves are made using the Scouts ability, you can select up to two friendly <span class=\"kwb\">T’AU</span> <span class=\"kwb\">EMPIRE</span> units within 6\" of the bearer that do not have the Scouts ability. Until the end of the battle, all models in the selected units have the Scouts 6\" ability.",
      "is_upgrade": false
     }

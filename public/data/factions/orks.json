@@ -6,6 +6,60 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-12-09",
+    "items": [
+     "**Bannernob** (1 model): 30 → 25 pts.",
+     "**Battlewagon** (1 model (1st-2nd unit)): 160 → 170 pts.",
+     "**Battlewagon** (1 model (3rd+ unit)): 180 → 190 pts.",
+     "**Beastboss On Squigosaur**: struttura punteggio riorganizzata (1 model = 95pts → 1 model (1st-2nd unit) = 140pts, 1 model (3rd+ unit) = 155pts).",
+     "**Beast Snagga Boyz**: struttura punteggio riorganizzata (10 models = 90pts, 20 models = 170pts → 10 models (1st-3rd unit) = 80pts, 20 models (1st-3rd unit) = 160pts, 10 models (4th+ unit) = 90pts, 20 models (4th+ unit) = 170pts).",
+     "**Big Mek Dakkarig** (1 model (1st-2nd unit)): 160 → 165 pts.",
+     "**Big Mek Dakkarig** (1 model (3rd+ unit)): 180 → 190 pts.",
+     "**Boyz**: struttura punteggio riorganizzata (10 models = 75pts, 20 models = 150pts → 10 models (1st-3rd unit) = 85pts, 20 models (1st-3rd unit) = 170pts, 10 models (4th+ unit) = 95pts, 20 models (4th+ unit) = 180pts).",
+     "**Breaka Boyz** (6 models (1st-2nd unit)): 120 → 110 pts.",
+     "**Breaka Boyz** (6 models (3rd+ unit)): 130 → 120 pts.",
+     "**Gorkanaut** (1 model (1st-2nd unit)): 325 → 305 pts.",
+     "**Gorkanaut** (1 model (3rd+ unit)): 355 → 335 pts.",
+     "**Gretchin**: struttura punteggio riorganizzata (11 models = 45pts, 22 models = 80pts → 10 models = 45pts, 20 models = 90pts).",
+     "**Killa Kans** (6 models (1st-2nd unit)): 275 → 285 pts.",
+     "**Killa Kans** (6 models (3rd+ unit)): 315 → 325 pts.",
+     "**Kill Rig** (1 model (1st-2nd unit)): 175 → 185 pts.",
+     "**Kill Rig** (1 model (3rd+ unit)): 195 → 205 pts.",
+     "**Kommandos** (10 models): 125 → 115 pts.",
+     "**Mek** (1 model): 55 → 65 pts.",
+     "**Morkanaut** (1 model (1st-2nd unit)): 345 → 325 pts.",
+     "**Morkanaut** (1 model (3rd+ unit)): 375 → 355 pts.",
+     "**Nobz** (5 models (1st-2nd unit)): 115 → 110 pts.",
+     "**Nobz** (10 models (1st-2nd unit)): 230 → 220 pts.",
+     "**Nobz** (5 models (3rd+ unit)): 145 → 130 pts.",
+     "**Nobz** (10 models (3rd+ unit)): 260 → 240 pts.",
+     "**Squighog Boyz** (4 models (1st-2nd unit)): 130 → 120 pts.",
+     "**Squighog Boyz** (8 models (1st-2nd unit)): 260 → 240 pts.",
+     "**Squighog Boyz** (4 models (3rd+ unit)): 160 → 150 pts.",
+     "**Squighog Boyz** (8 models (3rd+ unit)): 290 → 270 pts.",
+     "**Stormboyz** (5 models): 70 → 65 pts.",
+     "**Stormboyz** (10 models): 140 → 130 pts.",
+     "**Tankbustas** (6 models (1st-2nd unit)): 160 → 170 pts.",
+     "**Tankbustas** (6 models (3rd+ unit)): 170 → 180 pts.",
+     "**Trukk**: struttura punteggio riorganizzata (1 model = 65pts → 1 model (1st-3rd unit) = 70pts, 1 model (4th+ unit) = 80pts).",
+     "**Warbuggies** (1 model): 40 → 70 pts.",
+     "**Warbuggies** (2 models): 80 → 130 pts.",
+     "**Glory Hog** (enhancement, Da Big Hunt): 30 → 25 pts.",
+     "**Flyboss (Upgrade)** (enhancement, Flyboyz): 0 → 20 pts.",
+     "**Impulsive Recon (Upgrade)** (enhancement, Flyboyz): 0 → 15 pts.",
+     "**Ferocious Show Off** (enhancement, Green Tide): 10 → 15 pts.",
+     "**Enhanced Runt-maw (Upgrade)** (enhancement, Madcap Meks): 0 → 10 pts.",
+     "**Temperamental Shokka (Upgrade)** (enhancement, Madcap Meks): 0 → 20 pts.",
+     "**Extra Sneaky (Upgrade)** (enhancement, Runt Swarm): 0 → 10 pts.",
+     "**Minefield Detail (Upgrade)** (enhancement, Runt Swarm): 0 → 10 pts.",
+     "**Follow Me Ladz** (enhancement, War Horde): 25 → 20 pts.",
+     "**Headwoppa’s Killchoppa** (enhancement, War Horde): 20 → 15 pts.",
+     "**Kunnin’ But Brutal** (enhancement, War Horde): 15 → 20 pts.",
+     "**Kaptin's Hat** (enhancement, Wreckas): 25 → 35 pts.",
+     "**Supa-snazz Dakka (Upgrade)** (enhancement, Wreckas): 0 → 25 pts."
+    ]
+   },
+   {
     "date": "2026-09-30",
     "items": [
      "**Bannernob** (1 model): 35 → 30 pts.",
@@ -404,7 +458,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "30",
+     "cost": "25",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -659,7 +713,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "160",
+     "cost": "170",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -667,7 +721,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "180",
+     "cost": "190",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -959,18 +1013,34 @@
    ],
    "points": [
     {
-     "description": "10 models",
+     "description": "10 models (1st-3rd unit)",
+     "cost": "80",
+     "variant": "10 models",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 10
+    },
+    {
+     "description": "20 models (1st-3rd unit)",
+     "cost": "160",
+     "variant": "20 models",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 20
+    },
+    {
+     "description": "10 models (4th+ unit)",
      "cost": "90",
      "variant": "10 models",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 10
     },
     {
-     "description": "20 models",
+     "description": "20 models (4th+ unit)",
      "cost": "170",
      "variant": "20 models",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 20
     }
@@ -994,7 +1064,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 10,
    "model_max": 20,
    "countable": true,
@@ -1279,10 +1349,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "95",
+     "description": "1 model (1st-2nd unit)",
+     "cost": "140",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "1 model (3rd+ unit)",
+     "cost": "155",
+     "variant": "1 model",
+     "tier_min": 3,
      "tier_max": null,
      "models": 1
     }
@@ -1313,7 +1391,7 @@
    ],
    "attach_type": "leader",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -1821,7 +1899,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "160",
+     "cost": "165",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -1829,7 +1907,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "180",
+     "cost": "190",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -4196,18 +4274,34 @@
    ],
    "points": [
     {
-     "description": "10 models",
-     "cost": "75",
+     "description": "10 models (1st-3rd unit)",
+     "cost": "85",
      "variant": "10 models",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 10
+    },
+    {
+     "description": "20 models (1st-3rd unit)",
+     "cost": "170",
+     "variant": "20 models",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 20
+    },
+    {
+     "description": "10 models (4th+ unit)",
+     "cost": "95",
+     "variant": "10 models",
+     "tier_min": 4,
      "tier_max": null,
      "models": 10
     },
     {
-     "description": "20 models",
-     "cost": "150",
+     "description": "20 models (4th+ unit)",
+     "cost": "180",
      "variant": "20 models",
-     "tier_min": null,
+     "tier_min": 4,
      "tier_max": null,
      "models": 20
     }
@@ -4231,7 +4325,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 10,
    "model_max": 20,
    "countable": true,
@@ -4441,7 +4535,7 @@
    "points": [
     {
      "description": "6 models (1st-2nd unit)",
-     "cost": "120",
+     "cost": "110",
      "variant": "6 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -4449,7 +4543,7 @@
     },
     {
      "description": "6 models (3rd+ unit)",
-     "cost": "130",
+     "cost": "120",
      "variant": "6 models",
      "tier_min": 3,
      "tier_max": null,
@@ -7537,7 +7631,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "325",
+     "cost": "305",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -7545,7 +7639,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "355",
+     "cost": "335",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -7699,20 +7793,20 @@
    "options": [],
    "points": [
     {
-     "description": "11 models",
+     "description": "10 models",
      "cost": "45",
-     "variant": "11 models",
+     "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
-     "models": 11
+     "models": 10
     },
     {
-     "description": "22 models",
-     "cost": "80",
-     "variant": "22 models",
+     "description": "20 models",
+     "cost": "90",
+     "variant": "20 models",
      "tier_min": null,
      "tier_max": null,
-     "models": 22
+     "models": 20
     }
    ],
    "keywords": [
@@ -7733,8 +7827,8 @@
    "attach_type": "",
    "is_legends": false,
    "has_order_tiers": false,
-   "model_min": 11,
-   "model_max": 22,
+   "model_min": 10,
+   "model_max": 20,
    "countable": true,
    "stock_weapons": [
     "Close combat weapon",
@@ -9347,7 +9441,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "175",
+     "cost": "185",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -9355,7 +9449,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "195",
+     "cost": "205",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -9681,7 +9775,7 @@
     },
     {
      "description": "6 models (1st-2nd unit)",
-     "cost": "275",
+     "cost": "285",
      "variant": "6 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -9697,7 +9791,7 @@
     },
     {
      "description": "6 models (3rd+ unit)",
-     "cost": "315",
+     "cost": "325",
      "variant": "6 models",
      "tier_min": 3,
      "tier_max": null,
@@ -9975,7 +10069,7 @@
    "points": [
     {
      "description": "10 models",
-     "cost": "125",
+     "cost": "115",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -11651,7 +11745,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "55",
+     "cost": "65",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -12443,7 +12537,7 @@
    "points": [
     {
      "description": "1 model (1st-2nd unit)",
-     "cost": "345",
+     "cost": "325",
      "variant": "1 model",
      "tier_min": 1,
      "tier_max": 2,
@@ -12451,7 +12545,7 @@
     },
     {
      "description": "1 model (3rd+ unit)",
-     "cost": "375",
+     "cost": "355",
      "variant": "1 model",
      "tier_min": 3,
      "tier_max": null,
@@ -12903,7 +12997,7 @@
    "points": [
     {
      "description": "5 models (1st-2nd unit)",
-     "cost": "115",
+     "cost": "110",
      "variant": "5 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -12911,7 +13005,7 @@
     },
     {
      "description": "10 models (1st-2nd unit)",
-     "cost": "230",
+     "cost": "220",
      "variant": "10 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -12919,7 +13013,7 @@
     },
     {
      "description": "5 models (3rd+ unit)",
-     "cost": "145",
+     "cost": "130",
      "variant": "5 models",
      "tier_min": 3,
      "tier_max": null,
@@ -12927,7 +13021,7 @@
     },
     {
      "description": "10 models (3rd+ unit)",
-     "cost": "260",
+     "cost": "240",
      "variant": "10 models",
      "tier_min": 3,
      "tier_max": null,
@@ -14462,7 +14556,7 @@
    "points": [
     {
      "description": "4 models (1st-2nd unit)",
-     "cost": "130",
+     "cost": "120",
      "variant": "4 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -14470,7 +14564,7 @@
     },
     {
      "description": "8 models (1st-2nd unit)",
-     "cost": "260",
+     "cost": "240",
      "variant": "8 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -14478,7 +14572,7 @@
     },
     {
      "description": "4 models (3rd+ unit)",
-     "cost": "160",
+     "cost": "150",
      "variant": "4 models",
      "tier_min": 3,
      "tier_max": null,
@@ -14486,7 +14580,7 @@
     },
     {
      "description": "8 models (3rd+ unit)",
-     "cost": "290",
+     "cost": "270",
      "variant": "8 models",
      "tier_min": 3,
      "tier_max": null,
@@ -14842,7 +14936,7 @@
    "points": [
     {
      "description": "5 models",
-     "cost": "70",
+     "cost": "65",
      "variant": "5 models",
      "tier_min": null,
      "tier_max": null,
@@ -14850,7 +14944,7 @@
     },
     {
      "description": "10 models",
-     "cost": "140",
+     "cost": "130",
      "variant": "10 models",
      "tier_min": null,
      "tier_max": null,
@@ -15028,7 +15122,7 @@
    "points": [
     {
      "description": "6 models (1st-2nd unit)",
-     "cost": "160",
+     "cost": "170",
      "variant": "6 models",
      "tier_min": 1,
      "tier_max": 2,
@@ -15036,7 +15130,7 @@
     },
     {
      "description": "6 models (3rd+ unit)",
-     "cost": "170",
+     "cost": "180",
      "variant": "6 models",
      "tier_min": 3,
      "tier_max": null,
@@ -15211,10 +15305,18 @@
    ],
    "points": [
     {
-     "description": "1 model",
-     "cost": "65",
+     "description": "1 model (1st-3rd unit)",
+     "cost": "70",
      "variant": "1 model",
-     "tier_min": null,
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 1
+    },
+    {
+     "description": "1 model (4th+ unit)",
+     "cost": "80",
+     "variant": "1 model",
+     "tier_min": 4,
      "tier_max": null,
      "models": 1
     }
@@ -15237,7 +15339,7 @@
    "can_lead_entries": [],
    "attach_type": "",
    "is_legends": false,
-   "has_order_tiers": false,
+   "has_order_tiers": true,
    "model_min": 1,
    "model_max": 1,
    "countable": false,
@@ -16291,7 +16393,7 @@
    "points": [
     {
      "description": "1 model",
-     "cost": "40",
+     "cost": "70",
      "variant": "1 model",
      "tier_min": null,
      "tier_max": null,
@@ -16299,7 +16401,7 @@
     },
     {
      "description": "2 models",
-     "cost": "80",
+     "cost": "130",
      "variant": "2 models",
      "tier_min": null,
      "tier_max": null,
@@ -17541,7 +17643,7 @@
    "enhancements": [
     {
      "name": "Glory Hog",
-     "cost": "30",
+     "cost": "25",
      "description": "Beastboss on Squigosaur model only. Models in the bearer’s unit have the Scouts 9\" ability.",
      "is_upgrade": false
     },
@@ -17708,16 +17810,16 @@
    ],
    "enhancements": [
     {
-     "name": "FlybossUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Flyboss (Upgrade)",
+     "cost": "20",
      "description": "<p><span class=\"tooltip00063\" data-tooltip-anchor=\"#tooltip_content00063\" data-tooltip-content=\"#tooltip_content00063\"><span class=\"kwb kwbu\">ORKS</span> <span class=\"kwb kwbu\">AIRCRAFT</span></span> unit only.<br/><ul><li>This unit has <span class=\"kwb\">CHARACTER</span>.</li><li>When this unit ends an <b><span class=\"tooltip00032\" data-tooltip-content=\"#tooltip_content00032\"><span class=\"tt kwbu\">ingress</span> <span class=\"tt kwbu\">move</span></span></b>, each friendly <span class=\"tooltip00063\" data-tooltip-anchor=\"#tooltip_content00063\" data-tooltip-content=\"#tooltip_content00063\"><span class=\"kwb kwbu\">ORKS</span> <span class=\"kwb kwbu\">AIRCRAFT</span></span>/<a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Deffkoptas\"><span class=\"kwb kwbo\">DEFFKOPTAS</span></a> unit within 6\" of this unit is <b><span class=\"tooltip00022\" data-tooltip-content=\"#tooltip_content00022\"><span class=\"tt kwbu\">riled</span> <span class=\"tt kwbu\">up</span></span></b> until the start of your next turn.</li></ul></p>",
-     "is_upgrade": false
+     "is_upgrade": true
     },
     {
-     "name": "Impulsive ReconUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Impulsive Recon (Upgrade)",
+     "cost": "15",
      "description": "<p><span class=\"tooltip00063\" data-tooltip-anchor=\"#tooltip_content00063\" data-tooltip-content=\"#tooltip_content00063\"><span class=\"kwb kwbu\">ORKS</span> <span class=\"kwb kwbu\">AIRCRAFT</span></span> unit only. In your first <a href=\"/wh40k11ed/the-rules/core-rules/#Movement-Phase\">Movement phase</a>, this unit can make an <b><span class=\"tooltip00032\" data-tooltip-content=\"#tooltip_content00032\"><span class=\"tt kwbu\">ingress</span> <span class=\"tt kwbu\">move</span></span></b>.</p>",
-     "is_upgrade": false
+     "is_upgrade": true
     }
    ],
    "stratagems": [
@@ -17773,7 +17875,7 @@
     },
     {
      "name": "Ferocious Show Off",
-     "cost": "10",
+     "cost": "15",
      "description": "Orks Infantry model only. Each time the bearer fights, while resolving those attacks, add 1 to the Strength characteristic of the bearers melee weapons. If the bearer’s unit contains 10 or more models, while resolving those attacks, add 3 to the Strength characteristic instead.",
      "is_upgrade": false
     },
@@ -17930,16 +18032,16 @@
      "is_upgrade": false
     },
     {
-     "name": "Temperamental ShokkaUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Temperamental Shokka (Upgrade)",
+     "cost": "20",
      "description": "<p><a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Big-Mek-With-Shokk-Attack-Gun\"><span class=\"kwb kwbo\">BIG</span> <span class=\"kwb kwbo\">MEK</span> <span class=\"kwb kwbo\">WITH</span> <span class=\"kwb kwbo\">SHOKK</span> <span class=\"kwb kwbo\">ATTACK</span> <span class=\"kwb kwbo\">GUN</span></a> model only. In your <a href=\"/wh40k11ed/the-rules/core-rules/#Shooting-Phase\">Shooting phase</a>, when this unit is <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">selected to shoot</a></b>, you can roll one D6:<br/><ul><li>On a 1, this model’s Shokk Attack Gun weapon has <span class=\"kwb\"><span class=\"tooltip00044\" data-tooltip-content=\"#tooltip_content00044\"><span class=\"tt kwbu\">[Torrent]</span></span></span>, and when this unit has shot, this model is <b><span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span></b>.</li><li>On a 2-5, this model’s Shokk Attack Gun weapon has +1 <b>A</b>.</li><li>On a 6, this model’s Shokk Attack Gun weapon has <span class=\"kwb\"><span class=\"tooltip00021\" data-tooltip-content=\"#tooltip_content00021\"><span class=\"tt kwbu\">[Sustained</span> <span class=\"tt kwbu\">Hits</span> <span class=\"tt kwbu\">2]</span></span></span>.</li></ul></p>",
-     "is_upgrade": false
+     "is_upgrade": true
     },
     {
-     "name": "Enhanced Runt-mawUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Enhanced Runt-maw (Upgrade)",
+     "cost": "10",
      "description": "<p><a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Big-Mek-With-Shokk-Attack-Gun\"><span class=\"kwb kwbo\">BIG</span> <span class=\"kwb kwbo\">MEK</span> <span class=\"kwb kwbo\">WITH</span> <span class=\"kwb kwbo\">SHOKK</span> <span class=\"kwb kwbo\">ATTACK</span> <span class=\"kwb kwbo\">GUN</span></a> model only. When this unit has shot, select one enemy unit hit by those attacks. That unit is <b>infested with Snotlings</b> until the start of your next turn.<br/><ul><li>While an enemy unit is <b>infested with Snotlings</b>, that unit has -1 to <b><span class=\"tooltip00057\" data-tooltip-content=\"#tooltip_content00057\"><span class=\"tt kwbu\">leadership</span> <span class=\"tt kwbu\">rolls</span></span></b>.</li></ul></p>",
-     "is_upgrade": false
+     "is_upgrade": true
     }
    ],
    "stratagems": [
@@ -17970,16 +18072,16 @@
    ],
    "enhancements": [
     {
-     "name": "Extra SneakyUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Extra Sneaky (Upgrade)",
+     "cost": "10",
      "description": "<p><a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Gretchin\"><span class=\"kwb kwbo\">GRETCHIN</span></a> unit only. This unit has -3\" <b><span class=\"tooltip00038\" data-tooltip-content=\"#tooltip_content00038\"><span class=\"tt kwbu\">detection</span> <span class=\"tt kwbu\">range</span></span></b>.</p>",
-     "is_upgrade": false
+     "is_upgrade": true
     },
     {
-     "name": "Minefield DetailUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Minefield Detail (Upgrade)",
+     "cost": "10",
      "description": "<p><a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Gretchin\"><span class=\"kwb kwbo\">GRETCHIN</span></a> unit only. While this unit is not embarked, this unit has <b><span class=\"tooltip00039\" data-tooltip-content=\"#tooltip_content00039\"><span class=\"tt kwbu\">Scouts</span> <span class=\"tt kwbu\">6\"</span></span></b>.</p>",
-     "is_upgrade": false
+     "is_upgrade": true
     }
    ],
    "stratagems": [
@@ -18157,19 +18259,19 @@
    "enhancements": [
     {
      "name": "Follow Me Ladz",
-     "cost": "25",
+     "cost": "20",
      "description": "<span class=\"kwb\">ORKS</span> model only. While the bearer is leading a unit, add 2\" to the Move characteristic of models in that unit.",
      "is_upgrade": false
     },
     {
      "name": "Headwoppa’s Killchoppa",
-     "cost": "20",
+     "cost": "15",
      "description": "<span class=\"kwb\">ORKS</span> model only. Melee weapons equipped by the bearer (excluding Extra Attacks weapons) have the [DEVASTATING WOUNDS] ability.",
      "is_upgrade": false
     },
     {
      "name": "Kunnin’ But Brutal",
-     "cost": "15",
+     "cost": "20",
      "description": "<span class=\"kwb\">ORKS</span> model only. While the bearer is leading a unit, that unit is eligible to shoot and declare a charge in a turn in which it Fell Back.",
      "is_upgrade": false
     },
@@ -18239,15 +18341,15 @@
    "enhancements": [
     {
      "name": "Kaptin's Hat",
-     "cost": "25",
+     "cost": "35",
      "description": "<div style=\"padding-bottom:8px\"><span class=\"kwb\">LEADER:</span> <a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Flash-Gitz\"><span class=\"kwb kwbo\">FLASH</span> <span class=\"kwb kwbo\">GITZ</span></a></div><p><span class=\"tooltipBigMek\" data-tooltip-anchor=\"#tooltip_contentBigMek\" data-tooltip-content=\"#tooltip_contentBigMek\"><span class=\"kwb kwbu\">BIG</span> <span class=\"kwb kwbu\">MEK</span></span>/<span class=\"tooltip00045\" data-tooltip-anchor=\"#tooltip_content00045\" data-tooltip-content=\"#tooltip_content00045\"><span class=\"kwb kwbu\">WARBOSS</span> <span class=\"kwb kwbu\">INFANTRY</span></span> model only. When both players have deployed their armies, you can redeploy up to three friendly <span class=\"tooltip00023\" data-tooltip-anchor=\"#tooltip_content00023\" data-tooltip-content=\"#tooltip_content00023\"><span class=\"kwb kwbu\">ORKS</span> <span class=\"kwb kwbu\">INFANTRY</span></span> units. When doing so, you can set those units up in <b><a href=\"/wh40k11ed/the-rules/core-rules/#Strategic-Reserves\">strategic reserves</a></b>, regardless of how many units are already in strategic reserves.</p>",
      "is_upgrade": false
     },
     {
-     "name": "Supa-snazz DakkaUPGRADE",
-     "cost": "UPGRADE",
+     "name": "Supa-snazz Dakka (Upgrade)",
+     "cost": "25",
      "description": "<p><a class=\"kwbOne\" href=\"/wh40k11ed/factions/orks/Flash-Gitz\"><span class=\"kwb kwbo\">FLASH</span> <span class=\"kwb kwbo\">GITZ</span></a> unit only. This unit’s Snazzgun weapons have <span class=\"kwb\"><span class=\"tooltip00027\" data-tooltip-content=\"#tooltip_content00027\"><span class=\"tt kwbu\">[Rapid</span> <span class=\"tt kwbu\">Fire</span> <span class=\"tt kwbu\">1]</span></span></span>.</p>",
-     "is_upgrade": false
+     "is_upgrade": true
     }
    ],
    "stratagems": [
