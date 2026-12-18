@@ -8,6 +8,10 @@
    {
     "date": "2026-12-09",
     "items": [
+     "**Gunwagon**: nuovo datasheet, 1 model (1st-2nd unit) = 150pts, 1 model (3rd+ unit) = 160pts.",
+     "**Nazdreg**: nuovo datasheet, 1 model = 175pts.",
+     "**Runtherd**: nuovo datasheet, 1 model = 10pts.",
+     "**Gunwagon**, opzione **Zzap Gun**: nuovo prezzo, 10 pts.",
      "**Bannernob** (1 model): 30 → 25 pts.",
      "**Battlewagon** (1 model (1st-2nd unit)): 160 → 170 pts.",
      "**Battlewagon** (1 model (3rd+ unit)): 180 → 190 pts.",
@@ -232,7 +236,7 @@
   ]
  },
  "last_update": "2026-06-13 12:02:41",
- "unit_count": 90,
+ "unit_count": 93,
  "datasheets": [
   {
    "id": "000001386",
@@ -8555,6 +8559,304 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004241",
+   "name": "Gunwagon",
+   "role": "Transport",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Crushin’ Bulk; 1 Kannon.",
+   "transport": "This model has a transport capacity of 12 Orks Infantry models. Each Mega Armour/Jump Pack model takes up the space of 2 models. Each Ghazghkull Thraka model takes up the space of 4 models.",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Gunwagon",
+     "M": "10\"",
+     "T": "12",
+     "Sv": "3+",
+     "inv_sv": "6",
+     "inv_sv_descr": "",
+     "W": "16",
+     "Ld": "7+",
+     "OC": "5",
+     "base_size": "Use model"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Big Shoota",
+     "type": "Ranged",
+     "range": "36",
+     "A": "3",
+     "BS_WS": "5",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "description": "LETHAL HITS: non-MONSTER/VEHICLE, Rapid Fire 2"
+    },
+    {
+     "name": "Kannon - Frag",
+     "type": "Ranged",
+     "range": "36",
+     "A": "4",
+     "BS_WS": "4",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "description": "BLAST 3, Rapid Fire 4"
+    },
+    {
+     "name": "Kannon - Shell",
+     "type": "Ranged",
+     "range": "36",
+     "A": "2",
+     "BS_WS": "4",
+     "S": "10",
+     "AP": "-2",
+     "D": "D6+1",
+     "description": "Rapid Fire 2"
+    },
+    {
+     "name": "Killkannon",
+     "type": "Ranged",
+     "range": "24",
+     "A": "4",
+     "BS_WS": "4",
+     "S": "6",
+     "AP": "-3",
+     "D": "2",
+     "description": "Anti-Infantry 3+, BLAST 1, Rapid Fire 4"
+    },
+    {
+     "name": "Lobba",
+     "type": "Ranged",
+     "range": "48",
+     "A": "3",
+     "BS_WS": "4",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "description": "BLAST 3, Indirect Fire"
+    },
+    {
+     "name": "Zzap Gun",
+     "type": "Ranged",
+     "range": "36",
+     "A": "2",
+     "BS_WS": "4",
+     "S": "8",
+     "AP": "-2",
+     "D": "4",
+     "description": "ANTI-MONSTER/VEHICLE 4+, DEVASTATING WOUNDS: MONSTER/VEHICLE, Rapid Fire 2, Sustained Hits 2"
+    },
+    {
+     "name": "Crushin’ Bulk",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "description": "CLEAVE 2"
+    },
+    {
+     "name": "Grabbin’ Klaw",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "10",
+     "AP": "-2",
+     "D": "2",
+     "description": "Extra Attacks"
+    },
+    {
+     "name": "Wreckin’ Ball",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "10",
+     "AP": "0",
+     "D": "D6",
+     "description": "CLEAVE 2, Extra Attacks"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Damaged",
+     "type": "Core",
+     "parameter": "6",
+     "description": "<div class=\"abWrap BreakInsideAvoid\"><div class=\"abNameWrap\"><div class=\"abName\">DAMAGED<span class=\"h_number\">24.39</span></div><div class=\"abIcon\"></div></div>This ability always takes the form <b>Damaged X</b>. While a model’s remaining wounds are equal to or less than <b>X</b>, that model is <b>damaged</b>: while damaged, that model’s attacks have -1 to <b><span class=\"tooltip00021\" data-tooltip-content=\"#tooltip_content00021\"><span class=\"tt kwbu\">hit</span> <span class=\"tt kwbu\">rolls</span></span></b>.</div>"
+    },
+    {
+     "name": "Deadly Demise",
+     "type": "Core",
+     "parameter": "D6",
+     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+    },
+    {
+     "name": "Waaagh!",
+     "type": "Faction",
+     "parameter": "",
+     "description": "If your Army Faction is <span class=\"kwb\">ORKS</span>, once per battle, at the start of your Command phase, you can call a Waaagh!. If you do, until the start of your next Command phase, the Waaagh! is active for your army and:<br><ul><li>Units from your army with this ability are eligible to declare a charge in a turn in which they Advanced.</li><li>Add 1 to the Strength and Attacks characteristics of melee weapons equipped by models from your army with this ability.</li><li>Models from your army with this ability have a 5+ invulnerable save.</li></ul>"
+    },
+    {
+     "name": "Mobile Arsenal",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Shooting phase, this unit’s ranged attacks can re-roll hit rolls of 1."
+    }
+   ],
+   "composition": [
+    "1 Gunwagon model"
+   ],
+   "options": [
+    "This model can be equipped with 1 Wreckin’ Ball.",
+    "This model can be equipped with 1 Grabbin’ Klaw.",
+    "This model can be equipped with 1 Lobba.",
+    "This model can be equipped with up to 4 Big Shoota.",
+    "This model’s Kannon can be replaced with one of the following:<ul class=\"dsUlC\"><li>1 Killkannon</li><li>1 Zzap Gun</li></ul>"
+   ],
+   "points": [
+    {
+     "description": "1 model (1st-2nd unit)",
+     "cost": "150",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "1 model (3rd+ unit)",
+     "cost": "160",
+     "variant": "1 model",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Vehicle",
+    "Frame",
+    "Transport",
+    "Wagon"
+   ],
+   "faction_keywords": [
+    "Orks"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Crushin’ Bulk",
+    "Kannon - Frag",
+    "Kannon - Shell"
+   ],
+   "weapon_options": [
+    {
+     "text": "This model can be equipped with 1 Wreckin’ Ball.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": [
+      "Wreckin’ Ball"
+     ]
+    },
+    {
+     "text": "This model can be equipped with 1 Grabbin’ Klaw.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": [
+      "Grabbin’ Klaw"
+     ]
+    },
+    {
+     "text": "This model can be equipped with 1 Lobba.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": [
+      "Lobba"
+     ]
+    },
+    {
+     "text": "This model can be equipped with up to 4 Big Shoota.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 4
+     },
+     "base": "",
+     "model": "",
+     "grants": [
+      "Big Shoota"
+     ]
+    },
+    {
+     "text": "Killkannon (instead of kannon)",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "Kannon",
+     "group": "000004241-4",
+     "model": "",
+     "grants": [
+      "Killkannon"
+     ]
+    },
+    {
+     "text": "Zzap Gun (instead of kannon)",
+     "cost": 10,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "Kannon",
+     "group": "000004241-4",
+     "model": "",
+     "grants": [
+      "Zzap Gun"
+     ]
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000002498",
    "name": "Hunta Rig",
    "role": "Other",
@@ -12735,6 +13037,187 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004242",
+   "name": "Nazdreg",
+   "role": "Infantry Epic Hero",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Kustom Blasta X; 1 Moonchewa.<br><br><i>This model’s Kustom Blasta X weapon has three separate ranged weapon profiles, each of which can be selected to make attacks with.</i>",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Nazdreg",
+     "M": "5\"",
+     "T": "7",
+     "Sv": "2+",
+     "inv_sv": "5",
+     "inv_sv_descr": "",
+     "W": "8",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "60mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Kustom Blasta X - Gatler",
+     "type": "Ranged",
+     "range": "24",
+     "A": "6",
+     "BS_WS": "4",
+     "S": "9",
+     "AP": "-2",
+     "D": "3",
+     "description": "Hazardous"
+    },
+    {
+     "name": "Kustom Blasta X - Shoota",
+     "type": "Ranged",
+     "range": "18",
+     "A": "4",
+     "BS_WS": "4",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "LETHAL HITS: non-MONSTER/VEHICLE, Rapid Fire 2"
+    },
+    {
+     "name": "Kustom Blasta X - Skorcha",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "BLAST 1, Torrent"
+    },
+    {
+     "name": "Kustom Blasta X",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "CLEAVE 1, Extra Attacks"
+    },
+    {
+     "name": "Moonchewa",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "12",
+     "AP": "-2",
+     "D": "3",
+     "description": "CLEAVE 1, Twin-linked"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Leader",
+     "type": "Core",
+     "parameter": "",
+     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+    },
+    {
+     "name": "Da Boss",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1CP."
+    },
+    {
+     "name": "Waaagh!",
+     "type": "Faction",
+     "parameter": "",
+     "description": "If your Army Faction is <span class=\"kwb\">ORKS</span>, once per battle, at the start of your Command phase, you can call a Waaagh!. If you do, until the start of your next Command phase, the Waaagh! is active for your army and:<br><ul><li>Units from your army with this ability are eligible to declare a charge in a turn in which they Advanced.</li><li>Add 1 to the Strength and Attacks characteristics of melee weapons equipped by models from your army with this ability.</li><li>Models from your army with this ability have a 5+ invulnerable save.</li></ul>"
+    },
+    {
+     "name": "Intimidating Motivation (Once per battle round, per army)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Movement phase, at the start or end of this unit’s move, you can select one friendly <span class=\"kwb\">ORKS</span> unit within 6\" of this unit. That unit:<br><ul><li>Is no longer battle-shocked.</li><li>Is riled up until the start of your next turn.</li></ul>"
+    },
+    {
+     "name": "Nazdreg’s Know-wotz",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "<ul><li>This unit has Deep Strike.</li><li>This unit’s ranged attacks have [Ignores Cover].</li></ul>"
+    },
+    {
+     "name": "Supreme Kunnin’ (Once per phase, per army)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your opponent’s Movement phase, when an enemy unit ends a move within 8\" of this unit, if this unit is unengaged, this unit can:<br><ul><li>Make a normal move of up to D6\".</li><li><u>Or:</u> If this unit is riled up, make a <b>normal move</b> of up to 5\".</li></ul>"
+    }
+   ],
+   "composition": [
+    "1 Nazdreg model"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "1 model",
+     "cost": "175",
+     "variant": "1 model",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Mega Armour",
+    "Warboss"
+   ],
+   "faction_keywords": [
+    "Orks"
+   ],
+   "can_lead": [
+    "000000024"
+   ],
+   "is_character": true,
+   "is_battleline": false,
+   "is_epic_hero": true,
+   "is_dedicated_transport": false,
+   "is_leader": true,
+   "can_lead_entries": [
+    {
+     "name": "Meganobz",
+     "chapter": ""
+    }
+   ],
+   "attach_type": "leader",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Kustom Blasta X",
+    "Kustom Blasta X - Gatler",
+    "Kustom Blasta X - Shoota",
+    "Kustom Blasta X - Skorcha",
+    "Moonchewa"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000000022",
    "name": "Nob With Waaagh! Banner",
    "role": "Characters",
@@ -13994,6 +14477,124 @@
     "Saw blades",
     "Sawn-off shotgun",
     "Squig launchas"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004239",
+   "name": "Runtherd",
+   "role": "Infantry Character",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Runtherd’s Toolz; 1 Slugga.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Runtherd",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "5+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "3",
+     "Ld": "7+",
+     "OC": "1",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Slugga",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "5",
+     "S": "4",
+     "AP": "0",
+     "D": "1",
+     "description": "CLOSE-QUARTERS, LETHAL HITS: non-MONSTER/VEHICLE"
+    },
+    {
+     "name": "Runtherd’s Toolz",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "3",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Support",
+     "type": "Core",
+     "parameter": "",
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
+    },
+    {
+     "name": "Waaagh!",
+     "type": "Faction",
+     "parameter": "",
+     "description": "If your Army Faction is <span class=\"kwb\">ORKS</span>, once per battle, at the start of your Command phase, you can call a Waaagh!. If you do, until the start of your next Command phase, the Waaagh! is active for your army and:<br><ul><li>Units from your army with this ability are eligible to declare a charge in a turn in which they Advanced.</li><li>Add 1 to the Strength and Attacks characteristics of melee weapons equipped by models from your army with this ability.</li><li>Models from your army with this ability have a 5+ invulnerable save.</li></ul>"
+    },
+    {
+     "name": "That’ll Learn Ya (Once per battle round, per unit)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "When this unit becomes battle-shocked, if this unit contains 4+ Gretchin models, you can roll one D3:<br><ul><li>That number of Gretchin models in this unit are destroyed.</li><li>This unit is no longer <b>battle-shocked</b>.</li></ul>"
+    }
+   ],
+   "composition": [
+    "1 Runtherd model"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "1 model",
+     "cost": "10",
+     "variant": "1 model",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Character"
+   ],
+   "faction_keywords": [
+    "Orks"
+   ],
+   "can_lead": [
+    "000000017"
+   ],
+   "is_character": true,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": true,
+   "can_lead_entries": [
+    {
+     "name": "Gretchin",
+     "chapter": ""
+    }
+   ],
+   "attach_type": "support",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Runtherd’s Toolz",
+    "Slugga"
    ],
    "weapon_options": [],
    "chapter": "",

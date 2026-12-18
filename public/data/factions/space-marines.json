@@ -24,6 +24,9 @@
    {
     "date": "2026-12-09",
     "items": [
+     "**Damned Legionnaires**: nuovo datasheet, 10 models (1st unit) = 165pts, 10 models (2nd+ unit) = 180pts.",
+     "**Kaius Konorius**: nuovo datasheet, 1 model = 100pts.",
+     "**Marneus Calgar**: nuovo datasheet, 1 model = 200pts.",
      "**Aggressor Squad** (3 models): 90 → 95 pts.",
      "**Aggressor Squad** (6 models): 180 → 190 pts.",
      "**Ancient** (1 model): 45 → 40 pts.",
@@ -119,6 +122,7 @@
      "**Sword Brethren Squad** (5 models (3rd+ unit)): 160 → 150 pts.",
      "**Sword Brethren Squad** (9 models (3rd+ unit)): 270 → 255 pts.",
      "**Sword Brethren Squad** (10 models (3rd+ unit)): 295 → 280 pts.",
+     "**Blood Angels Chaplain With Jump Pack**: nuovo datasheet, 1 model = 75pts.",
      "**Baal Predator** (1 model (1st-2nd unit)): 135 → 145 pts.",
      "**Baal Predator** (1 model (3rd+ unit)): 150 → 160 pts.",
      "**Chief Librarian Mephiston** (1 model): 110 → 160 pts.",
@@ -671,7 +675,7 @@
   ]
  },
  "last_update": "2026-06-13 12:02:41",
- "unit_count": 299,
+ "unit_count": 303,
  "datasheets": [
   {
    "id": "000002100",
@@ -7733,6 +7737,153 @@
      ]
     }
    ],
+   "chapter": "Blood Angels",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004271",
+   "name": "Blood Angels Chaplain with Jump Pack",
+   "role": "Infantry Character",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Crozius Arcanum; 1 Inferno Pistol.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Blood Angels Chaplain with Jump Pack",
+     "M": "12\"",
+     "T": "5",
+     "Sv": "3+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "4",
+     "Ld": "5+",
+     "OC": "1",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Inferno Pistol",
+     "type": "Ranged",
+     "range": "9",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-3",
+     "D": "D3+2",
+     "description": "CLOSE-QUARTERS, Melta 1"
+    },
+    {
+     "name": "Crozius Arcanum",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-1",
+     "D": "2",
+     "description": "CLEAVE 1"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Leader",
+     "type": "Core",
+     "parameter": "",
+     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+    },
+    {
+     "name": "Combat Doctrines",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of your Command phase, you can select one <b>combat doctrine</b> listed below. If you do, that <b>combat doctrine</b> is active for friendly <span class=\"kwb\">ADEPTUS</span> <span class=\"kwb\">ASTARTES</span> units with this ability until the start of your next Command phase.<br><br><h4 style=\"display:flex; align-items:baseline;\">ASSAULT DOCTRINE</h4>When this unit is selected to make an <b><span class=\"tooltip00003\" data-tooltip-content=\"#tooltip_content00003\"><span class=\"tt kwbu\">advance</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>advance move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br><br><h4 style=\"display:flex; align-items:baseline;\">DEVASTATOR DOCTRINE</h4>This unit’s ranged attacks have <span class=\"kwb\"><span class=\"tooltip00005\" data-tooltip-content=\"#tooltip_content00005\"><span class=\"tt kwbu\">[ASSAULT]</span></span></span>.<br><br><h4 style=\"display:flex; align-items:baseline;\">TACTICAL DOCTRINE</h4>When this unit is selected to make a <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">fall-back</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>fall-back move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">eligible to shoot</a></b> and <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br>Unless otherwise stated:<br><ul><li>You can only select each <b>combat doctrine</b> once per battle.</li><li>Only one <b>combat doctrine</b> can be active for each unit. If a rule makes a <b>combat doctrine</b> active for a unit, any <b>combat doctrine</b> previously active for that unit is no longer active for that unit.</li></ul>"
+    },
+    {
+     "name": "Litany of Hate",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s melee attacks have [LANCE]."
+    },
+    {
+     "name": "Exhortation of Rage",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "While this unit is at or below half-strength, this unit’s melee attacks can re-roll wound rolls."
+    }
+   ],
+   "composition": [
+    "1 Blood Angels Chaplain with Jump Pack model"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "1 model",
+     "cost": "75",
+     "variant": "1 model",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Chaplain",
+    "Character",
+    "Explosives",
+    "Fly",
+    "Imperium",
+    "Infantry",
+    "Jump Pack",
+    "Tacticus"
+   ],
+   "faction_keywords": [
+    "Adeptus Astartes",
+    "Blood Angels"
+   ],
+   "can_lead": [
+    "000002776",
+    "000000147",
+    "000002737"
+   ],
+   "is_character": true,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": true,
+   "can_lead_entries": [
+    {
+     "name": "Assault Intercessors With Jump Packs",
+     "chapter": ""
+    },
+    {
+     "name": "Death Company Marines With Jump Packs",
+     "chapter": "Blood Angels"
+    },
+    {
+     "name": "Vanguard Veteran Squad With Jump Packs",
+     "chapter": ""
+    }
+   ],
+   "attach_type": "leader",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Crozius Arcanum",
+    "Inferno Pistol"
+   ],
+   "weapon_options": [],
    "chapter": "Blood Angels",
    "requires_detachment": ""
   },
@@ -18638,6 +18789,333 @@
     }
    ],
    "chapter": "Space Wolves",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004272",
+   "name": "Damned Legionnaires",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>The Legionnaire Sergeant is equipped with:</b> 1 Bolt Pistol; 1 Chainsword.<br><br><b>Every Legionnaire is equipped with:</b> 1 Boltgun; 1 Bolt Pistol; 1 Spectral Weapon.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Legionnaire Sergeant",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "32mm"
+    },
+    {
+     "name": "Legionnaire",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "3+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Bolt Pistol",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "CLOSE-QUARTERS, Ignores Cover"
+    },
+    {
+     "name": "Plasma Pistol - Standard",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "description": "CLOSE-QUARTERS, Ignores Cover"
+    },
+    {
+     "name": "Plasma Pistol - Supercharge",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "description": "CLOSE-QUARTERS, Hazardous, Ignores Cover"
+    },
+    {
+     "name": "Boltgun",
+     "type": "Ranged",
+     "range": "24",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "Ignores Cover, Rapid Fire 1"
+    },
+    {
+     "name": "Heavy Flamer",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "BLAST 2, Torrent"
+    },
+    {
+     "name": "Meltagun",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "9",
+     "AP": "-3",
+     "D": "D3+2",
+     "description": "Ignores Cover, Melta 2"
+    },
+    {
+     "name": "Plasma Gun - Standard",
+     "type": "Ranged",
+     "range": "24",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "description": "Ignores Cover, Rapid Fire 1"
+    },
+    {
+     "name": "Plasma Gun - Supercharge",
+     "type": "Ranged",
+     "range": "24",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "description": "Hazardous, Ignores Cover, Rapid Fire 1"
+    },
+    {
+     "name": "Chainsword",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-3",
+     "D": "1",
+     "description": ""
+    },
+    {
+     "name": "Blazing Blade",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "4",
+     "BS_WS": "3",
+     "S": "6",
+     "AP": "-3",
+     "D": "1",
+     "description": ""
+    },
+    {
+     "name": "Spectral Weapon",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "3",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-3",
+     "D": "1",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Combat Squads",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In the Declare Battle Formations step, you can split this unit into two units, each containing as equal a number of models as possible (when splitting a unit in this way, make a note of which models form each of the two new units)."
+    },
+    {
+     "name": "Vengeful Spectres",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Shooting phase or the Fight phase, when this unit has attacked, select one enemy unit (excluding <span class=\"kwb\">MONSTER</span>/<span class=\"kwb\">VEHICLE</span> units) hit by those attacks. That unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b>."
+    },
+    {
+     "name": "Legionnaire Banner",
+     "type": "Wargear",
+     "parameter": "",
+     "description": "At the end of your Movement phase, if this unit is controlling an objective, that <b>objective</b> is secured."
+    },
+    {
+     "name": "Aid Unlooked For",
+     "type": "Fortification (левая колонка)",
+     "parameter": "",
+     "description": "This unit cannot be given an enhancement, unless otherwise stated."
+    }
+   ],
+   "composition": [
+    "1 Legionnaire Sergeant model",
+    "9 Legionnaire models"
+   ],
+   "options": [
+    "The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.",
+    "The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.",
+    "1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner.",
+    "1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.",
+    "1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun."
+   ],
+   "points": [
+    {
+     "description": "10 models (1st unit)",
+     "cost": "165",
+     "variant": "10 models",
+     "tier_min": 1,
+     "tier_max": 1,
+     "models": 10
+    },
+    {
+     "description": "10 models (2nd+ unit)",
+     "cost": "180",
+     "variant": "10 models",
+     "tier_min": 2,
+     "tier_max": null,
+     "models": 10
+    }
+   ],
+   "keywords": [
+    "Explosives",
+    "Imperium",
+    "Infantry",
+    "Redacted"
+   ],
+   "faction_keywords": [
+    "Adeptus Astartes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 10,
+   "model_max": 10,
+   "countable": false,
+   "stock_weapons": [
+    "Bolt Pistol",
+    "Boltgun",
+    "Chainsword",
+    "Spectral Weapon"
+   ],
+   "weapon_options": [
+    {
+     "text": "The Legionnaire Sergeant can have their Chainsword replaced with 1 Blazing Blade.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "chainsword",
+     "model": "",
+     "grants": [
+      "Blazing Blade"
+     ]
+    },
+    {
+     "text": "The Legionnaire Sergeant can have their Bolt Pistol replaced with 1 Plasma Pistol.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "bolt pistol",
+     "model": "",
+     "grants": [
+      "Plasma Pistol - Standard",
+      "Plasma Pistol - Supercharge"
+     ]
+    },
+    {
+     "text": "1 Legionnaire model equipped with 1 Boltgun can be equipped with 1 Legionnaire Banner.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": [
+      "Boltgun"
+     ]
+    },
+    {
+     "text": "1 Legionnaire model can have their Boltgun replaced with 1 Heavy Flamer.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "boltgun",
+     "model": "",
+     "grants": [
+      "Heavy Flamer"
+     ]
+    },
+    {
+     "text": "1 Legionnaire model can have their Boltgun replaced with one of the following: 1 Meltagun, 1 Plasma Gun.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "boltgun",
+     "model": "",
+     "grants": [
+      "Meltagun",
+      "Plasma Gun - Standard",
+      "Plasma Gun - Supercharge"
+     ]
+    }
+   ],
+   "chapter": "",
    "requires_detachment": ""
   },
   {
@@ -36789,6 +37267,167 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004248",
+   "name": "Kaius Konorius",
+   "role": "Infantry Epic Hero",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Heavy Bolt Pistol; 1 Severance and Rebuke.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Kaius Konorius",
+     "M": "6\"",
+     "T": "5",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "5",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Heavy Bolt Pistol",
+     "type": "Ranged",
+     "range": "18",
+     "A": "1",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "CLOSE-QUARTERS"
+    },
+    {
+     "name": "Severance and Rebuke - Strike",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "description": "Precision"
+    },
+    {
+     "name": "Severance and Rebuke - Sweep",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-3",
+     "D": "2",
+     "description": "CLEAVE 2"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Support",
+     "type": "Core",
+     "parameter": "",
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
+    },
+    {
+     "name": "Combat Doctrines",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of your Command phase, you can select one <b>combat doctrine</b> listed below. If you do, that <b>combat doctrine</b> is active for friendly <span class=\"kwb\">ADEPTUS</span> <span class=\"kwb\">ASTARTES</span> units with this ability until the start of your next Command phase.<br><br><h4 style=\"display:flex; align-items:baseline;\">ASSAULT DOCTRINE</h4>When this unit is selected to make an <b><span class=\"tooltip00003\" data-tooltip-content=\"#tooltip_content00003\"><span class=\"tt kwbu\">advance</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>advance move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br><br><h4 style=\"display:flex; align-items:baseline;\">DEVASTATOR DOCTRINE</h4>This unit’s ranged attacks have <span class=\"kwb\"><span class=\"tooltip00005\" data-tooltip-content=\"#tooltip_content00005\"><span class=\"tt kwbu\">[ASSAULT]</span></span></span>.<br><br><h4 style=\"display:flex; align-items:baseline;\">TACTICAL DOCTRINE</h4>When this unit is selected to make a <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">fall-back</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>fall-back move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">eligible to shoot</a></b> and <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br>Unless otherwise stated:<br><ul><li>You can only select each <b>combat doctrine</b> once per battle.</li><li>Only one <b>combat doctrine</b> can be active for each unit. If a rule makes a <b>combat doctrine</b> active for a unit, any <b>combat doctrine</b> previously active for that unit is no longer active for that unit.</li></ul>"
+    },
+    {
+     "name": "Veteran Bodyguard",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "While this model is attached to a unit, other <span class=\"kwb\">CHARACTER</span> models in this unit have Feel No Pain 4+."
+    },
+    {
+     "name": "Calgar’s Champion",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This model’s attacks that target a <span class=\"kwb\">CHARACTER</span> unit can:<br><ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>"
+    }
+   ],
+   "composition": [
+    "1 Kaius Konorius model"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "1 model",
+     "cost": "100",
+     "variant": "1 model",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Explosives",
+    "Tacticus"
+   ],
+   "faction_keywords": [
+    "Adeptus Astartes",
+    "Ultramarines"
+   ],
+   "can_lead": [
+    "000000071",
+    "000001154",
+    "000001606",
+    "000002255",
+    "000004185"
+   ],
+   "is_character": true,
+   "is_battleline": false,
+   "is_epic_hero": true,
+   "is_dedicated_transport": false,
+   "is_leader": true,
+   "can_lead_entries": [
+    {
+     "name": "Assault Intercessor Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Bladeguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Sternguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Vanguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Victrix Honour Guard",
+     "chapter": "Ultramarines"
+    }
+   ],
+   "attach_type": "support",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Heavy Bolt Pistol",
+    "Severance and Rebuke - Strike",
+    "Severance and Rebuke - Sweep"
+   ],
+   "weapon_options": [],
+   "chapter": "Ultramarines",
+   "requires_detachment": ""
+  },
+  {
    "id": "000002708",
    "name": "Kayvaan Shrike",
    "role": "Characters",
@@ -45820,6 +46459,220 @@
     }
    ],
    "chapter": "Space Wolves",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004246",
+   "name": "Marneus Calgar",
+   "role": "Infantry Epic Hero",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Gauntlets of Ultramar.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Marneus Calgar",
+     "M": "6\"",
+     "T": "6",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "6",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "50mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Gauntlets of Ultramar",
+     "type": "Ranged",
+     "range": "18",
+     "A": "4",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "description": "CLOSE-QUARTERS, Twin-linked"
+    },
+    {
+     "name": "Gauntlets of Ultramar",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "2",
+     "S": "10",
+     "AP": "-3",
+     "D": "3",
+     "description": "Twin-linked"
+    },
+    {
+     "name": "Gauntlets of Ultramar - Overhead Smash",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "1",
+     "BS_WS": "2",
+     "S": "14",
+     "AP": "-3",
+     "D": "D3+3",
+     "description": "Extra Attacks, Twin-linked"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Leader",
+     "type": "Core",
+     "parameter": "",
+     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+    },
+    {
+     "name": "Combat Doctrines",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of your Command phase, you can select one <b>combat doctrine</b> listed below. If you do, that <b>combat doctrine</b> is active for friendly <span class=\"kwb\">ADEPTUS</span> <span class=\"kwb\">ASTARTES</span> units with this ability until the start of your next Command phase.<br><br><h4 style=\"display:flex; align-items:baseline;\">ASSAULT DOCTRINE</h4>When this unit is selected to make an <b><span class=\"tooltip00003\" data-tooltip-content=\"#tooltip_content00003\"><span class=\"tt kwbu\">advance</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>advance move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br><br><h4 style=\"display:flex; align-items:baseline;\">DEVASTATOR DOCTRINE</h4>This unit’s ranged attacks have <span class=\"kwb\"><span class=\"tooltip00005\" data-tooltip-content=\"#tooltip_content00005\"><span class=\"tt kwbu\">[ASSAULT]</span></span></span>.<br><br><h4 style=\"display:flex; align-items:baseline;\">TACTICAL DOCTRINE</h4>When this unit is selected to make a <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">fall-back</span> <span class=\"tt kwbu\">move</span></span></b>, that <b>fall-back move</b> does not prevent this unit from being <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">eligible to shoot</a></b> and <b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Charge-Step\">eligible to declare a charge</a></b>.<br>Unless otherwise stated:<br><ul><li>You can only select each <b>combat doctrine</b> once per battle.</li><li>Only one <b>combat doctrine</b> can be active for each unit. If a rule makes a <b>combat doctrine</b> active for a unit, any <b>combat doctrine</b> previously active for that unit is no longer active for that unit.</li></ul>"
+    },
+    {
+     "name": "Transhuman Strategist",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1CP."
+    },
+    {
+     "name": "Codex Adept",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "The assault doctrine, devastator doctrine and tactical doctrine are active for this unit."
+    },
+    {
+     "name": "Master Tactician",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Movement phase, you can select one visible friendly <span class=\"kwb\">ADEPTUS</span> <span class=\"kwb\">ASTARTES</span> unit within 9\" of this model, and select one combat doctrine. That <b>combat doctrine</b> is active for that unit until the start of your next Command phase."
+    },
+    {
+     "name": "Thunderhawk Insertion",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In the Declare Battle Formations step, you can select one friendly Gravis/Phobos/Tacticus unit. That unit has Deep Strike."
+    }
+   ],
+   "composition": [
+    "1 Marneus Calgar model"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "1 model",
+     "cost": "200",
+     "variant": "1 model",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Chapter Master",
+    "Character",
+    "Epic Hero",
+    "Imperium",
+    "Terminator"
+   ],
+   "faction_keywords": [
+    "Ultramarines",
+    "Adeptus Astartes"
+   ],
+   "can_lead": [
+    "000002255",
+    "000002772",
+    "000000071",
+    "000004231",
+    "000001157",
+    "000001606",
+    "000000118",
+    "000004185",
+    "000001183",
+    "000001154",
+    "000001177",
+    "000000126",
+    "000002099"
+   ],
+   "is_character": true,
+   "is_battleline": false,
+   "is_epic_hero": true,
+   "is_dedicated_transport": false,
+   "is_leader": true,
+   "can_lead_entries": [
+    {
+     "name": "Aggressor Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Assault Intercessor Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Bladeguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Company Heroes",
+     "chapter": ""
+    },
+    {
+     "name": "Heavy Intercessor Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Infernus Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Intercessor Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Sternguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Terminator Assault Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Terminator Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Vanguard Veteran Squad",
+     "chapter": ""
+    },
+    {
+     "name": "Victrix Honour Guard",
+     "chapter": "Ultramarines"
+    }
+   ],
+   "attach_type": "leader",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Gauntlets of Ultramar",
+    "Gauntlets of Ultramar - Overhead Smash"
+   ],
+   "weapon_options": [],
+   "chapter": "Ultramarines",
    "requires_detachment": ""
   },
   {

@@ -10,6 +10,17 @@
    {
     "date": "2026-12-09",
     "items": [
+     "**Aquilon Terminators With Solarite Power Gauntlets**: nuovo datasheet, 3 models (1st-2nd unit) = 270pts, 3 models (3rd+ unit) = 300pts.",
+     "**Aquilon Terminators With Solarite Power Talons**: nuovo datasheet, 3 models (1st-2nd unit) = 260pts, 3 models (3rd+ unit) = 290pts.",
+     "**Caladius Annihilator Grav‑tank**: nuovo datasheet, 1 model (1st-2nd unit) = 250pts, 1 model (3rd+ unit) = 280pts.",
+     "**Custodian Guard Sodality**: nuovo datasheet, 3 models (1st-3rd unit) = 230pts, 3 models (4th+ unit) = 260pts.",
+     "**Gyrfalcon Jetbike Sodality**: nuovo datasheet, 2 models (1st-2nd unit) = 250pts, 2 models (3rd+ unit) = 280pts.",
+     "**Sentinel Guard Sodality**: nuovo datasheet, 3 models (1st-3rd unit) = 230pts, 3 models (4th+ unit) = 260pts.",
+     "**Venatari With Kinetic Destroyers**: nuovo datasheet, 3 models (1st-2nd unit) = 230pts, 3 models (3rd+ unit) = 255pts.",
+     "**Venatari With Verutum Lances**: nuovo datasheet, 3 models (1st-2nd unit) = 270pts, 3 models (3rd+ unit) = 300pts.",
+     "**Prosecutor Squad**: nuovo datasheet, 4 models = 45pts, 5 models = 50pts, 9 models = 80pts, 10 models = 90pts.",
+     "**Vigilator Squad**: nuovo datasheet, 4 models = 50pts, 5 models = 55pts, 9 models = 90pts, 10 models = 100pts.",
+     "**Witchseeker Squad**: nuovo datasheet, 4 models = 55pts, 5 models = 60pts, 9 models = 100pts, 10 models = 110pts.",
      "**Blade Champion** (1 model (1st-2nd unit)): 175 → 165 pts.",
      "**Blade Champion** (1 model (3rd+ unit)): 195 → 185 pts.",
      "**Contemptor-galatus Dreadnought** (1 model (1st-2nd unit)): 220 → 230 pts.",
@@ -134,7 +145,7 @@
   ]
  },
  "last_update": "2026-06-13 12:02:41",
- "unit_count": 31,
+ "unit_count": 42,
  "datasheets": [
   {
    "id": "000001560",
@@ -420,7 +431,10 @@
    "can_lead": [
     "000002523",
     "000002522",
-    "000002521"
+    "000002521",
+    "000004258",
+    "000004252",
+    "000004256"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -429,11 +443,23 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Prosecutor Squad",
+     "chapter": ""
+    },
+    {
      "name": "Prosecutors",
      "chapter": ""
     },
     {
+     "name": "Vigilator Squad",
+     "chapter": ""
+    },
+    {
      "name": "Vigilators",
+     "chapter": ""
+    },
+    {
+     "name": "Witchseeker Squad",
      "chapter": ""
     },
     {
@@ -1085,6 +1111,285 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004254",
+   "name": "Aquilon Terminators with Solarite Power Gauntlets",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Adrathic Combi-destructor; 1 Solarite Power Gauntlet.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Aquilon Custodians",
+     "M": "7\"",
+     "T": "8",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "6",
+     "Ld": "5+",
+     "OC": "2",
+     "base_size": "50mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Adrathic Combi-destructor",
+     "type": "Ranged",
+     "range": "12",
+     "A": "2",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-2",
+     "D": "3",
+     "description": ""
+    },
+    {
+     "name": "Solarite Power Gauntlet",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Dread Foe",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s melee attacks that target a unit (excluding <span class=\"kwb\">MONSTER</span>/<span class=\"kwb\">VEHICLE</span> units) have +1 <b>AP</b>."
+    }
+   ],
+   "composition": [
+    "3 Aquilon Terminator models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "3 models (1st-2nd unit)",
+     "cost": "270",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 3
+    },
+    {
+     "description": "3 models (3rd+ unit)",
+     "cost": "300",
+     "variant": "3 models",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Imperium",
+    "Terminator"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Adrathic Combi-destructor",
+    "Solarite Power Gauntlet"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004259",
+   "name": "Aquilon Terminators with Solarite Power Talons",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Lastrum Storm Bolter; 1 Solarite Power Talon.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Aquilon Custodians",
+     "M": "7\"",
+     "T": "8",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "6",
+     "Ld": "5+",
+     "OC": "2",
+     "base_size": "50mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Infernus Firepike",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "BLAST 2, Torrent"
+    },
+    {
+     "name": "Lastrum Storm Bolter",
+     "type": "Ranged",
+     "range": "24",
+     "A": "3",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "Rapid Fire 3"
+    },
+    {
+     "name": "Solarite Power Talon",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "description": "Sustained Hits 2"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Reap a Terrible Tally",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s attacks that target an <span class=\"kwb\">INFANTRY</span> unit can:<br><ul><li>Re-roll hit rolls of 1.</li><li>Re-roll wound rolls of 1.</li></ul>"
+    }
+   ],
+   "composition": [
+    "3 Aquilon Terminator models"
+   ],
+   "options": [
+    "All models in this unit can each have their Lastrum Storm Bolter replaced with 1 Infernus Firepike."
+   ],
+   "points": [
+    {
+     "description": "3 models (1st-2nd unit)",
+     "cost": "260",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 3
+    },
+    {
+     "description": "3 models (3rd+ unit)",
+     "cost": "290",
+     "variant": "3 models",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Imperium",
+    "Terminator"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Lastrum Storm Bolter",
+    "Solarite Power Talon"
+   ],
+   "weapon_options": [
+    {
+     "text": "All models in this unit can each have their Lastrum Storm Bolter replaced with 1 Infernus Firepike.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "all"
+     },
+     "base": "lastrum storm bolter",
+     "model": "",
+     "grants": [
+      "Infernus Firepike"
+     ]
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000001680",
    "name": "Ares Gunship",
    "role": "Other",
@@ -1363,7 +1668,8 @@
    ],
    "can_lead": [
     "000000882",
-    "000001450"
+    "000001450",
+    "000004255"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -1377,6 +1683,10 @@
     },
     {
      "name": "Custodian Wardens",
+     "chapter": ""
+    },
+    {
+     "name": "Sentinel Guard Sodality",
      "chapter": ""
     }
    ],
@@ -1392,6 +1702,181 @@
     "Vaultswords – Victus"
    ],
    "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004261",
+   "name": "Caladius Annihilator Grav-Tank",
+   "role": "Vehicle",
+   "legend": "",
+   "loadout": "<b>This model is equipped with:</b> 1 Arachnus Blaze Carronade; 1 Armoured Hull; 1 Twin Lastrum Bolt Cannon.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Caladius Annihilator Grav Tank",
+     "M": "10\"",
+     "T": "11",
+     "Sv": "2+",
+     "inv_sv": "5",
+     "inv_sv_descr": "",
+     "W": "14",
+     "Ld": "5+",
+     "OC": "4",
+     "base_size": "150 x 95mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Arachnus Blaze Carronade",
+     "type": "Ranged",
+     "range": "48",
+     "A": "4",
+     "BS_WS": "2",
+     "S": "12",
+     "AP": "-3",
+     "D": "D6+2",
+     "description": "LETHAL HITS: MONSTER/VEHICLE"
+    },
+    {
+     "name": "Twin Lastrum Bolt Cannon",
+     "type": "Ranged",
+     "range": "36",
+     "A": "3",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "description": "Sustained Hits 1, Twin-linked"
+    },
+    {
+     "name": "Twin Neutronium Cascade Projectors",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "description": "BLAST 1, Torrent, Twin-linked"
+    },
+    {
+     "name": "Armoured Hull",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "4",
+     "BS_WS": "4",
+     "S": "6",
+     "AP": "0",
+     "D": "1",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Damaged",
+     "type": "Core",
+     "parameter": "5",
+     "description": "<div class=\"abWrap BreakInsideAvoid\"><div class=\"abNameWrap\"><div class=\"abName\">DAMAGED<span class=\"h_number\">24.39</span></div><div class=\"abIcon\"></div></div>This ability always takes the form <b>Damaged X</b>. While a model’s remaining wounds are equal to or less than <b>X</b>, that model is <b>damaged</b>: while damaged, that model’s attacks have -1 to <b><span class=\"tooltip00021\" data-tooltip-content=\"#tooltip_content00021\"><span class=\"tt kwbu\">hit</span> <span class=\"tt kwbu\">rolls</span></span></b>.</div>"
+    },
+    {
+     "name": "Deadly Demise",
+     "type": "Core",
+     "parameter": "D3",
+     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+    },
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Advanced Firepower",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s ranged attacks that target a <span class=\"kwb\">MONSTER</span>/<span class=\"kwb\">VEHICLE</span> unit can:<br><ul><li>Re-roll <u>one</u> hit roll.</li><li>Re-roll <u>one</u> wound roll.</li><li>Re-roll <u>one</u> damage roll.</li></ul>"
+    }
+   ],
+   "composition": [
+    "1 Caladius Annihilator Grav-tank model"
+   ],
+   "options": [
+    "This model’s Twin Lastrum Bolt Cannon can be replaced with 1 Twin Neutronium Cascade Projectors."
+   ],
+   "points": [
+    {
+     "description": "1 model (1st-2nd unit)",
+     "cost": "250",
+     "variant": "1 model",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 1
+    },
+    {
+     "description": "1 model (3rd+ unit)",
+     "cost": "280",
+     "variant": "1 model",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 1
+    }
+   ],
+   "keywords": [
+    "Caladius",
+    "Fly",
+    "Grav-assault",
+    "Imperium",
+    "Vehicle",
+    "Frame"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 1,
+   "model_max": 1,
+   "countable": false,
+   "stock_weapons": [
+    "Arachnus Blaze Carronade",
+    "Armoured Hull",
+    "Twin Lastrum Bolt Cannon"
+   ],
+   "weapon_options": [
+    {
+     "text": "This model’s Twin Lastrum Bolt Cannon can be replaced with 1 Twin Neutronium Cascade Projectors.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "twin lastrum bolt cannon",
+     "model": "",
+     "grants": [
+      "Twin Neutronium Cascade Projectors"
+     ]
+    }
+   ],
    "chapter": "",
    "requires_detachment": ""
   },
@@ -2307,6 +2792,153 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004251",
+   "name": "Custodian Guard Sodality",
+   "role": "Battleline",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Guardian Spear.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Custodian Guard",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "5",
+     "Ld": "5+",
+     "OC": "3",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Guardian Spear",
+     "type": "Ranged",
+     "range": "24",
+     "A": "2",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "description": "ASSAULT, Rapid Fire 2"
+    },
+    {
+     "name": "Guardian Spear",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "6",
+     "BS_WS": "2",
+     "S": "8",
+     "AP": "-2",
+     "D": "2",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Impenetrable Defence",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s attacks have [sustained Hits 1: non-Monster/Vehicle] if any of the following apply:<br><ul><li>This unit is within range of an objective.</li><li>The target of those attacks is within range of an <b>objective</b>.</li></ul>"
+    },
+    {
+     "name": "Vexilla",
+     "type": "Wargear",
+     "parameter": "",
+     "description": "<ul><li>This unit has +1 <b>OC</b>.</li><li>This unit can ignore modifiers to this unit’s <b>Ld</b>.</li></ul>"
+    }
+   ],
+   "composition": [
+    "3 Custodian Guard models"
+   ],
+   "options": [
+    "1 model can be equipped with 1 Vexilla."
+   ],
+   "points": [
+    {
+     "description": "3 models (1st-3rd unit)",
+     "cost": "230",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 3
+    },
+    {
+     "description": "3 models (4th+ unit)",
+     "cost": "260",
+     "variant": "3 models",
+     "tier_min": 4,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Imperium",
+    "Trusted Sentinel",
+    "Battleline",
+    "Infantry"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": true,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Guardian Spear"
+   ],
+   "weapon_options": [
+    {
+     "text": "1 model can be equipped with 1 Vexilla.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": []
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000001559",
    "name": "Custodian Guard With Adrasite And Pyrithite Spears",
    "role": "Other",
@@ -2676,6 +3308,210 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004257",
+   "name": "Gyrfalcon Jetbike Sodality",
+   "role": "Mounted",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Lastrum Bolt Cannon; 1 Solarite Power Lance.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Agamatus Custodians",
+     "M": "12\"",
+     "T": "8",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "9",
+     "Ld": "5+",
+     "OC": "2",
+     "base_size": "75 x 42mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Adrathic Devastator",
+     "type": "Ranged",
+     "range": "18",
+     "A": "3",
+     "BS_WS": "2",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "description": ""
+    },
+    {
+     "name": "Arachnus Volley Cannon",
+     "type": "Ranged",
+     "range": "24",
+     "A": "8",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "Devastating Wounds, Sustained Hits 1"
+    },
+    {
+     "name": "Lastrum Bolt Cannon",
+     "type": "Ranged",
+     "range": "36",
+     "A": "3",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "description": "Sustained Hits 1"
+    },
+    {
+     "name": "Twin Corvae Las-pulser",
+     "type": "Ranged",
+     "range": "18",
+     "A": "1",
+     "BS_WS": "2",
+     "S": "10",
+     "AP": "-3",
+     "D": "D3+2",
+     "description": "Twin-linked"
+    },
+    {
+     "name": "Solarite Power Lance",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "8",
+     "AP": "-2",
+     "D": "3",
+     "description": "Lance"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Death Blow",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "If this unit made a charge move this turn, this unit’s melee attacks have +1 <b>AP</b>."
+    }
+   ],
+   "composition": [
+    "2 Gyrfalcon Jetbiker models"
+   ],
+   "options": [
+    "All models in this unit can each have their Lastrum Bolt Cannon replaced with one of the following:<ul class=\"dsUlC\"><li>1 Adrathic Devastator</li><li>1 Arachnus Volley Cannon</li><li>1 Twin Corvae Las-pulser</li></ul>"
+   ],
+   "points": [
+    {
+     "description": "2 models (1st-2nd unit)",
+     "cost": "250",
+     "variant": "2 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 2
+    },
+    {
+     "description": "2 models (3rd+ unit)",
+     "cost": "280",
+     "variant": "2 models",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 2
+    }
+   ],
+   "keywords": [
+    "Imperium",
+    "Mounted",
+    "Fly"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 2,
+   "model_max": 2,
+   "countable": false,
+   "stock_weapons": [
+    "Lastrum Bolt Cannon",
+    "Solarite Power Lance"
+   ],
+   "weapon_options": [
+    {
+     "text": "Adrathic Devastator (instead of lastrum bolt cannon)",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "all"
+     },
+     "base": "lastrum bolt cannon",
+     "group": "000004257-0",
+     "model": "",
+     "grants": [
+      "Adrathic Devastator"
+     ]
+    },
+    {
+     "text": "Arachnus Volley Cannon (instead of lastrum bolt cannon)",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "all"
+     },
+     "base": "lastrum bolt cannon",
+     "group": "000004257-0",
+     "model": "",
+     "grants": [
+      "Arachnus Volley Cannon"
+     ]
+    },
+    {
+     "text": "Twin Corvae Las-pulser (instead of lastrum bolt cannon)",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "all"
+     },
+     "base": "lastrum bolt cannon",
+     "group": "000004257-0",
+     "model": "",
+     "grants": [
+      "Twin Corvae Las-pulser"
+     ]
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000002520",
    "name": "Knight-centura",
    "role": "Characters",
@@ -2807,7 +3643,10 @@
    "can_lead": [
     "000002523",
     "000002522",
-    "000002521"
+    "000002521",
+    "000004256",
+    "000004258",
+    "000004252"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -2816,11 +3655,23 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Prosecutor Squad",
+     "chapter": ""
+    },
+    {
      "name": "Prosecutors",
      "chapter": ""
     },
     {
+     "name": "Vigilator Squad",
+     "chapter": ""
+    },
+    {
      "name": "Vigilators",
+     "chapter": ""
+    },
+    {
+     "name": "Witchseeker Squad",
      "chapter": ""
     },
     {
@@ -3177,6 +4028,136 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004252",
+   "name": "Prosecutor Squad",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Boltgun; 1 Gun Stock.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Prosecutors",
+     "M": "7\"",
+     "T": "3",
+     "Sv": "3+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "1",
+     "Ld": "6+",
+     "OC": "2",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Boltgun",
+     "type": "Ranged",
+     "range": "24",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "Anti-Psyker 4+, ASSAULT, Rapid Fire 1"
+    },
+    {
+     "name": "Gun Stock",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daughters of the Abyss",
+     "type": "Faction",
+     "parameter": "",
+     "description": "<ul><li>Friendly Anathema Psykana units with this ability have <b>Feel No Pain 3+</b> against <b>psychic attacks</b>.</li><li>Friendly <span class=\"kwb\">ANATHEMA</span> <span class=\"kwb\">PSYKANA</span> units with this ability have the following ability:</li></ul><div class=\"blueAbility\"><b>Psychic Null (Aura):</b> Friendly Adeptus Custodes units within 6\" of this unit have <b>Feel No Pain 5+</b> against <b>psychic attacks</b>.</div><br>"
+    },
+    {
+     "name": "Purity of Execution",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Shooting phase, you can select one visible enemy unit within 18\" of this unit. That unit is <b>detected</b>:<br><ul><li>While a unit is <b>detected</b>, that unit has +3\" detection range.</li></ul>"
+    }
+   ],
+   "composition": [
+    "4-10 Prosecutor models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "4 models",
+     "cost": "45",
+     "variant": "4 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 4
+    },
+    {
+     "description": "5 models",
+     "cost": "50",
+     "variant": "5 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 5
+    },
+    {
+     "description": "9 models",
+     "cost": "80",
+     "variant": "9 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 9
+    },
+    {
+     "description": "10 models",
+     "cost": "90",
+     "variant": "10 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 10
+    }
+   ],
+   "keywords": [
+    "Imperium",
+    "Infantry"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes",
+    "Anathema Psykana"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 4,
+   "model_max": 10,
+   "countable": true,
+   "stock_weapons": [
+    "Boltgun",
+    "Gun Stock"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000002521",
    "name": "Prosecutors",
    "role": "Other",
@@ -3447,6 +4428,159 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004255",
+   "name": "Sentinel Guard Sodality",
+   "role": "Battleline",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Praesidium Shield; 1 Sentinel Blade.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Custodian Guard",
+     "M": "8\"",
+     "T": "7",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "5",
+     "Ld": "5+",
+     "OC": "3",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Sentinel Blade",
+     "type": "Ranged",
+     "range": "12",
+     "A": "4",
+     "BS_WS": "2",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "description": "ASSAULT, CLOSE-QUARTERS"
+    },
+    {
+     "name": "Sentinel Blade",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "2",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Stand Vigil",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s attacks have [Lethal Hits: non-Monster/Vehicle] if any of the following apply:<br><ul><li>This unit is within range of an objective.</li><li>The target of those attacks is within range of an <b>objective</b>.</li></ul>"
+    },
+    {
+     "name": "Praesidium Shield",
+     "type": "Wargear",
+     "parameter": "",
+     "description": "Attacks that target this unit with a <b>S</b> greater than this unit’s <b>T</b> have -1 to wound rolls."
+    },
+    {
+     "name": "Vexilla",
+     "type": "Wargear",
+     "parameter": "",
+     "description": "<ul><li>This unit has +1 <b>OC</b>. </li><li>This unit can ignore modifiers to this unit’s <b>Ld</b>.</li></ul>"
+    }
+   ],
+   "composition": [
+    "3 Sentinel Guard models"
+   ],
+   "options": [
+    "1 model can be equipped with 1 Vexilla."
+   ],
+   "points": [
+    {
+     "description": "3 models (1st-3rd unit)",
+     "cost": "230",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 3,
+     "models": 3
+    },
+    {
+     "description": "3 models (4th+ unit)",
+     "cost": "260",
+     "variant": "3 models",
+     "tier_min": 4,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Battleline",
+    "Imperium",
+    "Trusted Sentinel"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": true,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Sentinel Blade"
+   ],
+   "weapon_options": [
+    {
+     "text": "1 model can be equipped with 1 Vexilla.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "fixed",
+      "max": 1
+     },
+     "base": "",
+     "model": "",
+     "grants": []
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000001447",
    "name": "Shield-captain",
    "role": "Characters",
@@ -3634,7 +4768,8 @@
    ],
    "can_lead": [
     "000001450",
-    "000000882"
+    "000000882",
+    "000004255"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -3648,6 +4783,10 @@
     },
     {
      "name": "Custodian Wardens",
+     "chapter": ""
+    },
+    {
+     "name": "Sentinel Guard Sodality",
      "chapter": ""
     }
    ],
@@ -3878,7 +5017,9 @@
     "Adeptus Custodes"
    ],
    "can_lead": [
-    "000001453"
+    "000001453",
+    "000004259",
+    "000004254"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -3888,6 +5029,14 @@
    "can_lead_entries": [
     {
      "name": "Allarus Custodians",
+     "chapter": ""
+    },
+    {
+     "name": "Aquilon Terminators with Solarite Power Gauntlets",
+     "chapter": ""
+    },
+    {
+     "name": "Aquilon Terminators with Solarite Power Talons",
      "chapter": ""
     }
    ],
@@ -4043,7 +5192,8 @@
     "Adeptus Custodes"
    ],
    "can_lead": [
-    "000001454"
+    "000001454",
+    "000004257"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -4051,6 +5201,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Gyrfalcon Jetbike Sodality",
+     "chapter": ""
+    },
     {
      "name": "Vertus Praetors",
      "chapter": ""
@@ -4458,7 +5612,10 @@
    ],
    "can_lead": [
     "000001450",
-    "000000882"
+    "000000882",
+    "000004254",
+    "000004259",
+    "000004255"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -4467,11 +5624,23 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Aquilon Terminators with Solarite Power Gauntlets",
+     "chapter": ""
+    },
+    {
+     "name": "Aquilon Terminators with Solarite Power Talons",
+     "chapter": ""
+    },
+    {
      "name": "Custodian Guard",
      "chapter": ""
     },
     {
      "name": "Custodian Wardens",
+     "chapter": ""
+    },
+    {
+     "name": "Sentinel Guard Sodality",
      "chapter": ""
     }
    ],
@@ -4602,7 +5771,8 @@
    ],
    "can_lead": [
     "000001450",
-    "000000882"
+    "000000882",
+    "000004255"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -4616,6 +5786,10 @@
     },
     {
      "name": "Custodian Wardens",
+     "chapter": ""
+    },
+    {
+     "name": "Sentinel Guard Sodality",
      "chapter": ""
     }
    ],
@@ -4817,6 +5991,285 @@
      "grants": []
     }
    ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004262",
+   "name": "Venatari with Kinetic Destroyers",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Kinetic Destroyer; 1 Tarsus Buckler.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Venatari",
+     "M": "12\"",
+     "T": "7",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "5",
+     "Ld": "5+",
+     "OC": "2",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Kinetic Destroyer",
+     "type": "Ranged",
+     "range": "18",
+     "A": "4",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "description": "ASSAULT, CLOSE-QUARTERS, Sustained Hits 1"
+    },
+    {
+     "name": "Tarsus Buckler",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "6",
+     "AP": "-2",
+     "D": "1",
+     "description": "Sustained Hits 1"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Take Wing",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    },
+    {
+     "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "At the start of any phase, you can select one enemy unit within 3\" of this unit and roll one D6. On a 2+:<br><ul><li>That enemy unit suffers D3 mortal wounds.</li><li><u>Or:</u> If that enemy unit is a <span class=\"kwb\">VEHICLE</span>/<span class=\"kwb\">MONSTER</span> unit, that enemy unit suffers 2D3 <b>mortal wounds</b>.</li></ul>"
+    },
+    {
+     "name": "Strike from the Skies",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Shooting phase, if this unit made an ingress move this turn, this unit’s ranged attacks can re-roll hit rolls."
+    }
+   ],
+   "composition": [
+    "3 Venatari models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "3 models (1st-2nd unit)",
+     "cost": "230",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 3
+    },
+    {
+     "description": "3 models (3rd+ unit)",
+     "cost": "255",
+     "variant": "3 models",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Explosives",
+    "Fly",
+    "Imperium",
+    "Jump Pack"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Kinetic Destroyer",
+    "Tarsus Buckler"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004253",
+   "name": "Venatari with Verutum Lances",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Verutum Lance.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Venatari",
+     "M": "12\"",
+     "T": "7",
+     "Sv": "2+",
+     "inv_sv": "4",
+     "inv_sv_descr": "",
+     "W": "5",
+     "Ld": "5+",
+     "OC": "2",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Verutum Lance",
+     "type": "Ranged",
+     "range": "18",
+     "A": "1",
+     "BS_WS": "2",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "description": "ASSAULT"
+    },
+    {
+     "name": "Verutum Lance",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "5",
+     "BS_WS": "2",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "description": "Lance, Precision"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Deep Strike",
+     "type": "Core",
+     "parameter": "",
+     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Aegis of the Emperor",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Friendly Adeptus Custodes units with this ability have <b>Feel No Pain 5+</b> against <b>mortal wounds</b>."
+    },
+    {
+     "name": "Martial Ka’tah",
+     "type": "Faction",
+     "parameter": "",
+     "description": "Each time a unit from your army with this ability is selected to fight, select one of the Ka’tah Stances below. Until that unit has finished making its attacks, the selected Stance is active for it and it gains the relevant ability:<div style=\"height:8px\"></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Dacatarai Stance</p><p class=\"ShowFluff legend2\">Those Custodians skilled in the Dacatarai Ka'tah are able to turn their enemies numerical advantage against them. Reserved for when the Custodians must battle seething hordes of foes, this stance sees them reap a terrible tally</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div><div class=\"BreakInsideAvoid\"><table max-width=\"480px\" border=\"0\" cellpadding=\"3\" style=\"border-width:0px\"><tbody><tbody><tr><td class=\"td_w\"><p style=\"display:block\" class=\"impact18\">Rendax Stance</p><p class=\"ShowFluff legend2\">Masters of Rendax are superlative monster and war machine hunters. They have studied every aspect of how to do battle with a foe far larger than themselves, how to evade its powerful attacks, exploit its blind spots and lay it low.</p><p>Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> ability.</p></td></tr></tbody></tbody></table></div>"
+    },
+    {
+     "name": "Take Wing",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "At the end of your opponent’s Fight phase, if this unit is unengaged, you can place this unit in strategic reserves."
+    },
+    {
+     "name": "Neutronium Cascade Mine (Once per battle, per unit)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "At the start of any phase, you can select one enemy unit within 3\" of this unit and roll one D6. On a 2+:<br><ul><li>That enemy unit suffers D3 mortal wounds.</li><li><u>Or:</u> If that enemy unit is a <span class=\"kwb\">VEHICLE</span>/<span class=\"kwb\">MONSTER</span> unit, that enemy unit suffers 2D3 <b>mortal wounds</b>.</li></ul>"
+    },
+    {
+     "name": "Swift Ruin (Once per phase, per army)",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "You can target this unit with the Rapid Ingress <b>stratagem</b>, regardless of any other uses of that <b>stratagem</b> this phase. If you do:<br><ul><li>That use is -1 CP.</li><li>That use does <u>not</u> prevent any uses of that <b>stratagem</b> on other units this phase.</li></ul>"
+    }
+   ],
+   "composition": [
+    "3 Venatari models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "3 models (1st-2nd unit)",
+     "cost": "270",
+     "variant": "3 models",
+     "tier_min": 1,
+     "tier_max": 2,
+     "models": 3
+    },
+    {
+     "description": "3 models (3rd+ unit)",
+     "cost": "300",
+     "variant": "3 models",
+     "tier_min": 3,
+     "tier_max": null,
+     "models": 3
+    }
+   ],
+   "keywords": [
+    "Explosives",
+    "Infantry",
+    "Imperium",
+    "Jump Pack",
+    "Fly"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": true,
+   "model_min": 3,
+   "model_max": 3,
+   "countable": false,
+   "stock_weapons": [
+    "Verutum Lance"
+   ],
+   "weapon_options": [],
    "chapter": "",
    "requires_detachment": ""
   },
@@ -5340,6 +6793,124 @@
    "requires_detachment": ""
   },
   {
+   "id": "000004258",
+   "name": "Vigilator Squad",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Executioner Greatblade.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Vigilators",
+     "M": "7\"",
+     "T": "3",
+     "Sv": "3+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "1",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Executioner Greatblade",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "3",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "description": "Anti-Psyker 5+, DEVASTATING WOUNDS: PSYKER"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Daughters of the Abyss",
+     "type": "Faction",
+     "parameter": "",
+     "description": "<ul><li>Friendly Anathema Psykana units with this ability have <b>Feel No Pain 3+</b> against <b>psychic attacks</b>.</li><li>Friendly <span class=\"kwb\">ANATHEMA</span> <span class=\"kwb\">PSYKANA</span> units with this ability have the following ability:</li></ul><div class=\"blueAbility\"><b>Psychic Null (Aura):</b> Friendly Adeptus Custodes units within 6\" of this unit have <b>Feel No Pain 5+</b> against <b>psychic attacks</b>.</div><br>"
+    },
+    {
+     "name": "Deft Parry",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "Melee attacks that target this unit have -1 to hit rolls."
+    }
+   ],
+   "composition": [
+    "4-10 Vigilator models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "4 models",
+     "cost": "50",
+     "variant": "4 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 4
+    },
+    {
+     "description": "5 models",
+     "cost": "55",
+     "variant": "5 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 5
+    },
+    {
+     "description": "9 models",
+     "cost": "90",
+     "variant": "9 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 9
+    },
+    {
+     "description": "10 models",
+     "cost": "100",
+     "variant": "10 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 10
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Imperium"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes",
+    "Anathema Psykana"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 4,
+   "model_max": 10,
+   "countable": true,
+   "stock_weapons": [
+    "Executioner Greatblade"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
    "id": "000002522",
    "name": "Vigilators",
    "role": "Other",
@@ -5454,6 +7025,142 @@
    "countable": true,
    "stock_weapons": [
     "Executioner greatblade"
+   ],
+   "weapon_options": [],
+   "chapter": "",
+   "requires_detachment": ""
+  },
+  {
+   "id": "000004256",
+   "name": "Witchseeker Squad",
+   "role": "Infantry",
+   "legend": "",
+   "loadout": "<b>Every model is equipped with:</b> 1 Flamer; 1 Gun Stock.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "Witchseekers",
+     "M": "7\"",
+     "T": "3",
+     "Sv": "3+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "1",
+     "Ld": "6+",
+     "OC": "1",
+     "base_size": "32mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Flamer",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "description": "Anti-Psyker 4+, ASSAULT, BLAST 1, Torrent"
+    },
+    {
+     "name": "Gun Stock",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "3",
+     "AP": "0",
+     "D": "1",
+     "description": ""
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Scouts",
+     "type": "Core",
+     "parameter": "7\"",
+     "description": "Some units have ‘Scouts x\"’ listed in their abilities. If every model in a unit has this ability, then at the start of the first battle round, before the first turn begins, it can make a Normal move of up to x\", with the exception that, while making that move, the distance moved by each model in that unit can be greater than that model's Move characteristic, as long as it is not greater than x\".<br><br><span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> models can make use of any Scouts x\" ability listed in their abilities, or a Scouts x\" ability that a unit that starts the battle embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model has (provided only models with this ability are embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model), regardless of how that embarked unit gained this ability (e.g. listed in their abilities, conferred by an Enhancement or by an <span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">attached</span></span> <span class=\"kwb\">CHARACTER</span>, etc.).<br><br>A unit that moves using this ability must end that move more than 9\" horizontally away from all enemy models. If both players have units that can do this, the player who is taking the first turn moves their units first.<br><br><div class=\"redExample\"><b>Example:</b> A unit has the Scouts 6\" ability. At the start of the first battle round, the controlling player can make a Normal move with that unit of up to 6\".</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Scouts x\":</b> Unit can make a Normal move of up to x\" before the first turn begins.</li><li>If embarked in a <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span>, that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> can make this move instead.</li><li>Must end this move more than 9\" horizontally away from all enemy models.</li></ul></div>"
+    },
+    {
+     "name": "Daughters of the Abyss",
+     "type": "Faction",
+     "parameter": "",
+     "description": "<ul><li>Friendly Anathema Psykana units with this ability have <b>Feel No Pain 3+</b> against <b>psychic attacks</b>.</li><li>Friendly <span class=\"kwb\">ANATHEMA</span> <span class=\"kwb\">PSYKANA</span> units with this ability have the following ability:</li></ul><div class=\"blueAbility\"><b>Psychic Null (Aura):</b> Friendly Adeptus Custodes units within 6\" of this unit have <b>Feel No Pain 5+</b> against <b>psychic attacks</b>.</div><br>"
+    },
+    {
+     "name": "Sanctified Flames",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "In your Shooting phase, when this unit has shot, you can select one enemy unit hit by those attacks. That enemy unit makes a battle-shock roll, with -1 to that <b>battle-shock roll</b> if that enemy unit is a <span class=\"kwb\">PSYKER</span> unit."
+    }
+   ],
+   "composition": [
+    "4-10 Witchseeker models"
+   ],
+   "options": [],
+   "points": [
+    {
+     "description": "4 models",
+     "cost": "55",
+     "variant": "4 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 4
+    },
+    {
+     "description": "5 models",
+     "cost": "60",
+     "variant": "5 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 5
+    },
+    {
+     "description": "9 models",
+     "cost": "100",
+     "variant": "9 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 9
+    },
+    {
+     "description": "10 models",
+     "cost": "110",
+     "variant": "10 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 10
+    }
+   ],
+   "keywords": [
+    "Infantry",
+    "Imperium"
+   ],
+   "faction_keywords": [
+    "Adeptus Custodes",
+    "Anathema Psykana"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": false,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 4,
+   "model_max": 10,
+   "countable": true,
+   "stock_weapons": [
+    "Flamer",
+    "Gun Stock"
    ],
    "weapon_options": [],
    "chapter": "",

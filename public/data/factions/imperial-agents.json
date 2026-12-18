@@ -11,6 +11,7 @@
    {
     "date": "2026-12-09",
     "items": [
+     "**Aquila Kill Team**: nuovo datasheet, 5 models = 110pts, 10 models = 210pts.",
      "**Callidus Assassin** (1 model): 100 → 90 pts.",
      "**Culexus Assassin** (1 model): 85 → 75 pts.",
      "**Eversor Assassin** (1 model): 100 → 90 pts.",
@@ -64,8 +65,395 @@
   ]
  },
  "last_update": "2026-06-13 12:02:41",
- "unit_count": 45,
+ "unit_count": 46,
  "datasheets": [
+  {
+   "id": "000004174",
+   "name": "Aquila Kill Team",
+   "role": "Battleline",
+   "legend": "Aquila Kill Teams are equipped to handle varied or unknown horrors with a measured and strategically versatile response. ",
+   "loadout": "<b>The Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol is equipped with:</b> 1 Special-issue Bolt Pistol; 1 Xenophase Blade.<br><br><b>The Kill Team Sergeant is equipped with:</b> 1 Plasma Pistol; 1 Power Weapon.<br><br><b>Every Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists is equipped with:</b> 1 Deathwatch Marksman Bolt Carbine; 1 Knives and Fists; 1 Special-issue Bolt Pistol.<br><br><b>Every Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol is equipped with:</b> 1 Bolt Pistol; 1 Heavy Thunder Hammer.<br><br><b>Every Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists is equipped with:</b> 1 Bolt Pistol; 1 Knives and Fists; 1 Stalker Bolt Rifle.<br><br><b>Every Gravis Veteran is equipped with:</b> 1 Bolt Pistol; 1 Infernus Heavy Bolter; 1 Knives and Fists.",
+   "transport": "",
+   "damaged": {
+    "w": "",
+    "description": ""
+   },
+   "stats": [
+    {
+     "name": "KILL TEAM SERGEANT, DEATHWATCH VETERAN",
+     "M": "6\"",
+     "T": "4",
+     "Sv": "3+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "2",
+     "Ld": "6+",
+     "OC": "2",
+     "base_size": "32mm"
+    },
+    {
+     "name": "GRAVIS VETERAN",
+     "M": "5\"",
+     "T": "6",
+     "Sv": "3+",
+     "inv_sv": "-",
+     "inv_sv_descr": "",
+     "W": "3",
+     "Ld": "6+",
+     "OC": "2",
+     "base_size": "40mm"
+    }
+   ],
+   "weapons": [
+    {
+     "name": "Bolt Pistol",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "close-quarters"
+    },
+    {
+     "name": "Stalker Bolt Rifle",
+     "type": "Ranged",
+     "range": "30",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "description": "heavy, lethal hits, precision"
+    },
+    {
+     "name": "Special-issue Bolt Pistol",
+     "type": "Ranged",
+     "range": "18",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "close-quarters, precision, lethal hits"
+    },
+    {
+     "name": "Infernus Heavy Bolter – bolt",
+     "type": "Ranged",
+     "range": "36",
+     "A": "3",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "2",
+     "description": "HEAVY, RAPID FIRE 2, SUSTAINED HITS 1"
+    },
+    {
+     "name": "Infernus Heavy Bolter – infernus",
+     "type": "Ranged",
+     "range": "12",
+     "A": "3",
+     "BS_WS": "-",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "BLAST 1, TORRENT"
+    },
+    {
+     "name": "Deathwatch Marksman Bolt Carbine",
+     "type": "Ranged",
+     "range": "24",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-1",
+     "D": "1",
+     "description": "heavy, lethal hits"
+    },
+    {
+     "name": "Plasma Incinerator – standard",
+     "type": "Ranged",
+     "range": "24",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "description": "assault, rapid fire 1"
+    },
+    {
+     "name": "Plasma Incinerator – supercharge",
+     "type": "Ranged",
+     "range": "24",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "description": "assault, hazardous, rapid fire 1"
+    },
+    {
+     "name": "Frag Cannon",
+     "type": "Ranged",
+     "range": "18",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "2",
+     "description": "blast, heavy, lethal hits, rapid fire 1"
+    },
+    {
+     "name": "Astartes Grenade Launcher – frag",
+     "type": "Ranged",
+     "range": "24",
+     "A": "4",
+     "BS_WS": "3",
+     "S": "4",
+     "AP": "-1",
+     "D": "1",
+     "description": "blast 1"
+    },
+    {
+     "name": "Astartes Grenade Launcher – krak",
+     "type": "Ranged",
+     "range": "24",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "description": "rapid fire 1"
+    },
+    {
+     "name": "Hellstorm Bolt Rifle",
+     "type": "Ranged",
+     "range": "30",
+     "A": "2",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "2",
+     "description": "assault, heavy, lethal hits"
+    },
+    {
+     "name": "Plasma pistol – standard",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "7",
+     "AP": "-2",
+     "D": "1",
+     "description": "CLOSE-QUARTERS"
+    },
+    {
+     "name": "Plasma pistol – supercharge",
+     "type": "Ranged",
+     "range": "12",
+     "A": "1",
+     "BS_WS": "3",
+     "S": "8",
+     "AP": "-3",
+     "D": "2",
+     "description": "CLOSE-QUARTERS, HAZARDOUS"
+    },
+    {
+     "name": "Power Weapon",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "4",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "description": "sustained hits 1"
+    },
+    {
+     "name": "Knives and Fists",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "3",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "0",
+     "D": "1",
+     "description": ""
+    },
+    {
+     "name": "Xenophase Blade",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "4",
+     "BS_WS": "3",
+     "S": "5",
+     "AP": "-2",
+     "D": "1",
+     "description": "devastating wounds"
+    },
+    {
+     "name": "Heavy Thunder Hammer",
+     "type": "Melee",
+     "range": "Melee",
+     "A": "3",
+     "BS_WS": "4",
+     "S": "10",
+     "AP": "-2",
+     "D": "3",
+     "description": "devastating wounds"
+    }
+   ],
+   "abilities": [
+    {
+     "name": "Death to the Alien",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "This unit’s attacks can:<br><ul><li>Re-roll hit rolls of 1.</li><li><u>Or:</u> If the target of those attacks does not have <span class=\"kwb\">IMPERIUM/CHAOS</span>, re-roll <b>hit rolls</b>.</li></ul>"
+    },
+    {
+     "name": "Kill Team",
+     "type": "Datasheet",
+     "parameter": "",
+     "description": "Each time an attack targets this unit, if it contains models with different <b>T</b> characteristics, until the attacking models has finished making it’s attacks, use the <b>T</b> characteristic of the majority of the models in the unit when determining what roll is required for that attack to successfully wound. If two or more <b>T</b> characteristics are tied for majority, use the highest value.<br><br>For the purpose of determining which models in this unit can embark within a Transport, Gravis Veteran models take up the space of 2 models, but can otherwise embark within any Transport their unit can embark within, even though similar models in other units have the Gravis keyword."
+    },
+    {
+     "name": "Astartes Shield",
+     "type": "Wargear",
+     "parameter": "",
+     "description": "This model has a 4+ InSv."
+    },
+    {
+     "name": "ATTACHED UNIT",
+     "type": "Fortification (левая колонка)",
+     "parameter": "",
+     "description": "If a Character unit from your army can be attached to a Deathwatch Kill Team unit, it can be attached to this unit instead."
+    }
+   ],
+   "composition": [
+    "1 Deathwatch Veteran with Xenophase Blade and Special-issue Bolt Pistol model",
+    "1 Kill Team Sergeant model",
+    "1-2 Deathwatch Veteran with Deathwatch Marksman Bolt Carbine, Special-issue Bolt Pistol and Knives and Fists models",
+    "1-2 Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol models",
+    "1-2 Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists models",
+    "1-2 Gravis Veteran models"
+   ],
+   "options": [
+    "For every 5 models in this unit, 1 Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists model can have their Stalker Bolt Rifle replaced with 1 Plasma Incinerator.",
+    "For every 5 models in this unit, 1 Gravis Veteran model can have their Infernus Heavy Bolter replaced with one of the following: 1 Frag Cannon, 1 Hellstorm Bolt Rifle and 1 Grenade Launcher",
+    "For every 5 models in this unit, 1 Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol model can have their Heavy Thunder Hammer replaced with 1 Power Weapon and 1 Storm Shield."
+   ],
+   "points": [
+    {
+     "description": "5 models",
+     "cost": "110",
+     "variant": "5 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 5
+    },
+    {
+     "description": "10 models",
+     "cost": "210",
+     "variant": "10 models",
+     "tier_min": null,
+     "tier_max": null,
+     "models": 10
+    }
+   ],
+   "keywords": [
+    "Gravis",
+    "Tacticus",
+    "Battleline",
+    "Explosives",
+    "Imperium",
+    "Kill Team",
+    "Infantry",
+    "Ordo Xenos",
+    "Retinue"
+   ],
+   "faction_keywords": [
+    "Agents of the Imperium"
+   ],
+   "can_lead": [],
+   "is_character": false,
+   "is_battleline": true,
+   "is_epic_hero": false,
+   "is_dedicated_transport": false,
+   "is_leader": false,
+   "can_lead_entries": [],
+   "attach_type": "",
+   "is_legends": false,
+   "has_order_tiers": false,
+   "model_min": 5,
+   "model_max": 10,
+   "countable": true,
+   "stock_weapons": [
+    "Bolt Pistol",
+    "Deathwatch Marksman Bolt Carbine",
+    "Heavy Thunder Hammer",
+    "Infernus Heavy Bolter – bolt",
+    "Infernus Heavy Bolter – infernus",
+    "Knives and Fists",
+    "Plasma pistol – standard",
+    "Plasma pistol – supercharge",
+    "Power Weapon",
+    "Special-issue Bolt Pistol",
+    "Stalker Bolt Rifle",
+    "Xenophase Blade"
+   ],
+   "weapon_options": [
+    {
+     "text": "For every 5 models in this unit, 1 Deathwatch Veteran with Stalker Bolt Rifle, Bolt Pistol and Knives and Fists model can have their Stalker Bolt Rifle replaced with 1 Plasma Incinerator.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "per_n",
+      "n": 5
+     },
+     "base": "stalker bolt rifle",
+     "model": "",
+     "grants": [
+      "Bolt Pistol",
+      "Plasma Incinerator – standard",
+      "Plasma Incinerator – supercharge",
+      "Knives and Fists"
+     ]
+    },
+    {
+     "text": "For every 5 models in this unit, 1 Gravis Veteran model can have their Infernus Heavy Bolter replaced with one of the following: 1 Frag Cannon, 1 Hellstorm Bolt Rifle and 1 Grenade Launcher",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "per_n",
+      "n": 5
+     },
+     "base": "Infernus Heavy Bolter",
+     "model": "",
+     "grants": [
+      "Frag Cannon",
+      "Hellstorm Bolt Rifle"
+     ]
+    },
+    {
+     "text": "For every 5 models in this unit, 1 Deathwatch Veteran with Heavy Thunder Hammer and Bolt Pistol model can have their Heavy Thunder Hammer replaced with 1 Power Weapon and 1 Storm Shield.",
+     "cost": 0,
+     "type": "wargear",
+     "limit": {
+      "kind": "per_n",
+      "n": 5
+     },
+     "base": "heavy thunder hammer",
+     "model": "",
+     "grants": [
+      "Bolt Pistol",
+      "Power Weapon"
+     ]
+    }
+   ],
+   "chapter": "",
+   "requires_detachment": ""
+  },
   {
    "id": "000000871",
    "name": "Callidus Assassin",
@@ -4248,6 +4636,10 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
+    {
      "name": "Deathwatch Kill Team",
      "chapter": ""
     },
@@ -4527,6 +4919,10 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
+    {
      "name": "Deathwatch Kill Team",
      "chapter": ""
     },
@@ -4749,6 +5145,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Deathwatch Kill Team",
      "chapter": ""
@@ -4979,6 +5379,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Daemonhost",
      "chapter": ""
@@ -5224,6 +5628,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Deathwatch Kill Team",
      "chapter": ""
@@ -5502,6 +5910,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Deathwatch Kill Team",
      "chapter": ""
@@ -6126,6 +6538,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Deathwatch Kill Team",
      "chapter": ""
@@ -11724,6 +12140,10 @@
    "is_leader": true,
    "can_lead_entries": [
     {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
+    {
      "name": "Deathwatch Kill Team",
      "chapter": ""
     },
@@ -11883,6 +12303,10 @@
    "is_dedicated_transport": false,
    "is_leader": true,
    "can_lead_entries": [
+    {
+     "name": "Aquila Kill Team",
+     "chapter": ""
+    },
     {
      "name": "Deathwatch Kill Team",
      "chapter": ""
