@@ -8,6 +8,13 @@
   "sub_factions": [],
   "changelog": [
    {
+    "date": "2026-10-23",
+    "items": [
+     "Errata (Imperial Armour: Titan Legions): Reaver Titan, Warbringer Nemesis Titan, Warhound Titan and Warlord Titan - Keywords section.",
+     "Errata (Imperial Armour: Chaos Titan Legions): Chaos Reaver Titan, Chaos Warbringer Nemesis Titan, Chaos Warhound Titan and Chaos Warlord Titan - Keywords section."
+    ]
+   },
+   {
     "date": "2026-07-22",
     "items": [
      "Army Rules, sezione Towering Example: riscritta (in fase di schieramento, se la fazione è ADEPTUS TITANICUS si salta la selezione Detachment Rules; il Warlord può essere un modello senza keyword CHARACTER; disposizione d'esercito fissata a Take and Hold)."
@@ -15,13 +22,13 @@
    }
   ]
  },
- "last_update": "2026-06-13 12:02:41",
+ "last_update": "2026-12-19 23:15:11",
  "unit_count": 4,
  "datasheets": [
   {
    "id": "000000868",
    "name": "Reaver Titan",
-   "role": "Other",
+   "role": "Titanic",
    "legend": "Reaver Titans are vast god-machines possessed of truly devastating firepower. From the apocalypse missile launcher mounted on their carapace to their arm-mounted laser blaster, Reavers are more than capable of wiping out ground troops, their void shields and thick adamantine hulls nullifying all but the most piercing enemy strikes.",
    "loadout": "<b>This model is equipped with:</b> Reaver apocalypse launcher; Reaver gatling blaster; Reaver laser blaster; Reaver feet.",
    "transport": "",
@@ -138,7 +145,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6+6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Super-heavy Walker",
@@ -177,12 +184,13 @@
     }
    ],
    "keywords": [
-    "Reaver Titan",
     "Imperium",
+    "Frame",
     "Titanic",
-    "Vehicle",
+    "Walker",
     "Towering",
-    "Walker"
+    "Vehicle",
+    "Reaver Titan"
    ],
    "faction_keywords": [
     "Adeptus Titanicus"
@@ -320,7 +328,7 @@
   {
    "id": "000002077",
    "name": "Warbringer Nemesis Titan",
-   "role": "Other",
+   "role": "Titanic",
    "legend": "The Warbringer Nemesis Titan is an immense war engine designed to destroy enemy Titan-class targets at range. Acting as a dedicated fire support platform, the Nemesis’ reinforced frontal plating allows it to weather most return fire with ease, while its defence batteries grant it ample protection from aerial attacks.",
    "loadout": "<b>This model is equipped with:</b> 2 anvillus defence batteries; 3 ardex-defensor maulers; Nemesis quake cannon; Reaver gatling blaster; Reaver laser blaster; Nemesis feet.",
    "transport": "",
@@ -448,7 +456,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6+6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Super-heavy Walker",
@@ -488,11 +496,12 @@
     }
    ],
    "keywords": [
+    "Warbringer Nemesis Titan",
+    "Walker",
+    "Imperium",
+    "Frame",
     "Towering",
     "Titanic",
-    "Imperium",
-    "Walker",
-    "Warbringer Nemesis Titan",
     "Vehicle"
    ],
    "faction_keywords": [
@@ -630,7 +639,7 @@
   {
    "id": "000000867",
    "name": "Warhound Titan",
-   "role": "Other",
+   "role": "Titanic",
    "legend": "Warhounds are the eyes and ears of the Titan Legions, used to perform dangerous reconnaissance or raiding missions. Despite being the smallest Titan class, a single Warhound can easily turn the tide of battle when used to support ground forces, the sheer power of its weaponry and armour being more than most foes can overcome.",
    "loadout": "<b>This model is equipped with:</b> Warhound plasma blastgun; Warhound vulcan mega-bolter; Warhound feet.",
    "transport": "",
@@ -658,7 +667,7 @@
      "type": "Ranged",
      "range": "24",
      "A": "3D6",
-     "BS_WS": "N/A",
+     "BS_WS": "-",
      "S": "7",
      "AP": "-2",
      "D": "3",
@@ -725,7 +734,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "2D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Super-heavy Walker",
@@ -764,12 +773,13 @@
     }
    ],
    "keywords": [
+    "Warhound Titan",
     "Vehicle",
     "Walker",
-    "Warhound Titan",
-    "Imperium",
     "Titanic",
-    "Towering"
+    "Towering",
+    "Imperium",
+    "Frame"
    ],
    "faction_keywords": [
     "Adeptus Titanicus"
@@ -892,7 +902,7 @@
   {
    "id": "000000869",
    "name": "Warlord Titan",
-   "role": "Other",
+   "role": "Titanic",
    "legend": "Warlord Titans are gargantuan embodiments of the Omnissiah’s wrath. With the destructive power of a small void warship and the resilience of a fortress, Warlords reign supreme over almost all adversaries, dispensing doom with every thundering weapons salvo and crushing any survivors beneath their earth-shattering stride.",
    "loadout": "<b>This model is equipped with:</b> 2 apocalypse launchers; 2 ardex-defensor lascannons; 2 ardex-defensor maulers; macro gatling blaster; arioch power claw; Warlord feet.",
    "transport": "",
@@ -1064,7 +1074,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "2D6+6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Super-heavy Walker",
@@ -1104,12 +1114,13 @@
     }
    ],
    "keywords": [
-    "Warlord Titan",
-    "Titanic",
-    "Vehicle",
-    "Towering",
     "Walker",
-    "Imperium"
+    "Titanic",
+    "Warlord Titan",
+    "Frame",
+    "Imperium",
+    "Vehicle",
+    "Towering"
    ],
    "faction_keywords": [
     "Adeptus Titanicus"
@@ -1281,5 +1292,6 @@
    "requires_detachment": ""
   }
  ],
- "detachments": []
+ "detachments": [],
+ "id_aliases": {}
 }

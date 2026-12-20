@@ -26,7 +26,34 @@
      "**Fiends** (6 models): 190 → 180 pts.",
      "**Defiler**, opzione **Hades Lascannon**: 15 → 10 pts.",
      "**Possessed Blade** (enhancement, Carnival Of Excess): 25 → 35 pts.",
-     "**Warp Walker** (enhancement, Carnival Of Excess): 30 → 35 pts."
+     "**Warp Walker** (enhancement, Carnival Of Excess): 30 → 35 pts.",
+     "Errata (Codex: Emperor’s Children): EMPERORS CHILDREN Army Rules.",
+     "Errata (Codex: Emperor’s Children): EMPERORS CHILDREN - Daemon Prince of Slaanesh, Daemon Prince of Slaanesh with wings, Fulgrim, Lord Exultant, Lucius the Eternal – Faction Abilities."
+    ]
+   },
+   {
+    "date": "2026-10-23",
+    "items": [
+     "Errata (Codex: Emperor’s Children): Carnival of Excess Detachment, Empyric Suffusion Enhancement.",
+     "Errata (Codex: Emperor’s Children): Chaos Land Raider and Chaos Rhino – Keywords Section.",
+     "Errata (Codex: Emperor’s Children): Chaos Spawn, Scuttling Horrors Ability.",
+     "Errata (Codex: Emperor’s Children): Chaos Terminators, Lethal Obsession Ability.",
+     "Errata (Codex: Emperor’s Children): Coterie of the Conceited Detachment, Armour of Abhorrence Stratagem, Effect Section.",
+     "Errata (Codex: Emperor’s Children): Court of the Phoenician Detachment, Catalytic Stimulus Stratagem, Effect Section.",
+     "Errata (Codex: Emperor’s Children): Dark Apparitions Stratagem.",
+     "Errata (Codex: Emperor’s Children): Datasheets.",
+     "Errata (Codex: Emperor’s Children): Flawless Blades, Melee Weapons, Blissblade.",
+     "Errata (Codex: Emperor’s Children): Fulgrim, Keywords Section.",
+     "Errata (Codex: Emperor’s Children): Heldrake.",
+     "Errata (Codex: Emperor’s Children): Infractors, Melee Weapons, Power Sword.",
+     "Errata (Codex: Emperor’s Children): Mercurial Host Detachment, Dark Vigour Stratagem, Target Section.",
+     "Errata (Codex: Emperor’s Children): Peerless Bladesment Detachment, Faultless Opportunist Enhancement.",
+     "Errata (Codex: Emperor’s Children): Rapid Evisceration Detachment, Mechanised Murder Detachment Rule.",
+     "Errata (Codex: Emperor’s Children): Rapid Evisceration Detachment, On to the Next Stratagem,.",
+     "Errata (Codex: Emperor’s Children): Slaanesh's Chosen Detachment, Refusal to be Outdone Stratagem, Effect Section.",
+     "Errata (Codex: Emperor’s Children): Slaanesh's Chosen Detachment, Vengeful Surge Stratagem.",
+     "Errata (Codex: Emperor’s Children): Tormentors, Melee Weapons, Power Sword.",
+     "3 nuove FAQ (Codex: Emperor’s Children)."
     ]
    },
    {
@@ -92,14 +119,14 @@
    }
   ]
  },
- "last_update": "2026-06-13 12:02:41",
+ "last_update": "2026-12-19 23:15:11",
  "unit_count": 23,
  "datasheets": [
   {
    "id": "000004082",
    "name": "Chaos Land Raider",
-   "role": "Other",
-   "legend": "",
+   "role": "Transport",
+   "legend": "The Chaos Land Raiders used by the Emperor’s Children are massive armoured transports whose hulls are decorated with the vibrant iconography of Dark God and Legion. These tracked monstrosities purr and thrum with pleasure as they unleash booming volleys of destruction with their array of heavy weapons, stopping only to disgorge bands of warriors into the midst of the fighting.",
    "loadout": "<b>This model is equipped with:</b> 2 soulshatter lascannons; twin heavy bolter; armoured tracks.",
    "transport": "This model has a transport capacity of 14 Emperor’s Children Infantry models. Each Terminator and Flawless Blade model takes up the space of 2 models.",
    "damaged": {
@@ -193,7 +220,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Thrill Seekers",
@@ -205,7 +232,7 @@
      "name": "Assault Ramp",
      "type": "Datasheet",
      "parameter": "",
-     "description": "Each time a unit disembarks from this model after it has made a Normal move, that unit is still eligible to declare a charge this turn."
+     "description": "Each time a unit disembarks from this model after it has made a Normal move, that unit makes an assault disembark move (Core Rules, 18.06) for that disembarkation."
     }
    ],
    "composition": [
@@ -234,12 +261,12 @@
     }
    ],
    "keywords": [
-    "Vehicle",
     "Transport",
-    "Smoke",
-    "Chaos",
+    "Vehicle",
     "Slaanesh",
     "Land Raider",
+    "Chaos",
+    "Smoke",
     "Frame"
    ],
    "faction_keywords": [
@@ -316,7 +343,7 @@
    "id": "000004093",
    "name": "Chaos Rhino",
    "role": "Dedicated Transports",
-   "legend": "",
+   "legend": "Eager and impetuous of spirit, Emperor’s Children Chaos Rhinos roar with barely contained anticipation as they thunder into the midst of battle to unload their cargo of warriors. Their garishly adorned hulls quiver with a perverse thrill in response to each impact upon their reinforced hulls as pintle‑mounted guns unleash spiteful volleys of destruction into the ranks of the enemy.",
    "loadout": "<b>This model is equipped with:</b> combi-bolter; armoured tracks.",
    "transport": "This model has a transport capacity of 12 Emperor’s Children Infantry models (excluding TERMiNATOR and Flawless Blade models).",
    "damaged": {
@@ -388,13 +415,13 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D3",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Firing Deck",
      "type": "Core",
      "parameter": "2",
-     "description": "Some <span class=\"kwb\">TRANSPORT</span> models have ‘Firing Deck x’ listed in their abilities. Each time such a model is selected to shoot in the <a href=\"/wh40k10ed/the-rules/core-rules/#SHOOTING-PHASE\">Shooting phase</a>, you can select up to ‘x’ models <span class=\"tooltip00025\" data-tooltip-content=\"#tooltip_content00025\"><span class=\"tt kwbu\">embarked</span></span> within it whose units have not already shot this phase. Then, for each of those embarked models, you can select one ranged weapon that embarked model is equipped with (excluding weapons with the <span class=\"kwb2 bluefont\">[ONE SHOT]</span> ability). Until that <span class=\"kwb\">TRANSPORT</span> model has resolved all of its attacks, it counts as being equipped with all of the weapons you selected in this way, in addition to its other weapons. Until the end of the phase, those selected models’ units are not eligible to shoot.<br><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Firing Deck ‘x’:</b> Each time this <span class=\"kwb\">TRANSPORT</span> shoots, select one weapon (excluding weapons with the <span class=\"kwb2 bluefont\">[ONE SHOT]</span> ability) from up to ‘x’ models embarked within it whose units have not shot this phase; this <span class=\"kwb\">TRANSPORT</span> counts as being equipped with those weapons as well. Until the end of the phase, those selected models’ units are not eligible to shoot.</li></ul></div>"
+     "description": "This ability always takes the form <b>Firing Deck X</b>. In your <a href=\"/wh40k11ed/the-rules/core-rules/#Shooting-Phase\">Shooting phase</a>, each time this <a href=\"/wh40k11ed/the-rules/core-rules/#Transports\"><span class=\"kwb kwbu\">TRANSPORT</span></a> is <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">selected to shoot</a></b></b>, if one or more units are embarked within it, resolve the following sequence:<br><ol><li>Select up to <b>X</b> models embarked within this <span class=\"kwb\">TRANSPORT</span> (excluding models whose units have already been <b>selected to shoot</b> this phase).</li><li>For each selected model, select one of its ranged weapons (excluding <span class=\"kwb\"><span class=\"tooltip00002\" data-tooltip-content=\"#tooltip_content00002\"><span class=\"tt kwbu\">[ONE</span> <span class=\"tt kwbu\">SHOT]</span></span></span> weapons).</li><li>Until this <span class=\"kwb\">TRANSPORT</span> has resolved all of its attacks, it has all of those selected weapons in addition to its other weapons.</li><li>Until the end of the turn, units embarked within this <span class=\"kwb\">TRANSPORT</span> are <u>not</u> <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#2.-Shoot\">eligible to shoot</a></b></b>.</li></ol>"
     },
     {
      "name": "Thrill Seekers",
@@ -406,7 +433,7 @@
      "name": "Assault Vehicle",
      "type": "Datasheet",
      "parameter": "",
-     "description": "Units can disembark from this <span class=\"kwb\">TRANSPORT</span> after it has Advanced. Units that do so count as having made a Normal move that phase, and cannot declare a charge in the same turn, but can otherwise act normally."
+     "description": "Units can disembark from this <span class=\"kwb\">TRANSPORT</span> after it has Advanced. Units that do so make a shock disembark move (Core Rules, 18.07) for that disembarkation."
     }
    ],
    "composition": [
@@ -435,14 +462,14 @@
     }
    ],
    "keywords": [
-    "Slaanesh",
     "Chaos",
-    "Smoke",
-    "Transport",
-    "Vehicle",
-    "Dedicated Transport",
+    "Slaanesh",
     "Rhino",
-    "Frame"
+    "Vehicle",
+    "Transport",
+    "Dedicated Transport",
+    "Frame",
+    "Smoke"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -517,8 +544,8 @@
   {
    "id": "000004090",
    "name": "Chaos Spawn",
-   "role": "Other",
-   "legend": "",
+   "role": "Beast",
+   "legend": "For those amongst the Emperor’s Children who fall short of perfection, spawndom awaits. Chaos Spawn of Slaanesh hurl themselves into battle with reckless abandon, quivering with delight as they tear their opponents apart with mutant claws and sinuous tentacles.",
    "loadout": "<b>Every model is equipped with:</b> hideous mutations.",
    "transport": "",
    "damaged": {
@@ -557,7 +584,7 @@
      "name": "Feel No Pain",
      "type": "Core",
      "parameter": "5+",
-     "description": "Some models have ‘Feel No Pain x+’ listed in their abilities. Each time a model with this ability suffers damage and so would lose a wound (including wounds lost due to <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span>), roll one D6: if the result is greater than or equal to the number denoted by ‘x’, that wound is ignored and is not lost. If a model has more than one Feel No Pain ability, you can only use one of those abilities each time that model suffers damage and so would lose a wound.<br><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Feel No Pain x+:</b> Each time this model would lose a wound, roll one D6: if the result equals or exceeds ‘x’, that wound is not lost.</li></ul></div>"
+     "description": "This ability always takes the form <b>Feel No Pain X+</b>. Each time a model with this ability would lose a wound, roll one D6: on an <b>X+</b>, that wound is not lost."
     },
     {
      "name": "Thrill Seekers",
@@ -588,9 +615,9 @@
    ],
    "keywords": [
     "Beast",
-    "Chaos Spawn",
+    "Chaos",
     "Slaanesh",
-    "Chaos"
+    "Chaos Spawn"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -618,8 +645,8 @@
   {
    "id": "000004081",
    "name": "Chaos Terminators",
-   "role": "Other",
-   "legend": "",
+   "role": "Infantry",
+   "legend": "Clad in baroque, embossed and gilt Terminator armour, these mighty champions are confident in their superiority, displaying masterful bladework and peerless marksmanship honed by millennia of pitiless slaughter. Their heavy weapons and devastating firepower can spell doom for enemy elite units and war machines alike.",
    "loadout": "<b>Every model is equipped with:</b> combi-bolter; accursed weapon.",
    "transport": "",
    "damaged": {
@@ -668,7 +695,7 @@
      "type": "Ranged",
      "range": "12",
      "A": "D6",
-     "BS_WS": "N/A",
+     "BS_WS": "-",
      "S": "5",
      "AP": "-1",
      "D": "1",
@@ -735,7 +762,7 @@
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Thrill Seekers",
@@ -747,7 +774,7 @@
      "name": "Lethal Obsession",
      "type": "Datasheet",
      "parameter": "",
-     "description": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit declares a charge: this unit can re-roll that charge roll; this unit must end that charge move engaged with that enemy unit."
+     "description": "In your Shooting phase, after this unit has shot, you can use this ability. If you do, select one enemy unit hit by those ranged attacks. Until the end of the turn, when this unit declares a charge:<br><ul><li>This unit can re-roll that charge roll.</li><li>This unit must end that charge move engaged with that enemy unit.</li></ul>"
     }
    ],
    "composition": [
@@ -891,8 +918,8 @@
   {
    "id": "000004086",
    "name": "Daemon Prince of Slaanesh",
-   "role": "Characters",
-   "legend": "",
+   "role": "Monster Character",
+   "legend": "Possessed of an arrogance borne of infernal power and physical perfection, Daemon Princes of Slaanesh pride themselves upon their martial prowess. Skilled warriors armed with a variety of hellforged weapons, they seek to test themselves against the greatest champions, mortal or otherwise, leaving a tapestry of broken corpses and crimson gore in their wake.",
    "loadout": "<b>This model is equipped with:</b> infernal cannon; hellforged weapons.",
    "transport": "",
    "damaged": {
@@ -953,7 +980,13 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D3",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
+    },
+    {
+     "name": "Strategic Commander",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1 CP."
     },
     {
      "name": "Thrill Seekers",
@@ -1004,11 +1037,11 @@
    ],
    "keywords": [
     "Daemon Prince",
-    "Slaanesh",
-    "Daemon",
-    "Chaos",
+    "Monster",
     "Character",
-    "Monster"
+    "Chaos",
+    "Daemon",
+    "Slaanesh"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -1038,8 +1071,8 @@
   {
    "id": "000004087",
    "name": "Daemon Prince of Slaanesh with Wings",
-   "role": "Characters",
-   "legend": "",
+   "role": "Monster Character",
+   "legend": "Only the most debased, conceited and skilled warriors of the Emperor’s Children achieve daemonhood. Of these, a scant few are blessed with winged daemonic forms that enhance their already potent destructive power and open them to sensation beyond the ken of mortal minds. Thus do they eagerly seek battle, longing to inflict and experience the most exquisite of agonies.",
    "loadout": "<b>This model is equipped with:</b> infernal cannon; hellforged weapons.",
    "transport": "",
    "damaged": {
@@ -1100,13 +1133,19 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D3",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
+    },
+    {
+     "name": "Strategic Commander",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1 CP."
     },
     {
      "name": "Thrill Seekers",
@@ -1150,13 +1189,13 @@
     }
    ],
    "keywords": [
-    "Daemon Prince with Wings",
-    "Slaanesh",
-    "Chaos",
-    "Character",
-    "Fly",
     "Monster",
-    "Daemon"
+    "Fly",
+    "Character",
+    "Chaos",
+    "Daemon",
+    "Slaanesh",
+    "Daemon Prince with Wings"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -1226,13 +1265,13 @@
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Fights First",
      "type": "Core",
      "parameter": "",
-     "description": "Units with this ability that are eligible to fight do so in the <a href=\"/wh40k10ed/the-rules/core-rules/#1.-Fights-First\">Fights First</a> step, provided every model in the unit has this ability."
+     "description": "While every model in a unit has this ability, that unit is a <b>Fights First</b> unit.<br><br>See the Resolve Fights First Combats step in the Fight phase (<span class=\"kwn\"><a href=\"/wh40k11ed/the-rules/core-rules/#3.-Fight-Step\">12.04</a></span>)."
     },
     {
      "name": "Pact of Excess",
@@ -1278,13 +1317,13 @@
     }
    ],
    "keywords": [
+    "Infantry",
     "Slaanesh",
     "Daemonettes",
-    "Daemon",
-    "Battleline",
-    "Chaos",
     "Summoned",
-    "Infantry"
+    "Daemon",
+    "Chaos",
+    "Battleline"
    ],
    "faction_keywords": [
     "Legions of Excess"
@@ -1337,7 +1376,7 @@
   {
    "id": "000004208",
    "name": "Defiler",
-   "role": "Other",
+   "role": "Walker",
    "legend": "Monstrous bio-mechanical Daemon Engines, Defilers are possessed of an insuppressible thirst for souls and lust for lurid slaughter. They are relentless in their pursuit of gratification, obliterating targets in tempests of gunfire and wading into enemy formations to rip warriors to shreds with their clanking claws.",
    "loadout": "<b>This model is equipped with:</b> 1 Hades battle cannon; 2 excruciator cannons; 1 heavy missile launcher; 1 heavy baleflamer; 1 shearing claws",
    "transport": "",
@@ -1409,7 +1448,7 @@
      "type": "Ranged",
      "range": "12",
      "A": "D6+3",
-     "BS_WS": "N/A",
+     "BS_WS": "-",
      "S": "7",
      "AP": "-2",
      "D": "2",
@@ -1498,7 +1537,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Thrill Seekers",
@@ -1547,12 +1586,12 @@
     }
    ],
    "keywords": [
-    "Defiler",
+    "Vehicle",
+    "Walker",
     "Daemon",
     "Slaanesh",
     "Chaos",
-    "Walker",
-    "Vehicle"
+    "Defiler"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -1705,7 +1744,7 @@
   {
    "id": "000004096",
    "name": "Fiends",
-   "role": "Other",
+   "role": "Beast",
    "legend": "Few daemonic entities approach the sheer disturbing horror of the Fiends of Slaanesh. Malicious hunting beasts that croon their delight across the battlefield, these ghastly abominations are wreathed in a soporific musk that leaves their prey witless and helpless before their flashing talons and stabbing tails.",
    "loadout": "<b>Every model is equipped with:</b> barbed tail and dissecting claws.",
    "transport": "",
@@ -1745,7 +1784,7 @@
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Pact of Excess",
@@ -1784,12 +1823,12 @@
     }
    ],
    "keywords": [
+    "Daemon",
     "Slaanesh",
     "Fiends",
-    "Beast",
-    "Chaos",
     "Summoned",
-    "Daemon"
+    "Chaos",
+    "Beast"
    ],
    "faction_keywords": [
     "Legions of Excess"
@@ -1817,8 +1856,8 @@
   {
    "id": "000004089",
    "name": "Flawless Blades",
-   "role": "Other",
-   "legend": "",
+   "role": "Infantry",
+   "legend": "These cruel and arrogant warriors are consumed by pride in their own skill at arms. Granted power by daemonic patrons, the Flawless Blades strive to entertain their malefic masters with superlative swordplay and by inflicting vile and visceral death upon their foes.",
    "loadout": "<b>Every model is equipped with:</b> bolt pistol; blissblade.",
    "transport": "",
    "damaged": {
@@ -1933,8 +1972,8 @@
   {
    "id": "000004077",
    "name": "Fulgrim",
-   "role": "Characters",
-   "legend": "",
+   "role": "Monster Epic Hero",
+   "legend": "Fulgrim embodies the depravity and corruption of his once‑noble Legion. His sinuous serpentine form towers over the battlefield and moves with quicksilver speed, lashing whip and thrashing tail scattering those beguiled by the grotesque magnificence of his daemonic form. Any who possess the wherewithal to resist the Daemon Primarch’s stupefying aura are cut down with casual ease.",
    "loadout": "<b>This model is equipped with:</b> malefic lash; daemonic blades; serpentine tail.",
    "transport": "",
    "damaged": {
@@ -2006,13 +2045,19 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
+    },
+    {
+     "name": "Strategic Commander",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1 CP."
     },
     {
      "name": "Thrill Seekers",
@@ -2031,12 +2076,6 @@
      "type": "Datasheet",
      "parameter": "",
      "description": "At the start of your opponent’s Command phase, select one of the abilities in the Daemon Primarch of Slaanesh section. Until the start of your opponent’s next Command phase, this model has that ability."
-    },
-    {
-     "name": "Serpentine",
-     "type": "Datasheet",
-     "parameter": "",
-     "description": "Each time this model makes a Normal, Advance or Fall Back move, it can move over sections of terrain features that are 4\" or less in height."
     },
     {
      "name": "Beguiling Form",
@@ -2078,15 +2117,16 @@
     }
    ],
    "keywords": [
-    "Monster",
-    "Character",
     "Fly",
-    "Daemon",
-    "Chaos",
-    "Slaanesh",
+    "Mobile",
+    "Monster",
+    "Fulgrim",
     "Primarch",
+    "Slaanesh",
+    "Chaos",
+    "Daemon",
     "Epic Hero",
-    "Fulgrim"
+    "Character"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -2117,8 +2157,8 @@
   {
    "id": "000004092",
    "name": "Heldrake",
-   "role": "Other",
-   "legend": "",
+   "role": "Vehicle",
+   "legend": "The dragon-like Daemon Engines known as Heldrakes soar above the battlefield, engaging in furious duels with enemy aircraft. They pick their foes apart with obsessive precision and malicious glee. Should the sky be cleared of victims, Heldrakes immediately direct their ire towards those on the ground, descending at breakneck speed to slaughter the enemy with weapon and claw.",
    "loadout": "<b>This model is equipped with:</b> Hades autocannon; Heldrake claws.",
    "transport": "",
    "damaged": {
@@ -2135,7 +2175,7 @@
      "inv_sv_descr": "",
      "W": "14",
      "Ld": "7+",
-     "OC": "-",
+     "OC": "0",
      "base_size": "120 x 92mm flying base"
     }
    ],
@@ -2145,7 +2185,7 @@
      "type": "Ranged",
      "range": "12",
      "A": "D6+3",
-     "BS_WS": "N/A",
+     "BS_WS": "-",
      "S": "6",
      "AP": "-1",
      "D": "2",
@@ -2179,13 +2219,13 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D3",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Hover",
      "type": "Core",
      "parameter": "",
-     "description": "Some <a href=\"/wh40k10ed/the-rules/core-rules/#Aircraft\"><span class=\"kwb\">AIRCRAFT</span></a> models have ‘Hover’ listed in their abilities. When you are instructed to <a href=\"/wh40k10ed/the-rules/core-rules/#Declare-Battle-Formations\">Declare Battle Formations</a>, before doing anything else, you must first declare which models from your army with this ability will be in Hover mode.<br><br>If a model is in Hover mode, then until the end of the battle, its Move characteristic is changed to 20\", it loses the <span class=\"kwb\">AIRCRAFT</span> keyword and it loses all associated rules for being an <span class=\"kwb\">AIRCRAFT</span> model. Models in Hover mode do not start the battle in <a href=\"/wh40k10ed/the-rules/core-rules/#2.-Reinforcements\">Reserves</a>, but you can choose to place them into <a href=\"/wh40k10ed/the-rules/core-rules/#Strategic-Reserves\">Strategic Reserves</a> following the normal rules if you wish."
+     "description": "Each time this unit <b>takes to the skies</b> (<span class=\"kwn\"><a href=\"/wh40k11ed/the-rules/core-rules/#Flying-Models\">21.03</a></span>), do not subtract 2\" from the <b>maximum distance</b>."
     },
     {
      "name": "Thrill Seekers",
@@ -2217,12 +2257,12 @@
     }
    ],
    "keywords": [
-    "Chaos",
     "Fly",
-    "Vehicle",
+    "Chaos",
+    "Daemon",
     "Slaanesh",
     "Heldrake",
-    "Daemon"
+    "Vehicle"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -2267,7 +2307,7 @@
    "id": "000004080",
    "name": "Infractors",
    "role": "Battleline",
-   "legend": "",
+   "legend": "Consumed by an obsessive desire to experience sensation in all its forms, Infractors hurl themselves upon the foe with ecstatic glee. Their veins thick with an esoteric cocktail of combat stimms, they are formidable and relentlessly cruel combatants.",
    "loadout": "<b>The Obsessionist is equipped with:</b> bolt pistol; power sword.<br><br><b>Every Infractor is equipped with:</b> bolt pistol; duelling sabre.",
    "transport": "",
    "damaged": {
@@ -2361,7 +2401,7 @@
      "name": "Scouts",
      "type": "Core",
      "parameter": "6\"",
-     "description": "Some units have ‘Scouts x\"’ listed in their abilities. If every model in a unit has this ability, then at the start of the first battle round, before the first turn begins, it can make a Normal move of up to x\", with the exception that, while making that move, the distance moved by each model in that unit can be greater than that model's Move characteristic, as long as it is not greater than x\".<br><br><span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> models can make use of any Scouts x\" ability listed in their abilities, or a Scouts x\" ability that a unit that starts the battle embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model has (provided only models with this ability are embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model), regardless of how that embarked unit gained this ability (e.g. listed in their abilities, conferred by an Enhancement or by an <span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">attached</span></span> <span class=\"kwb\">CHARACTER</span>, etc.).<br><br>A unit that moves using this ability must end that move more than 9\" horizontally away from all enemy models. If both players have units that can do this, the player who is taking the first turn moves their units first.<br><br><div class=\"redExample\"><b>Example:</b> A unit has the Scouts 6\" ability. At the start of the first battle round, the controlling player can make a Normal move with that unit of up to 6\".</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Scouts x\":</b> Unit can make a Normal move of up to x\" before the first turn begins.</li><li>If embarked in a <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span>, that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> can make this move instead.</li><li>Must end this move more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "<div class=\"abWrap BreakInsideAvoid\"><div class=\"abNameWrap\"><div class=\"abName\">SCOUTS<span class=\"h_number\">24.31</span></div><div class=\"abIcon\"></div></div><p class=\"ShowFluff abLegend\">Scouts form the vanguard of many armies. Unnoticed by the enemy, they range ahead of the main force.</p>This ability always takes the form <b>Scouts X\"</b>. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do <u>one</u> of the following:<br><ul><li>If that unit is in <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Strategic-Reserves\">strategic reserves</a></b></b>, you can set up that unit anywhere that is wholly within your deployment zone.</li><li>If that unit is wholly within your deployment zone, it can make a <b>scout move</b> (see below).</li><li>If that unit is embarked within a <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> that is wholly within your deployment zone, and if every model embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> has the <b>Scouts</b> ability, that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> can make a <b>scout move</b>.</li></ul><br><a id=\"SCOUT-MOVE\" name=\"SCOUT-MOVE\"></a><div class=\" BreakInsideAvoid\">"
     },
     {
      "name": "Thrill Seekers",
@@ -2410,12 +2450,12 @@
     }
    ],
    "keywords": [
-    "Infractors",
     "Infantry",
     "Battleline",
     "Grenades",
     "Chaos",
-    "Slaanesh"
+    "Slaanesh",
+    "Infractors"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -2487,7 +2527,7 @@
   {
    "id": "000004097",
    "name": "Keeper of Secrets",
-   "role": "Characters",
+   "role": "Monster Character",
    "legend": "Darkly intelligent, horribly beguiling and deadly in battle, the Keepers of Secrets are the greatest champions of Slaaneshi daemon legions. Wielding unclean yet beautiful weapons and unleashing the sorcerous powers of obsession and torment, these daemons cut an elegantly hideous swathe across the battlefield.",
    "loadout": "<b>This model is equipped with:</b> Phantasmagoria; snapping claws; witstealer sword.",
    "transport": "",
@@ -2582,13 +2622,13 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Pact of Excess",
@@ -2640,14 +2680,14 @@
     }
    ],
    "keywords": [
-    "Daemon",
-    "Character",
-    "Keeper of Secrets",
-    "Slaanesh",
     "Psyker",
     "Chaos",
+    "Daemon",
     "Summoned",
-    "Monster"
+    "Slaanesh",
+    "Keeper of Secrets",
+    "Monster",
+    "Character"
    ],
    "faction_keywords": [
     "Legions of Excess"
@@ -2722,8 +2762,8 @@
   {
    "id": "000004078",
    "name": "Lord Exultant",
-   "role": "Characters",
-   "legend": "",
+   "role": "Infantry Character",
+   "legend": "Lords Exultant embody the Emperor’s Children’s obsessive desire to experience new and terrible sensations. Their enhanced forms possess all manner of sensory enhancements, allowing them to experience the thrill of battle on a level that would drive lesser mortals to insanity. With lash and pistol, they lead from the front, slaughtering their foes in exquisitely lurid fashion.",
    "loadout": "<b>This model is equipped with:</b> bolt pistol; plasma pistol; Phoenix power spear; close combat weapon.",
    "transport": "",
    "damaged": {
@@ -2850,7 +2890,13 @@
      "name": "Leader",
      "type": "Core",
      "parameter": "",
-     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
+    },
+    {
+     "name": "Strategic Commander",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1 CP."
     },
     {
      "name": "Thrill Seekers",
@@ -2903,12 +2949,12 @@
     }
    ],
    "keywords": [
-    "Character",
-    "Slaanesh",
-    "Lord Exultant",
     "Infantry",
+    "Character",
+    "Grenades",
     "Chaos",
-    "Grenades"
+    "Slaanesh",
+    "Lord Exultant"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -3013,8 +3059,8 @@
   {
    "id": "000004084",
    "name": "Lord Kakophonist",
-   "role": "Characters",
-   "legend": "",
+   "role": "Infantry Character",
+   "legend": "The Lords Kakophonist derive pleasure from auditory stimuli. Such is their singular obsession with emitting lethal sonic destruction that their entire bodies have been agonisingly sculpted to further their art. Leading bands of Noise Marines, these infernal conductors lead an orchestra of discordant and deafening slaughter.",
    "loadout": "<b>This model is equipped with:</b> screamer pistol; power sword.",
    "transport": "",
    "damaged": {
@@ -3075,7 +3121,7 @@
      "name": "Leader",
      "type": "Core",
      "parameter": "",
-     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
     },
     {
      "name": "Thrill Seekers",
@@ -3113,19 +3159,19 @@
     }
    ],
    "keywords": [
+    "Chaos",
     "Infantry",
     "Character",
-    "Lord Kakophonist",
     "Grenades",
-    "Chaos",
-    "Slaanesh"
+    "Slaanesh",
+    "Lord Kakophonist"
    ],
    "faction_keywords": [
     "Emperor’s Children"
    ],
    "can_lead": [
-    "000004088",
-    "000004081"
+    "000004081",
+    "000004088"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -3175,8 +3221,8 @@
   {
    "id": "000004083",
    "name": "Lucius the Eternal",
-   "role": "Characters",
-   "legend": "",
+   "role": "Infantry Epic Hero",
+   "legend": "An arrogant slaughterer and swordmaster supreme, Lucius seeks out the most skilled of the foe’s champions, casually striking down lesser enemies that dare bar his path. Against worthy opponents, Lucius strikes with the speed of a snake, his daemonically sentient lash and blade making a mockery of the greatest warriors.",
    "loadout": "<b>This model is equipped with:</b> Blade of the Laer; Lash of Torment.",
    "transport": "",
    "damaged": {
@@ -3226,19 +3272,25 @@
      "name": "Feel No Pain",
      "type": "Core",
      "parameter": "5+",
-     "description": "Some models have ‘Feel No Pain x+’ listed in their abilities. Each time a model with this ability suffers damage and so would lose a wound (including wounds lost due to <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span>), roll one D6: if the result is greater than or equal to the number denoted by ‘x’, that wound is ignored and is not lost. If a model has more than one Feel No Pain ability, you can only use one of those abilities each time that model suffers damage and so would lose a wound.<br><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Feel No Pain x+:</b> Each time this model would lose a wound, roll one D6: if the result equals or exceeds ‘x’, that wound is not lost.</li></ul></div>"
+     "description": "This ability always takes the form <b>Feel No Pain X+</b>. Each time a model with this ability would lose a wound, roll one D6: on an <b>X+</b>, that wound is not lost."
     },
     {
      "name": "Leader",
      "type": "Core",
      "parameter": "",
-     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
     },
     {
      "name": "Lone Operative",
      "type": "Core",
      "parameter": "",
-     "description": "Unless part of an Attached unit (see <span class=\"tooltip00018\" data-tooltip-content=\"#tooltip_content00018\"><span class=\"tt kwbu\">Leader</span></span>), this unit can only be selected as the target of a ranged attack if the attacking model is within 18\"."
+     "description": "Unless part of an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit, this unit is <u>not</u> <b><b><span class=\"tooltip00003\" data-tooltip-content=\"#tooltip_content00003\"><span class=\"tt kwbu\">visible</span></span></b></b> to enemy models unless they are within 12\" of this unit, and it cannot be targeted by <span class=\"kwb\">[INDIRECT</span> <span class=\"kwb\">FIRE]</span> weapons unless the attacking model is within 12\" of this unit.<br><br>If this ability takes the form <b>Lone Operative X\"</b>, unless part of an <b>attached</b> unit, this unit is <u>not</u> <b>visible</b> to enemy models unless they are within <b>X\"</b> of this unit, and it cannot be targeted by <span class=\"kwb\">[INDIRECT</span> <span class=\"kwb\">FIRE]</span> weapons unless the attacking model is within <b>X\"</b> of this unit."
+    },
+    {
+     "name": "Strategic Commander",
+     "type": "Faction",
+     "parameter": "",
+     "description": "At the start of the battle round, if a model with this ability is your <span class=\"kwb\">WARLORD</span>, gain 1 CP."
     },
     {
      "name": "Thrill Seekers",
@@ -3274,12 +3326,12 @@
     }
    ],
    "keywords": [
-    "Slaanesh",
+    "Lucius the Eternal",
     "Infantry",
     "Character",
     "Epic Hero",
     "Chaos",
-    "Lucius the Eternal"
+    "Slaanesh"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -3315,8 +3367,8 @@
   {
    "id": "000004091",
    "name": "Maulerfiend",
-   "role": "Other",
-   "legend": "Maulerfiends stalk the battlefield like immense hunting beasts. Once the enemy are in sight, these huge Daemon Engines thunder forward, even scaling defensive walls in their eagerness to get at the prey. Once amongst the foe, they slaughter anything in reach with their huge talons, crushing jaws and stabbing tendrils.",
+   "role": "Walker",
+   "legend": "The Maulerfiends of the Emperor’s Children possess a ravenous appetite for carnage and are empowered by the agonies inflicted upon them. They charge recklessly into the thick of the fighting, howling with pleasure as they tear infantry apart and reduce fortifications and vehicles to molten rubble with their fists or glowing magma cutters.",
    "loadout": "<b>This model is equipped with:</b> lasher tendrils; Maulerfiend fists.",
    "transport": "",
    "damaged": {
@@ -3377,7 +3429,7 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D3",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Thrill Seekers",
@@ -3417,12 +3469,12 @@
     }
    ],
    "keywords": [
-    "Maulerfiend",
-    "Slaanesh",
-    "Vehicle",
-    "Daemon",
+    "Walker",
     "Chaos",
-    "Walker"
+    "Daemon",
+    "Slaanesh",
+    "Maulerfiend",
+    "Vehicle"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -3466,8 +3518,8 @@
   {
    "id": "000004088",
    "name": "Noise Marines",
-   "role": "Other",
-   "legend": "Orchestrating riotous destruction on vast scales, Noise Marines saturate the war zone with explosive bolts, clashing aural waves and extreme psychosonic attacks. These hedonistic worshippers of Slaanesh are inured to most stimuli, and seek to unleash the most cacophonous destruction to stir their jaded senses.",
+   "role": "Infantry",
+   "legend": "Orchestrating riotous destruction on large scales, Noise Marines saturate the war zone with piercing bursts of shattering noise, thrumming waves of aural destruction and other extreme psychosonic attacks. These hedonistic worshippers of Slaanesh are inured to most stimuli and seek to unleash the most cacophonous destruction to stir their jaded senses.",
    "loadout": "<b>Every model is equipped with:</b> sonic blaster; close combat weapon.",
    "transport": "",
    "damaged": {
@@ -3597,10 +3649,10 @@
     }
    ],
    "keywords": [
+    "Infantry",
     "Chaos",
     "Slaanesh",
-    "Noise Marines",
-    "Infantry"
+    "Noise Marines"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -3661,7 +3713,7 @@
   {
    "id": "000004098",
    "name": "Seekers",
-   "role": "Other",
+   "role": "Mounted",
    "legend": "Sat astride swift Steeds of Slaanesh, Seekers pursue their mortal prey with obsessive delight. Even the fastest of mortal vehicles cannot outpace these vicious entities, while those who stand and fight soon find their ranks smashed asunder by charging shock cavalry drawn from the darkest depths of nightmare.",
    "loadout": "<b>Every model is equipped with:</b> lashing tongue; slashing claws.",
    "transport": "",
@@ -3712,13 +3764,13 @@
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Scouts",
      "type": "Core",
      "parameter": "9\"",
-     "description": "Some units have ‘Scouts x\"’ listed in their abilities. If every model in a unit has this ability, then at the start of the first battle round, before the first turn begins, it can make a Normal move of up to x\", with the exception that, while making that move, the distance moved by each model in that unit can be greater than that model's Move characteristic, as long as it is not greater than x\".<br><br><span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> models can make use of any Scouts x\" ability listed in their abilities, or a Scouts x\" ability that a unit that starts the battle embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model has (provided only models with this ability are embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> model), regardless of how that embarked unit gained this ability (e.g. listed in their abilities, conferred by an Enhancement or by an <span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">attached</span></span> <span class=\"kwb\">CHARACTER</span>, etc.).<br><br>A unit that moves using this ability must end that move more than 9\" horizontally away from all enemy models. If both players have units that can do this, the player who is taking the first turn moves their units first.<br><br><div class=\"redExample\"><b>Example:</b> A unit has the Scouts 6\" ability. At the start of the first battle round, the controlling player can make a Normal move with that unit of up to 6\".</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Scouts x\":</b> Unit can make a Normal move of up to x\" before the first turn begins.</li><li>If embarked in a <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span>, that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> can make this move instead.</li><li>Must end this move more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "<div class=\"abWrap BreakInsideAvoid\"><div class=\"abNameWrap\"><div class=\"abName\">SCOUTS<span class=\"h_number\">24.31</span></div><div class=\"abIcon\"></div></div><p class=\"ShowFluff abLegend\">Scouts form the vanguard of many armies. Unnoticed by the enemy, they range ahead of the main force.</p>This ability always takes the form <b>Scouts X\"</b>. In the Resolve Pre-battle Abilities step, if every model in a unit has this ability, you can do <u>one</u> of the following:<br><ul><li>If that unit is in <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Strategic-Reserves\">strategic reserves</a></b></b>, you can set up that unit anywhere that is wholly within your deployment zone.</li><li>If that unit is wholly within your deployment zone, it can make a <b>scout move</b> (see below).</li><li>If that unit is embarked within a <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> that is wholly within your deployment zone, and if every model embarked within that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> has the <b>Scouts</b> ability, that <span class=\"kwb\">DEDICATED</span> <span class=\"kwb\">TRANSPORT</span> can make a <b>scout move</b>.</li></ul><br><a id=\"SCOUT-MOVE\" name=\"SCOUT-MOVE\"></a><div class=\" BreakInsideAvoid\">"
     },
     {
      "name": "Pact of Excess",
@@ -3772,11 +3824,11 @@
     }
    ],
    "keywords": [
-    "Mounted",
-    "Daemon",
     "Chaos",
-    "Seekers",
+    "Daemon",
     "Summoned",
+    "Seekers",
+    "Mounted",
     "Slaanesh"
    ],
    "faction_keywords": [
@@ -3831,7 +3883,7 @@
   {
    "id": "000004094",
    "name": "Shalaxi Helbane",
-   "role": "Characters",
+   "role": "Monster Epic Hero",
    "legend": "Cloven hooves pounding against broken earth, Shalaxi Helbane bears down upon its doomed quarry with the Soulpiercer gleaming in its grip. No prey can evade the Monarch of the Hunt, for the daemon’s obsession with its victim is so singular and so powerful that no mortal means of flight could ever escape it.",
    "loadout": "<b>This model is equipped with:</b> lash of Slaanesh; Pavane of Slaanesh; snapping claws; Soulpiercer.",
    "transport": "",
@@ -3915,13 +3967,13 @@
      "name": "Deadly Demise",
      "type": "Core",
      "parameter": "D6",
-     "description": "Some models have ‘Deadly Demise x’ listed in their abilities. When such a model is <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, roll one D6 before removing it from play (if such a model is a <a href=\"/wh40k10ed/the-rules/core-rules/#Transports\"><span class=\"kwb\">TRANSPORT</span></a>, roll before any embarked models <span class=\"tooltip00029\" data-tooltip-content=\"#tooltip_content00029\"><span class=\"tt kwbu\">disembark</span></span>). On a 6, each unit within 6\" of that model suffers a number of <span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span> denoted by ‘x’ (if this is a random number, roll separately for each unit within 6\").<br><br><div class=\"redExample\"><b>Example:</b> A <span class=\"kwb\">TRANSPORT</span> model with the Deadly Demise D3 ability is destroyed. Before any models disembark and before removing it from play, its controlling player rolls one D6, getting a 6. There are three units within 6\" of that destroyed model, so its controlling player rolls one D3 for each of them, inflicting mortal wounds accordingly.</div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li><b>Deadly Demise x:</b> When this model is destroyed, roll one D6. On a 6, each unit within 6\" suffers ‘x’ mortal wounds.</li></ul></div>"
+     "description": "This ability always takes the form <b>Deadly Demise X</b>. Each time a model with this ability is <b><span class=\"tooltip00001\" data-tooltip-content=\"#tooltip_content00001\"><span class=\"tt kwbu\">destroyed</span></span></b>, after the units embarked within it (if any) have made their <b><span class=\"tooltip00010\" data-tooltip-content=\"#tooltip_content00010\"><span class=\"tt kwbu\">emergency</span> <span class=\"tt kwbu\">disembark</span> <span class=\"tt kwbu\">moves</span></span></b>, roll one D6. On a 6, that model suffers a <b>deadly demise</b>; each unit within 6\" of that model suffers a number of <b><span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">mortal</span> <span class=\"tt kwbu\">wounds</span></span></b> denoted by <b>X</b> (if this is a random number, roll separately for each unit within 6\")."
     },
     {
      "name": "Deep Strike",
      "type": "Core",
      "parameter": "",
-     "description": "During the Declare Battle Formations step, if every model in a unit has this ability, you can set it up in Reserves instead of setting it up on the battlefield. If you do, in the Reinforcements step of one of your Movement phases you can set up this unit anywhere on the battlefield that is more than 9\" horizontally away from all enemy models. If a unit with the Deep Strike ability arrives from Strategic Reserves, the controlling player can choose for that unit to be set up either using the rules for Strategic Reserves or using the Deep Strike ability. <br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Unit can be set up in Reserves instead of on the battlefield.</li><li>Unit can be set up in your Reinforcements step, more than 9\" horizontally away from all enemy models.</li></ul></div>"
+     "description": "Each time this unit makes an <b>ingress move</b> (<span class=\"tooltip00011\" data-tooltip-content=\"#tooltip_content00011\"><span class=\"tt kwbu\">20.04</span></span>), if every model in this unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from all enemy units, even if that is within your opponent’s deployment zone."
     },
     {
      "name": "Pact of Excess",
@@ -3958,14 +4010,14 @@
    ],
    "keywords": [
     "Summoned",
-    "Daemon",
-    "Chaos",
-    "Psyker",
-    "Character",
-    "Monster",
-    "Epic Hero",
     "Slaanesh",
-    "Shalaxi Helbane"
+    "Shalaxi Helbane",
+    "Monster",
+    "Character",
+    "Epic Hero",
+    "Psyker",
+    "Chaos",
+    "Daemon"
    ],
    "faction_keywords": [
     "Legions of Excess"
@@ -3997,8 +4049,8 @@
   {
    "id": "000004085",
    "name": "Sorcerer",
-   "role": "Characters",
-   "legend": "",
+   "role": "Infantry Character",
+   "legend": "The Sorcerers of the Emperor’s Children delight in nothing more than toying with their foes. They utilise their fell magicks to inflict nightmarish agonies upon the minds and bodies of the living and to mask the advance of their underlings with illusory misdirection. They delight in each gruesome kill they make, for each is an offering to Slaanesh and promises a reward of power.",
    "loadout": "<b>This model is equipped with:</b> Agonising Energies; bolt pistol; force weapon.",
    "transport": "",
    "damaged": {
@@ -4070,7 +4122,7 @@
      "name": "Leader",
      "type": "Core",
      "parameter": "",
-     "description": "Some <span class=\"kwb\">CHARACTER</span> units have ‘Leader’ listed on their datasheets. Such <span class=\"kwb\">CHARACTER</span> units are known as Leaders, and the units they can lead – known as their Bodyguard units – are listed on their datasheet.<br><br>During the Declare Battle Formations step, for each Leader in your army, if your army also includes one or more of that Leader’s Bodyguard units, you can select one of those Bodyguard units. That Leader will then attach to that Bodyguard unit for the duration of the battle and is said to be leading that unit. Each Bodyguard unit can only have one Leader attached to it.<br><br>While a Bodyguard unit contains a Leader, it is known as an Attached unit and, with the exception of rules that are triggered when units are <span class=\"tooltip00006\" data-tooltip-content=\"#tooltip_content00006\"><span class=\"tt kwbu\">destroyed</span></span>, it is treated as a single unit for all rules purposes. Each time an attack targets an Attached unit, until the attacking unit has resolved all of its attacks, you must use the Toughness characteristic of the Bodyguard models in that unit, even if a Leader in that unit has a different Toughness characteristic. Each time an attack sucessfully wounds an Attached unit, that attack cannot be allocated to a <span class=\"kwb\">CHARACTER</span> model in that unit, even if that <span class=\"kwb\">CHARACTER</span> model has lost one or more wounds or has already had attacks allocated to it this phase. As soon as the last Bodyguard model in an Attached unit has been destroyed, any attacks made against that unit that have yet to be allocated can then be allocated to <span class=\"kwb\">CHARACTER</span> models in that unit.<br><br>Each time the last model in a Bodyguard unit is destroyed, each <span class=\"kwb\">CHARACTER</span> unit that is part of that Attached unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks.<br><br>Each time the last model in a <span class=\"kwb\">CHARACTER</span> unit that is attached to a Bodyguard unit is destroyed and there is not another <span class=\"kwb\">CHARACTER</span> unit attached, that Attached unit’s Bodyguard unit is no longer part of an Attached unit. It becomes a separate unit, with its original Starting Strength. If this happens as the result of an attack, they become separate units after the attacking unit has resolved all of its attacks. <br><br>Each time a unit that is part of an Attached unit is destroyed, it does not have the keywords of any other units that make up that Attached unit (unless it has those keywords on its own datasheet) for the purposes of any rules that would be triggered when that unit is destroyed.<br><br><div class=\"redExample\"><b>Example:</b> <i>If you only destroy the Bodyguard unit that is part of an Attached unit, you have not destroyed a <span class=\"kwb\">CHARACTER</span> unit. If you only destroy the <span class=\"kwb\">CHARACTER</span> unit that is part of an Attached unit, or if you destroy the whole Attached unit, you have destroyed one <span class=\"kwb\">CHARACTER</span> unit.</i></div><br><div class=\"BreakInsideAvoid frameLight Corner14\" style=\"\"><ul class=\"redSquare\"><li>Before the battle, <span class=\"kwb\">CHARACTER</span> units with the Leader ability can be attached to one of their Bodyguard units to form an Attached unit.</li><li>Attached units can only contain one Leader.</li><li>Attacks cannot be allocated to <span class=\"kwb\">CHARACTER</span> models in Attached units.</li></ul></div>"
+     "description": "Before the battle, in the Muster Armies step, for each <b>leader</b> and <b>support</b> unit in your army, you can select one friendly <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">bodyguard</a></b></b> unit that unit can <b>lead</b>. That unit will then <b>lead</b> that <b>bodyguard</b> unit for the battle and form an <b><b><a href=\"/wh40k11ed/the-rules/core-rules/#Attached-Units\">attached</a></b></b> unit with it.<br><br>Unless otherwise stated, each <b>bodyguard</b> unit can only have one <b>leader</b> unit and one <b>support</b> unit attached to it."
     },
     {
      "name": "Thrill Seekers",
@@ -4106,12 +4158,12 @@
     }
    ],
    "keywords": [
-    "Infantry",
-    "Chaos",
-    "Grenades",
-    "Psyker",
     "Sorcerer",
+    "Infantry",
     "Character",
+    "Psyker",
+    "Grenades",
+    "Chaos",
     "Slaanesh"
    ],
    "faction_keywords": [
@@ -4119,8 +4171,8 @@
    ],
    "can_lead": [
     "000004079",
-    "000004080",
-    "000004088"
+    "000004088",
+    "000004080"
    ],
    "is_character": true,
    "is_battleline": false,
@@ -4161,7 +4213,7 @@
    "id": "000004079",
    "name": "Tormentors",
    "role": "Battleline",
-   "legend": "",
+   "legend": "Clad in garish power armour and clutching over‑ornamented boltguns, Tormentors form the core of many Emperor’s Children warbands. Consumed by ego and desire, Tormentors are aggressive front‑line troops who prioritise aggression and speed, always seeking new and greater experiences and revelling in the gory deaths they inflict upon their enemies.",
    "loadout": "<b>The Obsessionist is equipped with:</b> bolt pistol; power sword.<br><br><b>Every Tormentor is equipped with:</b> boltgun; close combat weapon.",
    "transport": "",
    "damaged": {
@@ -4299,7 +4351,7 @@
      "name": "Infiltrators",
      "type": "Core",
      "parameter": "",
-     "description": "During deployment, if every model in a unit has this ability, then when you set it up, it can be set up anywhere on the battlefield that is more than 9\" horizontally away from the enemy deployment zone and all enemy models."
+     "description": "During deployment, if every model in a unit has this ability, it can be set up anywhere on the battlefield that is more than 8\" horizontally from your opponent’s deployment zone and all enemy units."
     },
     {
      "name": "Thrill Seekers",
@@ -4350,12 +4402,12 @@
     }
    ],
    "keywords": [
+    "Infantry",
+    "Battleline",
+    "Grenades",
     "Chaos",
     "Slaanesh",
-    "Tormentors",
-    "Battleline",
-    "Infantry",
-    "Grenades"
+    "Tormentors"
    ],
    "faction_keywords": [
     "Emperor’s Children"
@@ -4463,14 +4515,14 @@
    "rules": [
     {
      "name": "Daemonic Empowerment",
-     "description": "<ul><li>While an Emperor’s Children unit from your army is within 6\" of one or more friendly Legions of Excess units, it is Empowered.</li><li>While a <span class=\"kwb\">LEGIONS</span> <span class=\"kwb2\">OF</span> <span class=\"kwb\">EXCESS</span> unit from your army is within 6\" of one or more friendly <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> units, it is Empowered.</li></ul><br>While a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.<br><br><span class=\"h_custom\">LEGIONS OF EXCESS</span><br>You can include Legions of Excess units in your army, even though they do not have the <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> Faction keyword. The combined points cost of such units you can include in your army is:<br><ul><li><b>Incursion:</b> Up to 500 pts</li><li><b>Strike Force:</b> Up to 1000 pts</li><li><b>Onslaught:</b> Up to 1500 pts</li></ul>No <span class=\"kwb\">LEGIONS</span> <span class=\"kwb2\">OF</span> <span class=\"kwb\">EXCESS</span> models from your army can be your <span class=\"kwb\">WARLORD</span>."
+     "description": "<ul><li>While an Emperor’s Children unit from your army is within 6\" of one or more friendly Legions of Excess units, it is Empowered.</li><li>While a <span class=\"kwb\">LEGIONS</span> <span class=\"kwb\">OF</span> <span class=\"kwb\">EXCESS</span> unit from your army is within 6\" of one or more friendly <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> units, it is Empowered.</li></ul><br>While a unit from your army is Empowered, weapons equipped by models in that unit have the [sustained hits 1] ability. If such a weapon already has that ability, each time an attack is made with that weapon, an unmodified Hit roll of 5+ scores a Critical Hit.<br><br><span class=\"h_custom\">LEGIONS OF EXCESS</span><br>You can include Legions of Excess units in your army, even though they do not have the <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> Faction keyword. The combined points cost of such units you can include in your army is:<br><ul><li><b>Incursion:</b> Up to 500 pts</li><li><b>Strike Force:</b> Up to 1000 pts</li><li><b>Onslaught:</b> Up to 1500 pts</li></ul>No <span class=\"kwb\">LEGIONS</span> <span class=\"kwb\">OF</span> <span class=\"kwb\">EXCESS</span> models from your army can be your <span class=\"kwb\">WARLORD</span>."
     }
    ],
    "enhancements": [
     {
      "name": "Empyric Suffusion",
      "cost": "15",
-     "description": "Emperor’s Children model only. When you target this unit with the Heroic Intervention Stratagem, that use is -1CP.",
+     "description": "EMPEROR’S CHILDREN model only. When you target this unit with the Heroic Intervention stratagem, that use is -1 CP.",
      "is_upgrade": false
     },
     {
@@ -4494,10 +4546,10 @@
    ],
    "stratagems": [
     {
-     "name": "SUSTAINED BY AGONY",
+     "name": "UNCANNY REACTIONS",
      "cp_cost": "1",
      "type": "Carnival of Excess – Battle Tactic Stratagem",
-     "description": "<b>WHEN:</b> Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit.<br><br><b>EFFECT:</b> Select one friendly Legions of Excess unit within 6\" of your unit. One model in that <span class=\"kwb\">LEGIONS</span> <span class=\"kwb2\">OF</span> <span class=\"kwb\">EXCESS</span> unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
     },
     {
      "name": "SYCOPHANTIC SURGE",
@@ -4506,28 +4558,28 @@
      "description": "<b>WHEN:</b> Your Charge phase.<br><br><b>TARGET:</b> One LEGIONS OF EXCESS unit from your army.<br><br><b>EFFECT:</b> Until the end of the phase, your unit is eligible to declare a charge in a turn in which it Advanced or Fell Back, provided at least one of the targets of that charge is within Engagement Range of one or more Emperor’s Children units from your army."
     },
     {
-     "name": "UNCANNY REACTIONS",
+     "name": "SUSTAINED BY AGONY",
      "cp_cost": "1",
      "type": "Carnival of Excess – Battle Tactic Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Slaanesh unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets your unit, subtract 1 from the Hit roll."
-    },
-    {
-     "name": "DARK APPARITIONS",
-     "cp_cost": "2",
-     "type": "Carnival of Excess – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> End of your opponent’s Fight phase.<br><br><b>TARGET:</b> One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.<br><br><b>EFFECT:</b> Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 9\"), provided it is also set up wholly within 9\" of one or more friendly Emperor’s Children units."
-    },
-    {
-     "name": "ECSTATIC SLAUGHTER",
-     "cp_cost": "1",
-     "type": "Carnival of Excess – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Fight phase, just after a <span class=\"kwb\">LEGIONS</span> <span class=\"kwb2\">OF</span> <span class=\"kwb\">EXCESS</span> unit from your army destroys an enemy unit.<br><br><b>TARGET:</b> That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.<br><br><b>EFFECT:</b> Your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
+     "description": "<b>WHEN:</b> Fight phase, just after an Emperor’s Children unit from your army destroys an enemy unit.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit.<br><br><b>EFFECT:</b> Select one friendly Legions of Excess unit within 6\" of your unit. One model in that <span class=\"kwb\">LEGIONS</span> <span class=\"kwb\">OF</span> <span class=\"kwb\">EXCESS</span> unit recovers up to 3 lost wounds or, if it is a Daemonettes unit, return upto D3+3 destroyed models to it instead."
     },
     {
      "name": "VIOLENT CRESCENDO",
      "cp_cost": "2",
      "type": "Carnival of Excess – Strategic Ploy Stratagem",
      "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Slaanesh Beasts, Slaanesh Infantry or SLAANESH Mounted unit from your army that has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit makes a Pile-in or Consolidation move, it can move up to 6\" instead of up to 3\". When doing so, it does not need to end that move closer to the closest enemy model, provided it ends that move as close as possible to the closest enemy unit."
+    },
+    {
+     "name": "ECSTATIC SLAUGHTER",
+     "cp_cost": "1",
+     "type": "Carnival of Excess – Strategic Ploy Stratagem",
+     "description": "<b>WHEN:</b> Fight phase, just after a <span class=\"kwb\">LEGIONS</span> <span class=\"kwb\">OF</span> <span class=\"kwb\">EXCESS</span> unit from your army destroys an enemy unit.<br><br><b>TARGET:</b> That Legions OF Excess unit and one friendly Emperor’s Children unit within 6\" of it that is not within Engagement Range of one or more enemy units.<br><br><b>EFFECT:</b> Your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit can declare a charge. If it does so and it has already been selected to fight this phase, it cannot fight again this phase."
+    },
+    {
+     "name": "DARK APPARITIONS",
+     "cp_cost": "2",
+     "type": "Carnival of Excess – Strategic Ploy Stratagem",
+     "description": "<b>WHEN:</b> End of your opponent’s Fight phase.<br><br><b>TARGET:</b> One Daemonettes unit from your army that is not within Engagement Range of one or more enemy units.<br><br><b>EFFECT:</b> Remove your unit from the battlefield and place it into Strategic Reserves. If it arrives back on the battlefield in the Reinforcements step of your next Movement phase using the Deep Strike ability, it can be set up anywhere that is more than 6\" horizontally away from all enemy units (instead of more than 8\"), provided it is also set up wholly within 8\" of one or more friendly Emperor’s Children units."
     }
    ],
    "dp_cost": 3,
@@ -4545,7 +4597,7 @@
    "rules": [
     {
      "name": "Pledges to the Dark Prince",
-     "description": "At the start of the battle round, if your <span class=\"kwb\">WARLORD</span> is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your <span class=\"kwb\">WARLORD</span> model suffers D3 mortal wounds.<br><br>Emperor’s Children units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).<br><br><div class=\"BreakInsideAvoid\"  style=\"\"\"><table width=\"0\" border=\"0\" bordercolor=\"#888\" cellpadding=\"4\" cellspacing=\"0\" style=\"border-collapse:collapse;border-width:0px\"><tbody><tr><td><table class=\" customTable tablefont\" border=\"1\" bordercolor=\"#888\" cellpadding=\"4\" style=\"border-collapse:collapse;border-color:#888888;border-width:0px\"><tbody><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;background-color:rgb(129,77,87);color:rgb(255,255,255);text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>PACT POINTS</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;background-color:rgb(129,77,87);color:rgb(255,255,255);text-align:center;vertical-align:middle;font-size:22px;width:400px;height:0px;\"><b>BONUS</b></td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>1+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, re-roll a <span class=\"tooltip00017\" data-tooltip-content=\"#tooltip_content00017\"><span class=\"tt kwbu\">Hit</span> <span class=\"tt kwbu\">roll</span></span> of 1.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:dotted none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>3+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:dotted none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, re-roll a <span class=\"tooltip00008\" data-tooltip-content=\"#tooltip_content00008\"><span class=\"tt kwbu\">Wound</span> <span class=\"tt kwbu\">roll</span></span> of 1.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>5+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Melee weapons equipped by models in this unit have the <span class=\"kwb2 bluefont\"><span class=\"tooltip00035\" data-tooltip-content=\"#tooltip_content00035\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> and <span class=\"kwb2 bluefont\"><span class=\"tooltip00034\" data-tooltip-content=\"#tooltip_content00034\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> abilities.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>7+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, a <span class=\"tooltip00017\" data-tooltip-content=\"#tooltip_content00017\"><span class=\"tt kwbu\">Critical</span> <span class=\"tt kwbu\">Hit</span></span> is scored on an unmodified <span class=\"tooltip00017\" data-tooltip-content=\"#tooltip_content00017\"><span class=\"tt kwbu\">Hit</span> <span class=\"tt kwbu\">roll</span></span> of 5+.</td></tr></tbody></table></td></tr></tbody></table></div>"
+     "description": "At the start of the battle round, if your <span class=\"kwb\">WARLORD</span> is on the battlefield, you must pledge a number to Slaanesh representing how many enemy units will be destroyed this battle round. At the end of the battle round, if the number of enemy units destroyed this battle round is greater than or equal to your pledge, you gain a number of Pact points equal to your pledge. Otherwise, you do not gain any Pact points this battle round and your <span class=\"kwb\">WARLORD</span> model suffers D3 mortal wounds.<br><br>Emperor’s Children units from your army gain a bonus depending on how many Pact points you have gained during the battle, as shown below (these are all cumulative).<br><br><div class=\"BreakInsideAvoid\"  style=\"\"\"><table width=\"0\" border=\"0\" bordercolor=\"#888\" cellpadding=\"4\" cellspacing=\"0\" style=\"border-collapse:collapse;border-width:0px\"><tbody><tr><td><table class=\" customTable tablefont\" border=\"1\" bordercolor=\"#888\" cellpadding=\"4\" style=\"border-collapse:collapse;border-color:#888888;border-width:0px\"><tbody><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;background-color:rgb(129,77,87);color:rgb(255,255,255);text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>PACT POINTS</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;background-color:rgb(129,77,87);color:rgb(255,255,255);text-align:center;vertical-align:middle;font-size:22px;width:400px;height:0px;\"><b>BONUS</b></td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>1+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none none none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, re-roll a <b><span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">Hit</span> <span class=\"tt kwbu\">roll</span></span></b> of 1.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:dotted none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>3+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:dotted none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, re-roll a <b><span class=\"tooltip00028\" data-tooltip-content=\"#tooltip_content00028\"><span class=\"tt kwbu\">Wound</span> <span class=\"tt kwbu\">roll</span></span></b> of 1.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>5+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Melee weapons equipped by models in this unit have the <span class=\"kwb\"><span class=\"tooltip00013\" data-tooltip-content=\"#tooltip_content00013\"><span class=\"tt kwbu\">[LETHAL</span> <span class=\"tt kwbu\">HITS]</span></span></span> and <span class=\"kwb\"><span class=\"tooltip00033\" data-tooltip-content=\"#tooltip_content00033\"><span class=\"tt kwbu\">[SUSTAINED</span> <span class=\"tt kwbu\">HITS</span> <span class=\"tt kwbu\">1]</span></span></span> abilities.</td></tr><tr><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:center;vertical-align:middle;font-size:22px;width:80px;height:0px;\"><b>7+</b></td><td style=\"border-width:1px 1px 1px 1px;border-style:none none dotted none;text-align:left;vertical-align:middle;font-size:18px;width:400px;height:0px;\">Each time a model in this unit makes an attack, a <span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">Critical</span> <span class=\"tt kwbu\">Hit</span></span> is scored on an unmodified <b><span class=\"tooltip00015\" data-tooltip-content=\"#tooltip_content00015\"><span class=\"tt kwbu\">Hit</span> <span class=\"tt kwbu\">roll</span></span></b> of 5+.</td></tr></tbody></table></td></tr></tbody></table></div>"
     }
    ],
    "enhancements": [
@@ -4609,7 +4661,7 @@
      "name": "ARMOUR OF ABHORRENCE",
      "cp_cost": "1",
      "type": "Coterie of the Conceited – Wargear Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the attacking unit has finished making its attacks, each time an attack targets your unit, worsen the Armour Penetration characteristic of that attack by 1."
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the attacking unit has finished making its attacks, each time an attack targets a model in your unit, worsen the Armour Penetration characteristic of that attack by 1."
     }
    ],
    "dp_cost": 3,
@@ -4644,7 +4696,7 @@
     {
      "name": "Exalted Patron",
      "cost": "15",
-     "description": "Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.<br><br>In the Declare Battle Formations step, the bearer can be attached to a Flawless Blades unit.",
+     "description": "Lord Exultant model only. Add 1\" to the Move characteristic of the bearer.",
      "is_upgrade": false
     },
     {
@@ -4662,40 +4714,40 @@
    ],
    "stratagems": [
     {
-     "name": "CATALYTIC STIMULUS",
-     "cp_cost": "1",
-     "type": "Court of the Phoenician – Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has shot.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that lost one or more wounds as a result of those attacks.<br><br><b>EFFECT:</b> Your unit can make a Stimulus move. To do so, roll one D6: models in your unit move a number of inches up to the result, but your unit must end that move as close as possible to the closest enemy unit (excluding <span class=\"kwb\">AIRCRAFT</span>). When doing so, those models can be moved within Engagement Range of that enemy unit."
-    },
-    {
-     "name": "PRIDEFUL SUPERIORITY",
-     "cp_cost": "2",
-     "type": "Court of the Phoenician – Stratagem",
-     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit makes an attack that targets a <span class=\"kwb\">CHARACTER</span> unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
-    },
-    {
-     "name": "CONTEMPTUOUS DISREGARD",
-     "cp_cost": "1",
-     "type": "Court of the Phoenician – Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
-    },
-    {
-     "name": "EUPHORIC INSPIRATION",
-     "cp_cost": "1",
-     "type": "Court of the Phoenician – Stratagem",
-     "description": "<b>WHEN:</b> Your Charge phase.<br><br><b>TARGET:</b> One Emperor’s Children Daemon unit from your army.<br><br><b>EFFECT:</b> Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit."
-    },
-    {
      "name": "CLOSE-QUARTERS EXCRUCIATION",
      "cp_cost": "1",
-     "type": "Court of the Phoenician – Stratagem",
+     "type": "Court of the Phoenician Stratagem",
      "description": "<b>WHEN:</b> Your Shooting phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that has not been selected to shoot this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time an <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> model in your unit makes an attack that targets an eligible unit within 12\", improve the Strength and Armour Penetration characteristics of that attack by 1."
     },
     {
      "name": "SINUOUS BREACH",
      "cp_cost": "1",
-     "type": "Court of the Phoenician – Stratagem",
+     "type": "Court of the Phoenician Stratagem",
      "description": "<b>WHEN:</b> Your Movement phase or your Charge phase.<br><br><b>TARGET:</b> One Emperor’s Children Daemon unit from your army that has not been selected to move or charge this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time your unit makes a Normal, Advance or Charge move, it can move horizontally through terrain features."
+    },
+    {
+     "name": "PRIDEFUL SUPERIORITY",
+     "cp_cost": "2",
+     "type": "Court of the Phoenician Stratagem",
+     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit makes an attack that targets a <span class=\"kwb\">CHARACTER</span> unit, you can re-roll the Hit roll and you can re-roll the Wound roll."
+    },
+    {
+     "name": "CONTEMPTUOUS DISREGARD",
+     "cp_cost": "1",
+     "type": "Court of the Phoenician Stratagem",
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets your unit, if the Strength characteristic of that attack is greater than the Toughness characteristic of your unit, subtract 1 from the Wound roll."
+    },
+    {
+     "name": "EUPHORIC INSPIRATION",
+     "cp_cost": "1",
+     "type": "Court of the Phoenician Stratagem",
+     "description": "<b>WHEN:</b> Your Charge phase.<br><br><b>TARGET:</b> One Emperor’s Children Daemon unit from your army.<br><br><b>EFFECT:</b> Until the end of the phase, you can re-roll Charge rolls for friendly Emperor’s Children units within 6\" of your unit."
+    },
+    {
+     "name": "CATALYTIC STIMULUS",
+     "cp_cost": "1",
+     "type": "Court of the Phoenician Stratagem",
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has shot.<br><br><b>TARGET:</b> One EMPEROR’S CHILDREN unit from your army that lost one or more wounds as a result of those attacks.<br><br><b>EFFECT:</b> Your unit can make a surge move of up to D6\"."
     }
    ],
    "dp_cost": 2,
@@ -4707,9 +4759,9 @@
    "restricted_chapter": ""
   },
   {
-   "id": "000900001",
+   "id": "000001180",
    "name": "Elegant Brutes",
-   "legend": "Slaaneshi Terminators blend monstrous resilience with martial skill to terrifying effect.",
+   "legend": "<p class=\"ShowFluff legend3\">SLAANESHI TERMINATORS BLEND MONSTROUS RESILIENCE WITH MARTIAL SKILL TO TERRIFYING EFFECT</p>",
    "rules": [
     {
      "name": "Eager to Kill",
@@ -4720,7 +4772,7 @@
     {
      "name": "Cacophonic Accompaniment",
      "cost": "20",
-     "description": "LORD KAKOPHONIST model only. This model has Deep Strike. This unit’s ranged attacks have [IGNORES COVER].",
+     "description": "LORD KAKOPHONIST model only.<br><ul><li>This model has Deep Strike.</li><li>This unit’s ranged attacks have [IGNORES COVER]</li></ul>",
      "is_upgrade": false
     },
     {
@@ -4732,22 +4784,22 @@
    ],
    "stratagems": [
     {
-     "name": "Delight in Agony",
+     "name": "PSYCHEDELIC SOULFLAME",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit. TARGET: That EMPEROR’S CHILDREN TERMINATOR unit. EFFECT: Attacks that target your unit with a S greater than your unit’s T have -1 to wound rolls."
+     "type": "Elegant Brutes Stratagem",
+     "description": "<b>WHEN:</b> Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">TERMINATOR</span> unit<br><br><b>EFFECT:</b> Your unit’s attacks have +2 <b>S</b>."
     },
     {
-     "name": "Psychedelic Soulflame",
+     "name": "WARP PLUNGE",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your Shooting phase or the Fight phase, when a friendly EMPEROR’S CHILDREN TERMINATOR unit is selected to attack. TARGET: That EMPEROR’S CHILDREN TERMINATOR unit. EFFECT: Your unit’s attacks have +2 S."
+     "type": "Elegant Brutes Stratagem",
+     "description": "<b>WHEN:</b> End of your opponent’s Fight phase.<br><br><b>TARGET:</b> One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit.<br><br><b>EFFECT:</b> Place your unit in strategic reserves."
     },
     {
-     "name": "Warp Plunge",
+     "name": "DELIGHT IN AGONY",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: End of your opponent’s Fight phase. TARGET: One friendly unengaged EMPEROR’S CHILDREN TERMINATOR unit. EFFECT: Place your unit in strategic reserves."
+     "type": "Elegant Brutes Stratagem",
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN TERMINATOR unit.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">TERMINATOR</span> unit.<br><br><b>EFFECT:</b> Attacks that target your unit with a <b>S</b> greater than your unit’s <b>T</b> have -1 to wound rolls."
     }
    ],
    "dp_cost": 1,
@@ -4759,52 +4811,52 @@
    "restricted_chapter": ""
   },
   {
-   "id": "000900002",
+   "id": "000001181",
    "name": "Frenzied Host",
-   "legend": "Tormentors and Infractors form the heart of this warband, doing battle with a hectic frenzy.",
+   "legend": "<p class=\"ShowFluff legend3\">TORMENTORS AND INFRACTORS FORM THE HEART OF THIS WARBAND, DOING BATTLE WITH A HECTIC FRENZY</p>",
    "rules": [
     {
      "name": "Frantic Focus",
-     "description": "When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an Advance or Fall Back move, that unit’s attacks have +1 S until the end of the turn. This detachment has the HOST tag and cannot be taken with another HOST detachment."
+     "description": "When a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to make an advance/fall-back move, that unit’s <span class=\"kwb\">BATTLELINE</span> models’ attacks have [SUSTAINED HITS 1] until the end of the turn."
     }
    ],
    "enhancements": [
     {
      "name": "Euphoric Crown",
      "cost": "20",
-     "description": "LORD EXULTANT model only. This model’s melee attacks have +1 S.",
+     "description": "LORD EXULTANT model only. This model’s melee attacks have +1 <b>S</b>.",
      "is_upgrade": false
     },
     {
      "name": "Howling Plate",
      "cost": "20",
-     "description": "LORD EXULTANT model only. This unit’s ranged attacks have +1 AP.",
+     "description": "LORD EXULTANT model only. This unit’s ranged attacks have +1 <b>AP</b>.",
      "is_upgrade": false
     }
    ],
    "stratagems": [
     {
-     "name": "Possessive Mania",
+     "name": "ABSOLUTE SENSORY OVERLOAD",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective. TARGET: That EMPEROR’S CHILDREN BATTLELINE unit. EFFECT: Attacks that target your unit have -1 AP until that enemy unit has attacked."
+     "type": "Frenzied Host Stratagem",
+     "description": "<b>WHEN:</b> Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">BATTLELINE</span> unit.<br><br><b>EFFECT:</b> Those ranged attacks do not prevent your unit from being hidden."
     },
     {
-     "name": "Agonised Cacophony",
+     "name": "AGONISED CACOPHONY",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Start of your Shooting phase. TARGET: One friendly EMPEROR’S CHILDREN BATTLELINE unit. EFFECT: Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
+     "type": "Frenzied Host Stratagem",
+     "description": "<b>WHEN:</b> Start of your Shooting phase.<br><br><b>TARGET:</b> One friendly EMPEROR’S CHILDREN BATTLELINE unit.<br><br><b>EFFECT:</b> Select one visible enemy unit within 12\" of your unit. That enemy unit has +6\" detection range."
     },
     {
-     "name": "Absolute Sensory Overload",
+     "name": "POSSESSIVE MANIA",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your Shooting phase, when a friendly EMPEROR’S CHILDREN BATTLELINE unit is selected to shoot. TARGET: That EMPEROR’S CHILDREN BATTLELINE unit. EFFECT: Those ranged attacks do not prevent your unit from being hidden."
+     "type": "Frenzied Host Stratagem",
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase or the Fight phase, when an enemy unit targets a friendly EMPEROR’S CHILDREN BATTLELINE unit within range of an objective.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">BATTLELINE</span> unit.<br><br><b>EFFECT:</b> Attacks that target your unit have -1 <b>AP</b> until that enemy unit has attacked."
     }
    ],
    "dp_cost": 1,
    "force_disposition": "RECONNAISSANCE",
-   "exclusive_tag": "HOST",
+   "exclusive_tag": "",
    "restriction": "",
    "keyword_grants": [],
    "boarding_actions": false,
@@ -4848,16 +4900,16 @@
    ],
    "stratagems": [
     {
-     "name": "VIOLENT EXCESS",
-     "cp_cost": "1",
-     "type": "Mercurial Host – Battle Tactic Stratagem",
-     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
-    },
-    {
      "name": "COMBAT STIMMS",
      "cp_cost": "2",
      "type": "Mercurial Host – Battle Tactic Stratagem",
      "description": "<b>WHEN:</b> Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children iNFANTRY unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time an attack targets your unit, subtract 1 from the Wound roll."
+    },
+    {
+     "name": "VIOLENT EXCESS",
+     "cp_cost": "1",
+     "type": "Mercurial Host – Battle Tactic Stratagem",
+     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, melee weapons equipped by models in your unit have the [SUSTAINED HITS 1] ability."
     },
     {
      "name": "HONOUR THE PRINCE",
@@ -4906,7 +4958,7 @@
     {
      "name": "Faultless Opportunist",
      "cost": "15",
-     "description": "Emperor’s Children model only. You can target this unit with the Heroic Intervention Stratagem, regardless of any other uses of that Stratagem this phase. If you do: That use is -1CP; that use does not prevent any uses of that Stratagem on other units this phase.",
+     "description": "EMPEROR’S CHILDREN model only. You can target this unit with the Heroic Intervention stratagem, regardless of any other uses of that stratagem this phase. If you do:<br><ul><li>That use is -1 CP.</li><li>That use does not prevent any uses of that stratagem on other units this phase.</li></ul>",
      "is_upgrade": false
     },
     {
@@ -4948,6 +5000,12 @@
      "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that made a Charge move this turn and has not been selected to fight this phase.<br><br><b>EFFECT:</b> Until the end of the phase, improve the Armour Penetration characteristic of melee weapons equipped by models in your unit by 1."
     },
     {
+     "name": "DEATH ECSTASY",
+     "cp_cost": "2",
+     "type": "Peerless Bladesmen – Strategic Ploy Stratagem",
+     "description": "<b>WHEN:</b> Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
+    },
+    {
      "name": "TERRIFYING SPECTACLE",
      "cp_cost": "1",
      "type": "Peerless Bladesmen – Strategic Ploy Stratagem",
@@ -4958,12 +5016,6 @@
      "cp_cost": "2",
      "type": "Peerless Bladesmen – Strategic Ploy Stratagem",
      "description": "<b>WHEN:</b> Your opponent’s Movement phase, just after an enemy unit Falls Back.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army (you can only select a Vehicle if it is a Walker) that is within 6\" of that enemy unit and would be eligible to declare a charge against that enemy unit if it were your Charge phase.<br><br><b>EFFECT:</b> Your unit can declare a charge. When doing so, you must select that enemy unit as a target of that charge, and your unit does not receive a Charge bonus this turn."
-    },
-    {
-     "name": "DEATH ECSTASY",
-     "cp_cost": "2",
-     "type": "Peerless Bladesmen – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Fight phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit is destroyed, if that model has not fought this phase, do not remove it from play. The destroyed model can fight after the attacking unit has finished making its attacks, and is then removed from play."
     }
    ],
    "dp_cost": 2,
@@ -5018,22 +5070,10 @@
      "description": "<b>WHEN:</b> Your Movement phase.<br><br><b>TARGET:</b> One Emperor’s Children Vehicle unit from your army that has not been selected to move this phase.<br><br><b>EFFECT:</b> Until the end of the phase, each time a model in your unit makes a move, it can move through enemy models (excluding <span class=\"kwb\">MONSTERS</span> and <span class=\"kwb\">VEHICLES</span>). When doing so, it can move within Engagement Range of such models but cannot end that move within Engagement Range of them, and any Desperate Escape test is automatically passed."
     },
     {
-     "name": "CEASELESS ONSLAUGHT",
+     "name": "REACTIVE DISEMBARKATION",
      "cp_cost": "1",
      "type": "Rapid Evisceration – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Your Charge phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.<br><br><b>EFFECT:</b> Until the end of the phase, your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit is eligible to declare a charge."
-    },
-    {
-     "name": "ADVANCE AND CLAIM",
-     "cp_cost": "1",
-     "type": "Rapid Evisceration – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Your Command phase.<br><br><b>TARGET:</b> One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).<br><br><b>EFFECT:</b> Select one objective marker you control that your <span class=\"kwb\">TRANSPORT</span> is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
-    },
-    {
-     "name": "ONTO THE NEXT",
-     "cp_cost": "1",
-     "type": "Rapid Evisceration – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> End of the Fight phase.<br><br><b>TARGET:</b> One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.<br><br><b>EFFECT:</b> If your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit is wholly within 6\" of that <span class=\"kwb\">TRANSPORT</span>, it can embark within it."
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> One Emperor’s Children unit embarked within your <span class=\"kwb\">TRANSPORT</span> can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that <span class=\"kwb\">TRANSPORT</span> and not within Engagement Range of one or more enemy units."
     },
     {
      "name": "OUTFLANKING STRIKE",
@@ -5042,10 +5082,22 @@
      "description": "<b>WHEN:</b> End of your opponent’s Fight phase.<br><br><b>TARGET:</b> One Emperor’s Children Transport from your army, or up to two Emperor’s Children Dedicated Transports from your army.<br><br><b>EFFECT:</b> For each of those <span class=\"kwb\">TRANSPORTS</span> wholly within 9\" of one or more battlefield edges, remove it from the battlefield and place it into Strategic Reserves."
     },
     {
-     "name": "REACTIVE DISEMBARKATION",
+     "name": "ONTO THE NEXT",
      "cp_cost": "1",
      "type": "Rapid Evisceration – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children Transport from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> One Emperor’s Children unit embarked within your <span class=\"kwb\">TRANSPORT</span> can disembark. When doing so, models in that unit can be set up anywhere on the battlefield wholly within 6\" of that <span class=\"kwb\">TRANSPORT</span> and not within Engagement Range of one or more enemy units."
+     "description": "<b>WHEN:</b> End of the Fight phase.<br><br><b>TARGET:</b> One EMPEROR’S CHILDREN unit from your army that destroyed an enemy unit this phase, and one friendly TRANSPORT it is able to embark within.<br><br><b>EFFECT:</b> If your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit is wholly within 6\" of that <span class=\"kwb\">TRANSPORT</span>, it can embark within it. Your unit can embark within that <span class=\"kwb\">TRANSPORT</span> in a turn it disembarked from a <span class=\"kwb\">TRANSPORT</span>."
+    },
+    {
+     "name": "ADVANCE AND CLAIM",
+     "cp_cost": "1",
+     "type": "Rapid Evisceration – Strategic Ploy Stratagem",
+     "description": "<b>WHEN:</b> Your Command phase.<br><br><b>TARGET:</b> One Emperor’s Children Transport from your army that has one or more Tormentors units embarked within it (excluding Battle-shocked units).<br><br><b>EFFECT:</b> Select one objective marker you control that your <span class=\"kwb\">TRANSPORT</span> is within range of. That objective marker remains under your control until your opponent’s Level of Control over that objective marker is greater than yours at the end of a phase."
+    },
+    {
+     "name": "CEASELESS ONSLAUGHT",
+     "cp_cost": "1",
+     "type": "Rapid Evisceration – Strategic Ploy Stratagem",
+     "description": "<b>WHEN:</b> Your Charge phase.<br><br><b>TARGET:</b> One Emperor’s Children unit from your army that disembarked from a Transport that made a Normal move this turn.<br><br><b>EFFECT:</b> Your <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> unit is treated as having made an assault disembark move (Core Rules, 18.06) for that disembarkation."
     }
    ],
    "dp_cost": 2,
@@ -5094,12 +5146,6 @@
    ],
    "stratagems": [
     {
-     "name": "DEVOTED DUELLISTS",
-     "cp_cost": "1",
-     "type": "Slaanesh’s Chosen – Battle Tactic Stratagem",
-     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One or more Emperor’s Children Character units from your army that have not been selected to fight this phase.<br><br><b>EFFECT:</b> Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those <span class=\"kwb\">CHARACTER</span> units have the [SUSTAINED HITS 1] ability while targeting that enemy unit."
-    },
-    {
      "name": "HEIGHTENED JEALOUSY",
      "cp_cost": "1",
      "type": "Slaanesh’s Chosen – Battle Tactic Stratagem",
@@ -5109,7 +5155,13 @@
      "name": "REFUSAL TO BE OUTDONE",
      "cp_cost": "1",
      "type": "Slaanesh’s Chosen – Battle Tactic Stratagem",
-     "description": "<b>WHEN:</b> Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.<br><br><b>TARGET:</b> That EMPEROR’S CHILDREN CHARACTER unit.<br><br><b>EFFECT:</b> Your unit can re-roll Charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
+     "description": "<b>WHEN:</b> Your Charge phase, when a friendly EMPEROR’S CHILDREN CHARACTER unit within 12\" of an engaged enemy unit declares a charge.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">CHARACTER</span> unit.<br><br><b>EFFECT:</b> Your unit can re-roll charge rolls. Your unit must end that charge move engaged with one or more of those enemy units."
+    },
+    {
+     "name": "DEVOTED DUELLISTS",
+     "cp_cost": "1",
+     "type": "Slaanesh’s Chosen – Battle Tactic Stratagem",
+     "description": "<b>WHEN:</b> Fight phase.<br><br><b>TARGET:</b> One or more Emperor’s Children Character units from your army that have not been selected to fight this phase.<br><br><b>EFFECT:</b> Select one enemy unit. Until the end of the phase, melee weapons equipped by models in those <span class=\"kwb\">CHARACTER</span> units have the [SUSTAINED HITS 1] ability while targeting that enemy unit."
     },
     {
      "name": "DIABOLIC MAJESTY",
@@ -5127,7 +5179,7 @@
      "name": "VENGEFUL SURGE",
      "cp_cost": "1",
      "type": "Slaanesh’s Chosen – Strategic Ploy Stratagem",
-     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, just after an enemy unit has selected its targets.<br><br><b>TARGET:</b> One Emperor’s Children Character unit from your army that was selected as the target of one or more of the attacking unit’s attacks.<br><br><b>EFFECT:</b> After the attacking unit has shot, your unit can make a Surge move. To do so, roll one D6: each model in your unit can move a distance in inches up to the result, but your unit must end that move as close as possible to the closest enemy unit. When doing so, those models can be moved within Engagement Range of that enemy unit. If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of its Surge move."
+     "description": "<b>WHEN:</b> Your opponent’s Shooting phase, when an enemy unit that targeted a friendly unengaged EMPEROR’S CHILDREN CHARACTER unit this phase has shot.<br><br><b>TARGET:</b> That <span class=\"kwb\">EMPEROR’S</span> <span class=\"kwb\">CHILDREN</span> <span class=\"kwb\">CHARACTER</span> unit.<br><br><b>EFFECT:</b> Your unit can make a surge move of up to D6\". If your unit is not your army’s Favoured Champions, you can re-roll the dice to determine the distance of that <b>surge move</b>."
     }
    ],
    "dp_cost": 1,
@@ -5139,20 +5191,20 @@
    "restricted_chapter": ""
   },
   {
-   "id": "000900003",
+   "id": "000001182",
    "name": "Spectacle of Slaughter",
-   "legend": "All eyes fall on the Flawless Blades as they turn the battlefield into a gladiatorial stage.",
+   "legend": "<p class=\"ShowFluff legend3\">ALL EYES FALL ON THE FLAWLESS BLADES AS THEY TURN THE BATTLEFIELD INTO A GLADIATORIAL STAGE</p>",
    "rules": [
     {
      "name": "Entitled to Victory",
-     "description": "Friendly FLAWLESS BLADES units have the Fights First ability."
+     "description": "Friendly FLAWLESS BLADES units have Fights First"
     }
    ],
    "enhancements": [
     {
      "name": "Eager Patrons (Upgrade)",
      "cost": "20",
-     "description": "FLAWLESS BLADES unit only. This unit has +2\" Move.",
+     "description": "FLAWLESS BLADES unit only. This unit has +2\" <b>M</b>.",
      "is_upgrade": true
     },
     {
@@ -5164,22 +5216,22 @@
    ],
    "stratagems": [
     {
-     "name": "Honour is for Fools",
+     "name": "INTOXICATED BY TRIUMPH",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight. TARGET: That FLAWLESS BLADES unit. EFFECT: Your unit’s melee attacks have [PRECISION]."
+     "type": "Spectacle of Slaughter Stratagem",
+     "description": "<b>WHEN:</b> Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a fall-back move, if that <span class=\"kwb\">FLAWLESS</span> <span class=\"kwb\">BLADES</span> unit is unengaged.<br><br><b>TARGET:</b> That <span class=\"kwb\">FLAWLESS</span> <span class=\"kwb\">BLADES</span> unit.<br><br><b>EFFECT:</b> Your unit can make a normal move of up to D3+3\"."
     },
     {
-     "name": "Single-minded Strike",
+     "name": "HONOUR IS FOR FOOLS",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move. TARGET: That FLAWLESS BLADES unit. EFFECT: Your unit can move through models (excluding MONSTER and VEHICLE models) for that charge move."
+     "type": "Spectacle of Slaughter Stratagem",
+     "description": "<b>WHEN:</b> Fight phase, when a friendly FLAWLESS BLADES unit is selected to fight.<br><br><b>TARGET:</b> That <span class=\"kwb\">FLAWLESS</span> <span class=\"kwb\">BLADES</span> unit.<br><br><b>EFFECT:</b> Your unit’s melee attacks have [PRECISION]."
     },
     {
-     "name": "Intoxicated by Triumph",
+     "name": "SINGLE-MINDED STRIKE",
      "cp_cost": "1",
-     "type": "",
-     "description": "WHEN: Your opponent’s Movement phase, when an enemy unit that was engaged with a friendly FLAWLESS BLADES unit ends a Fall Back move, if that FLAWLESS BLADES unit is unengaged. TARGET: That FLAWLESS BLADES unit. EFFECT: Your unit can make a Normal move of up to D3+3\"."
+     "type": "Spectacle of Slaughter Stratagem",
+     "description": "<b>WHEN:</b> Your Charge phase, when a friendly FLAWLESS BLADES unit starts a charge move.<br><br><b>TARGET:</b> That <span class=\"kwb\">FLAWLESS</span> <span class=\"kwb\">BLADES</span> unit.<br><br><b>EFFECT:</b> Your unit can move through models (excluding <span class=\"kwb\">MONSTER/VEHICLE</span> models)."
     }
    ],
    "dp_cost": 1,
@@ -5190,5 +5242,10 @@
    "boarding_actions": false,
    "restricted_chapter": ""
   }
- ]
+ ],
+ "id_aliases": {
+  "000900001": "000001180",
+  "000900002": "000001181",
+  "000900003": "000001182"
+ }
 }

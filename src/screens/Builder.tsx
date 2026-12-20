@@ -18,6 +18,7 @@ import {
   download,
   exportListText,
   intOf,
+  migrateListIds,
   reconcileTiers,
   reconcileWargearAndEnhancementCosts,
   recentlyChangedUnits,
@@ -68,7 +69,8 @@ export function Builder({
       // the game's actual current points as the data gets updated. Same reconciliation the
       // `update()` helper below re-applies after every edit, just also run once on load.
       const dsMap = datasheetMap(d);
-      setList((prev) => {
+      setList((stored) => {
+        const prev = migrateListIds(stored, d);
         const withDefaults = prev.units.map((u) => {
           const ds = dsMap.get(u.datasheetId);
           return ds ? { ...u, wargearCosts: clampLoadout(u, ds) } : u;

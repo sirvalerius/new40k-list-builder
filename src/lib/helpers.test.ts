@@ -1,5 +1,5 @@
 import { describe, it, expect } from 'vitest';
-import { reconcileTiers, reconcileWargearAndEnhancementCosts, tierForPick, bracketForCount, buildListUnit, datasheetMap, unitTotal, optionMax, equippedWeapons, clampLoadout, unitGroup, eligibleBodyguards, attachedLeaders, stratagemAppliesTo, effectiveKeywords, enhancementAllowed, enhancementCoreRules, enhancementFor, armyRules, unitAbilities, duplicateList, isRecentChange, layoutImages } from './helpers';
+import { reconcileTiers, reconcileWargearAndEnhancementCosts, tierForPick, bracketForCount, buildListUnit, datasheetMap, unitTotal, optionMax, equippedWeapons, clampLoadout, unitGroup, eligibleBodyguards, attachedLeaders, stratagemAppliesTo, effectiveKeywords, enhancementAllowed, enhancementCoreRules, enhancementFor, armyRules, unitAbilities, duplicateList, isRecentChange, layoutImages, migrateListIds } from './helpers';
 import type { ArmyList, ChosenWargear, Datasheet, Detachment, FactionData, ListUnit, PointsOption, Rules, Weapon } from './types';
 
 function ds(partial: Partial<Datasheet>): Datasheet {
@@ -632,5 +632,30 @@ describe('layoutImages', () => {
 
   it('returns null for a matchup not present in the data', () => {
     expect(layoutImages(rules, 'TAKE AND HOLD', 'DISRUPTION')).toBeNull();
+  });
+});
+
+describe('migrateListIds', () => {
+  // ids as they are after a database rebase: 'new-ts' replaced 'old-ts', and 'shared' now
+  // belongs to a different datasheet than the one a list saved it for
+  const fd = {
+    datasheets: [ds({ id: 'new-ts', name: 'Terminator Squad' }), ds({ id: 'shared', name: 'Bannernob' }),
+      ds({ id: 'new-mek', name: 'Big Mek Dakkarig' }), ds({ id: 'kept', name: 'Venerable Dreadnought' })],
+    detachments: [],
+    id_aliases: { '000900007': '000011176' },
+  } as unknown as FactionData;
+  const unit = (datasheetId: string, name: string) => ({ uid: datasheetId + name, datasheetId, name }) as ListUnit;
+  const list = {
+    detachmentIds: ['000900007', '000001004', '000011176'],
+    units: [unit('old-ts', 'Terminator Squad'), unit('shared', 'Big Mek Dakkarig'),
+      unit('shared', 'Bannernob'), unit('kept', 'Venerable Dreadnought (Legendary)'), unit('gone', 'Tactical Squad')],
+  } as unknown as ArmyList;
+
+  it('follows detachment aliases without duplicating one already chosen', () => {
+    expect(migrateListIds(list, fd).detachmentIds).toEqual(['000011176', '000001004']);
+  });
+  it('finds a moved unit by the name it was saved with, and leaves the rest alone', () => {
+    expect(migrateListIds(list, fd).units.map((u) => u.datasheetId)).toEqual(
+      ['new-ts', 'new-mek', 'shared', 'kept', 'gone']);
   });
 });

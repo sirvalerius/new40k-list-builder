@@ -531,6 +531,28 @@ export function copiesOf(list: ArmyList, datasheetId: string): number {
   return list.units.filter((u) => u.datasheetId === datasheetId).length;
 }
 
+/** Re-points a saved list at the current data when ids have moved underneath it (the
+ *  database was rebuilt from a newer export): a retired detachment id follows
+ *  `fd.id_aliases`; a unit whose id is gone — or now belongs to a datasheet with a different
+ *  name — is found again by the datasheet name it was saved with. Anything that can't be
+ *  resolved is left as it was, so nothing is silently dropped from the list. */
+export function migrateListIds(list: ArmyList, fd: FactionData): ArmyList {
+  const key = (s: string) => s.toLowerCase().replace(/[^a-z0-9]/g, '');
+  const byId = datasheetMap(fd);
+  const byName = new Map(fd.datasheets.map((d) => [key(d.name), d]));
+  const aliases = fd.id_aliases ?? {};
+  return {
+    ...list,
+    detachmentIds: [...new Set(list.detachmentIds.map((id) => aliases[id] ?? id))],
+    units: list.units.map((u) => {
+      const current = byId.get(u.datasheetId);
+      if (current && key(current.name) === key(u.name)) return u;
+      const moved = byName.get(key(u.name));
+      return moved ? { ...u, datasheetId: moved.id } : u;
+    }),
+  };
+}
+
 /** Datasheets indexed by id, for fast lookup from saved ListUnits. */
 export function datasheetMap(fd: FactionData): Map<string, Datasheet> {
   return new Map(fd.datasheets.map((d) => [d.id, d]));

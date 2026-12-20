@@ -206,6 +206,7 @@ export interface FactionData {
   unit_count: number;
   datasheets: Datasheet[];
   detachments: Detachment[];
+  id_aliases?: Record<string, string>; // retired detachment id -> the id that replaced it
 }
 
 // ----- A saved army list -----
